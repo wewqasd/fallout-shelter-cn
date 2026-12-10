@@ -216,7 +216,7 @@ NGUI UILabel 的 MonoBehaviour 字节布局（6000.0.58 离线校准）：
 
 | 情形 | 行为 |
 |---|---|
-| term 名匹配 | 全语言槽写中文（14073 条中的 14067 条） |
+| term 名匹配 | 全语言槽写中文（2.8.0：17182 条中的 17176 条） |
 | 表有、包无（旧 term 被删/改名） | 默认**中止**；`--allow-unmatched` 跳过并汇报 |
 | 包有、表无（版本新增 term） | **保留原文英文**，`fallback` 计数汇报 |
 | 包内**本来没有**、需要补进去的新增词条（`data/extra_terms.json`） | **追加新 term** 并同步 term 计数，`added` 计数汇报（见 4.3） |
@@ -238,7 +238,14 @@ NGUI UILabel 的 MonoBehaviour 字节布局（6000.0.58 离线校准）：
 - **版本情报**：包内 EN 与基准 `i2_dump.json` 有差异的 term 数 → `en_changed`
   汇报（游戏可能已更新）。校验基于**包内实际 EN**，所以版本更新后依然准确。
 
-### 4.3 新增词条：补「原版就没有」的 term（extra_terms）
+### 4.3 版本增量（2.8.0）
+
+2.8.0（2026-12-10）把 I2 表从 14,073 条扩到 17,182 条：**新增 3,109 条、删除 0 条、英文改动 7 条**。
+新增全部属于新赛季 `ShelterShowA`（The Vault Games）：`QuestLoc` 1,698（Drills/Victory/Diplomatic 等）、
+`OELoc` 1,114（39 场 Contest、Event、Meet）、`MrHandycamDialog` 185、以及装备/UI/主题等。
+旧译文零失效，因此版本升级只需增量翻译；`data/i2_dump.json` 已更新为 2.8.0 全量 dump（17,182 键）。
+
+### 4.4 新增词条：补「原版就没有」的 term（extra_terms）
 
 有些界面文本**不是**直接取表里的词条，而是由代码拼出 term 名再查表；表里没有就
 回退打印内部标识。典型例子是每日/每周目标的「敌人名」占位符：

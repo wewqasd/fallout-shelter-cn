@@ -4,9 +4,9 @@
 [![Release](https://img.shields.io/github/v/release/wewqasd/fallout-shelter-cn)](https://github.com/wewqasd/fallout-shelter-cn/releases)
 [![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
 
-《辐射避难所》Steam 版（Bethesda，无官方中文）的汉化项目：**14073 条文本**，
-写入时再补 **20 条原版缺失的词条**（共 14093 条 term，见「常见问题·内部名称」），
-基准版本 **2.7.0**（兼容 2.6.0），直接修改游戏资源实现，并提供零依赖一键汉化 EXE（对游戏版本自适应）。
+《辐射避难所》Steam 版（Bethesda，无官方中文）的汉化项目：**17182 条文本**，
+写入时再补 **20 条原版缺失的词条**（共 17202 条 term，见「常见问题·内部名称」），
+基准版本 **2.8.0**（兼容 2.6.0 / 2.7.0），直接修改游戏资源实现，并提供零依赖一键汉化 EXE（对游戏版本自适应）。
 
 ## 汉化效果
 
@@ -41,6 +41,13 @@
   GLM 5.3 Flash、Gemini 3.7 Flash）批量翻译、审校与一致性检查，并做了多轮
   术语/一致性批量修订；作者在游戏内实际游玩验证过汉化效果。
   非完全人工逐条审校，如有疏漏欢迎反馈。
+
+## 2.8.0 更新（2026-12）
+
+- 游戏 2.8.0 新增 **3,109 条**文本（新赛季「避难所游戏 / The Vault Games」，含 39 场淘汰赛、
+  14 位参赛者介绍、185 条巧手摄像先生旁白、新任务线「Diplomatic Immunity」），已全部翻译。
+- 2.8.0 未删除任何旧词条，旧版 14,073 条译文全部继续有效。
+- 本版译文表 17,182 条，补录词条后写入 17,202 条 term。
 
 ## 版本自适应机制
 

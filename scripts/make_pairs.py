@@ -20,14 +20,18 @@ ROOT = os.path.abspath(
 
 
 def pick_en_dump(root):
-    """选最新的 EN 基准（i2_dump_<ver>.json 优先于 i2_dump.json）。
+    """选 EN 基准：取词条数最多的 dump（= 最新游戏版本）。
 
-    基准随游戏版本更新而增加；译文表应与最新基准同键，否则说明表未跟进。
+    `i2_dump.json` 是当前基准（resources 运行时也读它），`i2_dump_<ver>.json`
+    是历史版本留档；按条数取最大可避免基准回退到旧版本。
     """
     cands = []
     for p in glob.glob(os.path.join(root, "data", "i2_dump*.json")):
-        m = re.search(r"i2_dump_(\d+)\.json$", os.path.basename(p))
-        cands.append((int(m.group(1)) if m else 0, p))
+        try:
+            n = len(json.load(open(p, encoding="utf-8")))
+        except Exception:
+            continue
+        cands.append((n, p))
     if not cands:
         raise SystemExit("未找到 data/i2_dump*.json")
     return max(cands)[1]
