@@ -300,12 +300,24 @@ class App:
             cn, font = load_default_resources()
             extra = load_extra_terms()
             bundle = os.path.join(g, "FalloutShelter_Data", "data.unity3d")
-            result = patch_bundle(
-                src=bundle, out=bundle,      # 原地改写（已备份到 .bak.v5）
-                translations=cn, font_bytes=font,
-                allow_unmatched=False, validate=True, packer="lz4",
-                progress=self._prog_cb, extra_terms=extra,
-            )
+            try:
+                result = patch_bundle(
+                    src=bundle, out=bundle,      # 原地改写（已备份到 .bak.v5）
+                    translations=cn, font_bytes=font,
+                    allow_unmatched=False, validate=True, packer="lz4",
+                    progress=self._prog_cb, extra_terms=extra,
+                )
+            except ValueError as e:
+                # 游戏版本比译文表旧（表里有新版才有的词条）→ 跳过这些词条继续
+                if "翻译表含" not in str(e):
+                    raise
+                self.log("检测到游戏版本较旧：跳过译文表中本包不存在的词条后继续 …")
+                result = patch_bundle(
+                    src=bundle, out=bundle,
+                    translations=cn, font_bytes=font,
+                    allow_unmatched=True, validate=True, packer="lz4",
+                    progress=self._prog_cb, extra_terms=extra,
+                )
         except ValueError as e:
             self._set_busy(False)
             self.stage_var.set("汉化中止")
@@ -406,10 +418,17 @@ def selfcheck(bundle_dir):
         if not os.path.isfile(b):
             print(f"[错误] 未找到 {b}"); sys.exit(2)
         print(f"对 {b} 做一次汉化（原地）…")
-        r = patch_bundle(src=b, out=b, translations=cn, font_bytes=font,
-                         allow_unmatched=False, validate=True, packer="lz4",
-                         progress=lambda m: print("  ", m, flush=True),
-                         extra_terms=load_extra_terms())
+        kw = dict(src=b, out=b, translations=cn, font_bytes=font,
+                  validate=True, packer="lz4",
+                  progress=lambda m: print("  ", m, flush=True),
+                  extra_terms=load_extra_terms())
+        try:
+            r = patch_bundle(allow_unmatched=False, **kw)
+        except ValueError as e:
+            if "翻译表含" not in str(e):
+                raise
+            print("检测到游戏版本较旧：跳过本包不存在的词条后继续 …")
+            r = patch_bundle(allow_unmatched=True, **kw)
         print("RESULT:", r)
     print("自检通过 ✓")
 
