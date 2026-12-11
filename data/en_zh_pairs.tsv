@@ -3737,7 +3737,7 @@ OELoc_SSA_Contest_017_ChoiceADescription	[i][12FF15]Although the contestant woul
 OELoc_SSA_Contest_017_ChoiceAReaction	Pack my things, say goodbyes, walk to door... how long is the drive home?	收拾行李、道别、走到门口……开车回家要多久来着？
 OELoc_SSA_Contest_017_ChoiceATitle	ELIMINATE THE POOR TIME MANAGER	淘汰时间管理废柴
 OELoc_SSA_Contest_017_ChoiceBDescription	[i][12FF15]This contestant picked up the wrong suit yesterday. They claim an accident, others say theft. What do you say, Overseer?[/i]	[i][12FF15]这位参赛者昨天拿错了制服。他自称是意外，别人却说是偷窃。监督者，你怎么看？[/i]
-OELoc_SSA_Contest_017_ChoiceBReaction	I wasn't trying to take the stupid Vault suit! Good grief they're all the same anyways!	我根本就没想拿那件破避难所制服！天哪，反正它们全都一个样！
+OELoc_SSA_Contest_017_ChoiceBReaction	I wasn't trying to take the stupid Vault suit! Good grief they're all the same anyways!	我根本就没想拿那件破避难所连身衣！天哪，反正它们全都一个样！
 OELoc_SSA_Contest_017_ChoiceBTitle	ELIMINATE THE SUIT STEALER	淘汰偷制服的贼
 OELoc_SSA_Contest_017_Description	Well, we sent out infiltrators to steal a weapon - and maybe some Dwellers along the way! But now who do we rob of victory, with ELIMINATION?	话说，我们派了卧底去偷武器——顺路可能还拐走了几名居民！可现在，我们又要用淘汰夺走谁的胜利呢？
 OELoc_SSA_Contest_017_Title	TIME, GREATEST THIEF OF ALL	时间，最厉害的神偷
@@ -4185,7 +4185,7 @@ OELoc_SSA_Event_007_ChoiceBDescription	"[i][12FF15]Make sticky paste with quicky
    [0ECC11]   [+GLUE]"	"[i][12FF15]快手快脚，熬出一锅黏胶。[/i]
 
    [0ECC11]   [+GLUE]"
-OELoc_SSA_Event_007_ChoiceBReaction	I glued my hand to my Vault suit again.	我又把手粘在避难所制服上了。
+OELoc_SSA_Event_007_ChoiceBReaction	I glued my hand to my Vault suit again.	我又把手粘在避难所连身衣上了。
 OELoc_SSA_Event_007_ChoiceBTitle	DO THE GLUE	动手熬胶
 OELoc_SSA_Event_007_Description	These prototype experimental rations have many fascinating chemical properties. Should you eat them? Maybe. Should you turn them into glue instead? You could try!	这些实验性口粮的原型有着许多神奇的化学特性。要不要吃？也许可以。要不要干脆把它们熬成胶？也可以试试！
 OELoc_SSA_Event_007_Title	A KITCHEN FULL OF MAD SCIENCE	满厨房的疯狂科学
@@ -4607,7 +4607,7 @@ OELoc_SSA_Event_033_Description	Vault-Tec has designed the ULTIMATE water purifi
 OELoc_SSA_Event_033_Title	CLEAN, PURE, SPARKLING WATER	干净、纯净、清亮的水
 OELoc_SSA_Event_034_ChoiceADescription	"[i][12FF15]Accept the challenge to destroy the Vault suit.[/i]
 
-   [0ECC11]   [+STRENGTH]  [+ITEM]  [-FOOD]"	"[i][12FF15]接受挑战，去毁掉避难所制服。[/i]
+   [0ECC11]   [+STRENGTH]  [+ITEM]  [-FOOD]"	"[i][12FF15]接受挑战，去毁掉避难所连身衣。[/i]
 
    [0ECC11]   [+STRENGTH]  [+ITEM]  [-FOOD]"
 OELoc_SSA_Event_034_ChoiceAReaction	Ripped it to shreds! Hey, the fridge just turned off.	撕成碎片了！嘿，冰箱刚断电了。
@@ -4617,7 +4617,7 @@ OELoc_SSA_Event_034_ChoiceBDescription	"[i][12FF15]Make it clear that we want no
    [0ECC11]   [+CAPS]  [+OUTFIT]"	"[i][12FF15]明确表态：我们可不想让这身橡胶制服受到半点损伤。[/i]
 
    [0ECC11]   [+CAPS]  [+OUTFIT]"
-OELoc_SSA_Event_034_ChoiceBReaction	Oh. Wow. No matter what I do, I can't harm this Vault suit.	哦。哇。不管我怎么折腾，这身避难所制服愣是一点事没有。
+OELoc_SSA_Event_034_ChoiceBReaction	Oh. Wow. No matter what I do, I can't harm this Vault suit.	哦。哇。不管我怎么折腾，这身避难所连身衣愣是一点事没有。
 OELoc_SSA_Event_034_ChoiceBTitle	SIGNAL CONTESTANTS TO GO EASY	示意参赛者手下留情
 OELoc_SSA_Event_034_Description	Form and function come together in Vault-Tec's dashing Vault wear! Versatile, comfy, and built to last. Watch contestants try to damage them!	外形与功能兼备，这就是避难所科技的帅气制服！百搭、舒适，而且经久耐穿。快看参赛者们怎么想方设法弄坏它们！
 OELoc_SSA_Event_034_Title	ICONIC BLUE AND YELLOW	经典蓝黄配色
@@ -5796,7 +5796,7 @@ Outfit_Description_LibrarianSpecial	Prove to everyone that in the future, print'
 Outfit_Description_LifeguardOutfit	Saving lives, breaking hearts.	拯救生命，也让人心碎。
 Outfit_Description_LoungeShirt	No one will know you've never actually bowled before.	没有人会知道你从未打过保龄球。
 Outfit_Description_LucasSpecial	From Modoc to Megaton, when you wear this, you are the law.	从摩多克城到兆吨镇，当你戴上这个，你就是法律。
-Outfit_Description_LucysVaultSuit	Lucy's personalized Vault 33 suit, complete with survival enhancing rucksack!	露西的专属33号避难所制服，配有增强生存能力的背包！
+Outfit_Description_LucysVaultSuit	Lucy's personalized Vault 33 suit, complete with survival enhancing rucksack!	露西的专属33号避难所连身衣，配有增强生存能力的背包！
 Outfit_Description_LucysYellowDress	Wearing it really brings you back to pre-war naivety. You can almost hear the bombs falling...	穿上它，将你带回战前那段朴实无华的岁月。几乎能听见炸弹落下的声音……
 Outfit_Description_MaJuneJacket	Don't look for whoever is in this get up to clutch their pearls. Chances are they're already holding a rifle.	别指望穿着这身行头的人会大惊小怪，十有八九他们手里已经端着步枪了。
 Outfit_Description_MaximusJacket	The red hue conceals blood, and the rank chevrons conceal crippling self-doubt.	红色能掩盖血迹，军衔臂章则能掩盖严重的自我怀疑。
@@ -5808,7 +5808,7 @@ Outfit_Description_MetalArmor_Sturdy	A little more welding, a lot more steel, an
 Outfit_Description_MilitaryJumpsuit	Standard issue for soldiers before the Great War.	战前士兵的标准装备。
 Outfit_Description_MilitaryJumpsuit_Commander	The battlefield is under your control. Orders?	战场在你的掌控之下。有何命令？
 Outfit_Description_MilitaryJumpsuit_Officer	Great for giving orders, or wading into the fight yourself.	对于发布命令，或自己战斗来说都很棒。
-Outfit_Description_MojaveWastelandSurvivor	May have been a vault suit, once upon a time.	或许很久很久以前，它曾是一件避难所制服。
+Outfit_Description_MojaveWastelandSurvivor	May have been a vault suit, once upon a time.	或许很久很久以前，它曾是一件避难所连身衣。
 Outfit_Description_MoldaversArmor	Simple combat armor with an added regal flare.	简单而华丽的战斗装甲。
 Outfit_Description_MoviefanSpecial	Perfect for hanging out at an old, abandoned drive-in.	最适合在废弃的老式汽车影院里消磨时光。
 Outfit_Description_MrHousesSuit	Linen: the only suit to wear in the Mojave Desert, unless you want pit stains.	亚麻布：莫哈维沙漠中唯一合适的正装，除非你不在乎汗渍。
@@ -5888,7 +5888,7 @@ Outfit_Description_SynthArmor_Sturdy	Institute-sanctioned armor for Wasteland op
 Outfit_Description_TVCrew_Damaged	[Placeholder TV Crew Damaged Outfit Description]	电视摄制组在拍摄现场穿的制服，已经破得不成样子。
 Outfit_Description_Threedog	Fight the good fight... or die tryin'.	好好战斗……或者坚持到死亡那一刻。
 Outfit_Description_TiedBlouse	Ideal for backbreaking farm work and country music performances.	适合繁重的农场劳作或是乡村音乐的表演。
-Outfit_Description_UtilityJumpsuit	A standard Vault Suit modified for the rigors of the Wastes.	一件标准的避难所制服，用来适应废土的严酷环境。
+Outfit_Description_UtilityJumpsuit	A standard Vault Suit modified for the rigors of the Wastes.	一件标准的避难所连身衣，用来适应废土的严酷环境。
 Outfit_Description_UtilityJumpsuit_Heavy	Usually reserved for Vault Overseers and their families.	通常是给监督者和他们的家人们准备的。
 Outfit_Description_UtilityJumpsuit_Sturdy	The height of Vault-Tec fashion, reinforced for the Wastes.	避难所科技时尚的标杆，为适合在废土生存而强化过。
 Outfit_Description_ValentinesTrenchCoat	The coat looks worn, like it's seen too much and plans on seeing more.	这件风衣看起来很旧，仿佛见证过太多，还打算继续见证下去。
@@ -6000,7 +6000,7 @@ Outfit_Name_LibrarianSpecial	Librarian Outfit	图书馆员服
 Outfit_Name_LifeguardOutfit	Lifeguard Outfit	救生员制服
 Outfit_Name_LoungeShirt	Bowling Shirt	保龄球运动衫
 Outfit_Name_LucasSpecial	Sheriff's Duster	警长防尘服
-Outfit_Name_LucysVaultSuit	Lucy's Vault Suit	露西的避难所制服
+Outfit_Name_LucysVaultSuit	Lucy's Vault Suit	露西的避难所连身衣
 Outfit_Name_LucysYellowDress	Lucy's Yellow Dress	露西的黄裙子
 Outfit_Name_MaJuneJacket	Ma June Jacket	玛·琼的夹克
 Outfit_Name_MaximusJacket	Maximus' Jacket	马克西姆斯的夹克
@@ -6096,13 +6096,13 @@ Outfit_Name_SynthArmor_Sturdy	Sturdy Synth Armor	坚固合成人装甲
 Outfit_Name_TVCrew_Damaged	[Placeholder TV Crew Damaged Outfit Name]	破损的电视摄制组制服
 Outfit_Name_Threedog	Three Dog's Outfit	三狗装备
 Outfit_Name_TiedBlouse	Country Girl	乡村女孩装
-Outfit_Name_UtilityJumpsuit	Armored Vault Suit	装甲避难所制服
-Outfit_Name_UtilityJumpsuit_Heavy	Heavy Vault Suit	重型避难所制服
-Outfit_Name_UtilityJumpsuit_Sturdy	Sturdy Vault Suit	坚固避难所制服
+Outfit_Name_UtilityJumpsuit	Armored Vault Suit	装甲避难所连身衣
+Outfit_Name_UtilityJumpsuit_Heavy	Heavy Vault Suit	重型避难所连身衣
+Outfit_Name_UtilityJumpsuit_Sturdy	Sturdy Vault Suit	坚固避难所连身衣
 Outfit_Name_ValentinesTrenchCoat	Valentine's Trench Coat	瓦伦坦的风衣
-Outfit_Name_Vault33Suit	Vault 33 Suit	33号避难所制服
-Outfit_Name_Vault66Suit	[Placeholder Vault66Suit Outfit Name]	66号避难所制服
-Outfit_Name_Vault99Suit	[Placeholder Vault99Suit Outfit Name]	99号避难所制服
+Outfit_Name_Vault33Suit	Vault 33 Suit	33号避难所连身衣
+Outfit_Name_Vault66Suit	[Placeholder Vault66Suit Outfit Name]	66号避难所连身衣
+Outfit_Name_Vault99Suit	[Placeholder Vault99Suit Outfit Name]	99号避难所连身衣
 Outfit_Name_VaultExecSuit	Vault-Tec Executive Suit	避难所科技高管制服
 Outfit_Name_VaultHazmatSuit	Vault-Tec HAZMAT Suit	避难所科技核生化防护服
 Outfit_Name_VaultSecurityOutfit	Vault Security Outfit	避难所保安制服
@@ -6130,7 +6130,7 @@ Outfit_Name_costume_07	Casual07	休闲服07
 Outfit_Name_costume_08	Casual08	休闲服08
 Outfit_Name_costume_09	Casual09	休闲服09
 Outfit_Name_costume_10	Casual10	休闲服10
-Outfit_Name_jump	Vault Suit	避难所制服
+Outfit_Name_jump	Vault Suit	避难所连身衣
 Overseer	Overseer	监督者
 OverseerEvent_ContestTitle	CONTEST DECISION	竞赛决策
 OverseerEvent_EvictDesc	"If evicted, the selected dweller's equipped weapons, armor, and pets will be returned to your inventory.
@@ -8582,7 +8582,7 @@ QuestLoc_ExtremePrejudice_Conversation_3_NPCEnd_3	Never heard of fist prints bef
 QuestLoc_ExtremePrejudice_Conversation_3_NPCStart_1	I'm sorry, but we need to check your ID.	对不起，我们需要检查您的身份证。
 QuestLoc_ExtremePrejudice_Conversation_3_NPCStart_2	Apparently someone has been trying to infiltrate this Vault.	显然有人一直试图渗透进这个避难所。
 QuestLoc_ExtremePrejudice_Conversation_3_NPCStart_3	Infiltrate...with extreme prejudice.	用极端偏见……来渗透。
-QuestLoc_ExtremePrejudice_Conversation_3_Team_1	I left it in my other Vault Suit.	我把它留在我的另一个避难所制服里了。
+QuestLoc_ExtremePrejudice_Conversation_3_Team_1	I left it in my other Vault Suit.	我把它留在我的另一个避难所连身衣里了。
 QuestLoc_ExtremePrejudice_Conversation_3_Team_2	What does that mean anyway, “extreme prejudice”?	“极端偏见”到底什么意思？
 QuestLoc_ExtremePrejudice_Conversation_3_Team_3	Does my fist count as ID?	我的拳头算身份证吗？
 QuestLoc_ExtremePrejudice_Conversation_4_NPCEnd_1	Pffft. Good luck!	切。祝你好运！
@@ -14340,7 +14340,7 @@ QuestLoc_SantasHelpers_Conversation_1_Team_2	You know what? We're telling Santa 
 QuestLoc_SantasHelpers_Conversation_2_NPCEnd_1	We believe in Santa! Here. Give him this if you see him!	我们相信圣诞老人！来拿着，如果你们看到他就把这个给他！
 QuestLoc_SantasHelpers_Conversation_2_NPCEnd_2	Santa's Helpers are mean! Get out of our Vault!	圣诞老人的帮手也太坏了吧！快滚出我们的避难所！
 QuestLoc_SantasHelpers_Conversation_2_NPCStart_1	Hello, Santa's Helpers! We've been a very good Vault this year!	你们好！圣诞的帮手们！我们避难所今年表现得很好哦！
-QuestLoc_SantasHelpers_Conversation_2_NPCStart_2	Tell Santa we'd really like some new Vault Suits!	告诉圣诞老人我们真的需要一些新的避难所制服！
+QuestLoc_SantasHelpers_Conversation_2_NPCStart_2	Tell Santa we'd really like some new Vault Suits!	告诉圣诞老人我们真的需要一些新的避难所连身衣！
 QuestLoc_SantasHelpers_Conversation_2_NPCStart_3	Oooh, and some Water Chips!	哦，还要一些水质芯片！
 QuestLoc_SantasHelpers_Conversation_2_Team_1	Santa's coming, but you gotta believe in him, or he won't show!	圣诞老人来了，但是你们要相信他，不然他不会出现的！
 QuestLoc_SantasHelpers_Conversation_2_Team_2	Nope. Naughty list for you.	才不要。恐怕你要上“坏孩子”名单。
@@ -15464,7 +15464,7 @@ QuestLoc_TheMoleRatMan_QuestShortDescription	Confront Mole Rat Man at his base.	
 QuestLoc_TheMostDangerousGame_Conversation_1_NPCStart_1	You're the Vault Dwellers who're hunting everything, ain't ya?	你们就是那些猎杀一切的避难所居民，对吧？
 QuestLoc_TheMostDangerousGame_Conversation_1_NPCStart_2	Well, I'm nobody's trophy!	但，我可不是任何人的战利品！
 QuestLoc_TheMostDangerousGame_Conversation_1_NPCStart_3	I'm gonna mount your head on my wall!	我会把你们的脑袋挂在我的墙上！
-QuestLoc_TheMostDangerousGame_QuestLongDescription	Looks like you need a bigger challenge. How about hunting some humans for a change? This time you can only wear your Vault suits.	看起来你需要更大的挑战，要不要试试猎杀一下人类？这次你只能穿你的避难所制服。
+QuestLoc_TheMostDangerousGame_QuestLongDescription	Looks like you need a bigger challenge. How about hunting some humans for a change? This time you can only wear your Vault suits.	看起来你需要更大的挑战，要不要试试猎杀一下人类？这次你只能穿你的避难所连身衣。
 QuestLoc_TheMostDangerousGame_QuestName	The Most Dangerous Game	最危险的游戏
 QuestLoc_TheMostDangerousGame_QuestObjective_1	Kill the Raider Boss.	消灭掠夺者首领。
 QuestLoc_TheMostDangerousGame_QuestShortDescription	Kill the Raider Boss.	消灭掠夺者首领。
@@ -17060,7 +17060,7 @@ Shop_SeasonPass_Enclave_Blurb	"Unlock all the Season rewards:
 - 新的英克雷避难所房间[-][F7C531]主题[-]
 - [-][F7C531]新居民[-]及[-][F7C531]更多！[-]"
 Shop_SeasonPass_Enclave_Description	Get the most out of the season with this pass. Unlock the premium reward track, which includes a Vault Exterior THEME, two Enclave room THEMES, a new Legendary Dweller and more. You can claim the rewards in ALL your vaults.	使用此通行证充分享受赛季乐趣。解锁高级奖励赛道，内含避难所外观主题、两款英克雷房间主题、一名全新传奇居民等丰富奖励。您可以在您的所有避难所中领取这些奖励。
-Shop_SeasonPass_Enclave_Premium_Description	Raise your season pass to the next level. Get all the benefits from the regular pass plus the following: 25 Season Badges, new Cyberdog pet, new Enclave Officer Uniform, Autumn's Uniform, Heavy Vault Suit, Mutant Hunter Gear, Dragon's Maw, 2 Pet Carriers and 5,000 Caps.	将您的赛季通行证提升至更高等级。获得普通通行证的所有特权，外加以下内容：25枚赛季徽章、全新赛博狗宠物、全新英克雷军官制服、奥特姆上校的制服、重型避难所制服、变种人猎人装备、“龙胃”等离子喷枪、2个宠物笼子和5000瓶盖。
+Shop_SeasonPass_Enclave_Premium_Description	Raise your season pass to the next level. Get all the benefits from the regular pass plus the following: 25 Season Badges, new Cyberdog pet, new Enclave Officer Uniform, Autumn's Uniform, Heavy Vault Suit, Mutant Hunter Gear, Dragon's Maw, 2 Pet Carriers and 5,000 Caps.	将您的赛季通行证提升至更高等级。获得普通通行证的所有特权，外加以下内容：25枚赛季徽章、全新赛博狗宠物、全新英克雷军官制服、奥特姆上校的制服、重型避难所连身衣、变种人猎人装备、“龙胃”等离子喷枪、2个宠物笼子和5000瓶盖。
 Shop_SeasonPass_InstitutePremium_Blurb	"All the Benefits of the Season Pass plus:
   • Exclusive [-][F7C531]CURIE MISS NANNY[-] and [-][F7C531]NICK VALENTINE[-]
   • [-][F7C531]BONUS[-] Pets, Outfits and Weapons
@@ -17133,7 +17133,7 @@ Shop_SeasonPass_ShelterShowA_Premium_Blurb	"All the benefits of the Season Pass 
   • 独家[-][F7C531]巧手摄像先生[-]和[-][F7C531]装备[-]
   • [-][F7C531]额外[-]宠物、装备和武器
   • [-][F7C531]25枚徽章[-]立即提升赛季等级"
-Shop_SeasonPass_ShelterShowA_Premium_Description	Raise your season pass to the next level. Get all the benefits from the regular pass plus the following: 25 Season Badges, new Mr. Handycam helper, new Rollerfish pet, legendary Mainecoon, Lucky Formal Wear, an Expert Flight Suit, a Heavy Vault Suit, a Butcher Knife, a Lead Belcher, and 7,500 Caps.	将赛季通行证提升至新高度。获得普通通行证全部权益，外加以下内容：25枚赛季徽章、全新的巧手摄像先生助手、新的滚轮鱼宠物、传奇缅因猫、幸运正装、专家飞行服、重型避难所制服、屠刀、“吐铅者”旋转机枪，以及7500瓶盖。
+Shop_SeasonPass_ShelterShowA_Premium_Description	Raise your season pass to the next level. Get all the benefits from the regular pass plus the following: 25 Season Badges, new Mr. Handycam helper, new Rollerfish pet, legendary Mainecoon, Lucky Formal Wear, an Expert Flight Suit, a Heavy Vault Suit, a Butcher Knife, a Lead Belcher, and 7,500 Caps.	将赛季通行证提升至新高度。获得普通通行证全部权益，外加以下内容：25枚赛季徽章、全新的巧手摄像先生助手、新的滚轮鱼宠物、传奇缅因猫、幸运正装、专家飞行服、重型避难所连身衣、屠刀、“吐铅者”旋转机枪，以及7500瓶盖。
 Shop_SeasonPass_Title	SEASON PASS	赛季通行证
 Shop_StarterPack_Line1	Jumpstart your Vault with everything needed to get your underground life started quickly. Includes a Legendary Dweller, 2 Rare Dwellers, a Legendary Pet and a Mr. Handy. Plus Nuka-Cola Quantum and lots of Vault resources. Limit 1 per Vault.	给您配备一切所需，来快速开始地下生活。包括一位传奇居民、两位稀有居民、一只传奇宠物和一位巧手先生，另外还有量子核子可乐和大量避难所资源。每所避难所限购1份。
 Shop_StarterPack_Line2	Amazing Value	超值之选
@@ -17403,7 +17403,7 @@ Speech_Conversation_NPC1_Topic37	I wish I could learn another language. What abo
 Speech_Conversation_NPC1_Topic38	Don't get too close. I think I'm coming down with something.	不要靠得太近。我想我可能生病了。
 Speech_Conversation_NPC1_Topic39	Somebody stole my sweetroll!	有人偷了我的甜卷！
 Speech_Conversation_NPC1_Topic4	I've been thinking about making a cake for everyone. What flavor would be best?	我一直想给大家做一个蛋糕。什么口味最好呢？
-Speech_Conversation_NPC1_Topic40	I found a Vault Suit on the floor. What do you think it means?	我在地上发现了一套避难所制服。你觉得这意味着什么？
+Speech_Conversation_NPC1_Topic40	I found a Vault Suit on the floor. What do you think it means?	我在地上发现了一套避难所连身衣。你觉得这意味着什么？
 Speech_Conversation_NPC1_Topic41	My birthday's coming up. What are you going to get me?	我的生日快到了。你准备送我什么？
 Speech_Conversation_NPC1_Topic42	If Raiders attack, can we count on you in a fight?	要是掠夺者打过来，真动手时我们能指望你吗？
 Speech_Conversation_NPC1_Topic43	How's it going?	最近怎么样？
@@ -17708,7 +17708,7 @@ Speech_Generic_Dweller52	Is it true there are Vaults all across the world? Naaah
 Speech_Generic_Dweller53	I wonder how high the Vault numbers go...	不知道避难所的编号最大能排到多少……
 Speech_Generic_Dweller54	I'm special, gosh darn it. And someday, the Overseer WILL notice me.	我明明就很特别，真见鬼。总有一天，监督者一定会注意到我。
 Speech_Generic_Dweller55	Anybody need help with anything?	有人需要帮忙的吗？
-Speech_Generic_Dweller56	I wonder how a Vault Suit would look with cowboy boots.	我想知道避难所制服和牛仔靴搭配会是什么样子。
+Speech_Generic_Dweller56	I wonder how a Vault Suit would look with cowboy boots.	我想知道避难所连身衣和牛仔靴搭配会是什么样子。
 Speech_Generic_Dweller57	One thing they never tell you – are you supposed to wear underwear under the jumpsuit or not?	有一件事他们从未告诉你——连身衣里应该穿内裤吗？
 Speech_Generic_Dweller58	I don't care what everyone says. Getting my pilot's license is NOT a crazy pipe dream.	随别人怎么说，考下飞行执照才不是什么痴人说梦。
 Speech_Generic_Dweller59	Wait, is this my free time or my work time? I can't keep track anymore.	等等，这是我的休息时间还是工作时间？我已经乱套了。
@@ -17901,7 +17901,7 @@ Speech_LivingQuarter_PickupLines_45	Nuka-Cola's got nothin' on you, sugar.	甜�
 Speech_LivingQuarter_PickupLines_46	Like an irradiated post-apocalyptic parasitic organism, you are under my skin.	你就像一只受过辐射的后末日寄生生物，钻进我心里，怎么也摆脱不掉。
 Speech_LivingQuarter_PickupLines_47	Are you a book in the Vault library? 'Cause I am checking you out.	你是避难所图书馆里的一本书吗？因为我想把你借走。
 Speech_LivingQuarter_PickupLines_48	Come here often? I mean, we're all trapped down here, so I assume yes, but still...	经常来这儿？我是说，我们都被困在这里，所以应该是的，但还是……
-Speech_LivingQuarter_PickupLines_49	I'm a licensed Vault Suit inspector. I'm going to need to hug you VERY closely.	我是一个有执照的避难所制服检查员。我需要紧紧地拥抱你。
+Speech_LivingQuarter_PickupLines_49	I'm a licensed Vault Suit inspector. I'm going to need to hug you VERY closely.	我是一个有执照的避难所连身衣检查员。我需要紧紧地拥抱你。
 Speech_LivingQuarter_PickupLines_5	I've been thinking of you all day.	我一整天都在想你。
 Speech_LivingQuarter_PickupLines_50	You have beautiful thighs. Eyes! I meant eyes! But your thighs are nice too...	你的大腿真美。眼睛！我是说眼睛！不过你的大腿也很好看……
 Speech_LivingQuarter_PickupLines_51	Your teeth are so shiny and beautiful. Like a skeleton that's been picked clean.	你的牙齿是那么闪亮和美丽。像一个被清理干净的骷髅。
