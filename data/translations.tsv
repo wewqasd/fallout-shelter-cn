@@ -1169,7 +1169,7 @@ Message_TutorialPopup_24_Body_Part1_Xbox	当勾形图标出现时，像选择居
 Pet_Carrier_PopUp_Footnote	*不保证一定有毛。
 Button_StartQuest	开始任务
 QuestLoc_FriendlySettlement_Conversation_2C_NPCStart_1	很高兴你们来了。这个定居点致力于保护书籍。
-QuestLoc_SynthsforSale_Conversation_1_NPCEnd_4	这些连体衣就是暴露你们的破绽，对吧？谢谢你的建议。
+QuestLoc_SynthsforSale_Conversation_1_NPCEnd_4	这些连身衣就是暴露你们的破绽，对吧？谢谢你的建议。
 Weapon_Name_GaussRifle_Hardened	硬化型高斯步枪
 QuestLoc_GameShowGauntletI_Conversation_3_Team_3	狗肉。
 QuestLoc_DeathclawDeeLite_3_Question1_Choice1	你的，嗯，同类袭击了我们的旅馆。
@@ -5490,7 +5490,7 @@ Message_TutorialPopup_BuildUltraciteMine_Body	您的避难所建立在一种名�
 
 您需要它们来抵御辐尸人！
 Message_Tutorial_UltraciteWeaponCraftingCraftingMessage	{点击}{制造按钮}来{打开}{制造菜单}。
-Weapon_Name_ButcherKnife	屠夫的刀
+Weapon_Name_ButcherKnife	屠刀
 QuestLoc_ParleyTime_Conversation_3_NPCEnd_4	只是……抱歉……只是我会杀了他，然后成为至高无上的统治者。
 Message_Tutorial_48_PC	{怀孕的居民}已经准备好生产了！{点击}她头上的{图标}来欢迎避难所的{新成员}。
 QuestLoc_ASettlerNeedsYourHelp_Conversation_1_NPCEnd_3	“一分钟内响应，保护人民。”这就是义勇军的初衷。
@@ -12718,7 +12718,7 @@ Outfit_Name_EnclavePowerArmor	英克雷动力装甲
 Outfit_Name_KelloggsOutfit	克罗格的护甲
 Outfit_Name_MojaveWastelandSurvivor	莫哈维废土幸存者
 Outfit_Name_OrionsExplorerGear	奥赖恩的探险家服装
-Outfit_Name_OverseerClaffJumpsuit	先驱监督者连体服
+Outfit_Name_OverseerClaffJumpsuit	先驱监督者连身衣
 Outfit_Name_PaladinDansesPowerArmor	圣骑士丹斯的动力装甲
 Outfit_Name_PaladinDansesPowerArmorWithHelmet	圣骑士丹斯的动力装甲
 Outfit_Name_RegsDirtyBlackSuit	雷格斯的肮脏黑西装
@@ -14110,7 +14110,7 @@ QuestLoc_INS_QL3_Betrayal_3_Room4_Question_Line3	它们只是机器。
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1	你们是谁？是来救我们的吗？
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Answer0	太好了，多谢！
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Answer1	所以，你是说……他们可能说得对？我得好好想想这事！
-QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Answer2	还真没什么能拿来感谢的。除非你想要这件汗津津的旧连体服！
+QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Answer2	还真没什么能拿来感谢的。除非你想要这件汗津津的旧连身衣！
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Choice0	我不在乎你是谁。走吧。
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Choice1	合成人的程序设定就是让它们以为自己也是人类。
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Choice2	你们得救了。有什么要感谢我们的吗？
@@ -14903,7 +14903,7 @@ Shop_SeasonPass_ShelterShowA_Premium_Description	将赛季通行证提升至新�
 Shop_SeasonPass_ShelterShowA_Blurb	解锁所有赛季奖励：
   • 全新避难所外观[-][F7C531]主题[-]
   • 全新监督者办公室[-][F7C531]主题[-]
-  • [-][F7C531]宽边炮武器[-]及[-][F7C531]更多！[-]
+  • [-][F7C531]舰炮枪武器[-]及[-][F7C531]更多！[-]
 Shop_SeasonPass_ShelterShowA_Description	用通行证获取赛季最大收益。解锁高级奖励赛道，包含避难所外观主题、监督者办公室主题、全新独家物品等更多内容。奖励可在所有避难所领取。
 ShelterShowA_IntroPopup_Title	“避难所游戏”赛季来袭！
 ShelterShowA_IntroPopup_Body	在本季全新的实验避难所中考验你的监督者本领吧！实验避难所会带来全新变数和独特奖励。赛季只持续短短一段时间——别错过了！
@@ -14922,8 +14922,8 @@ Pet_Rollerfish	滚轮鱼
 Pet_Description_Rollerfish	这条鱼操控机器人身体的本事，似乎跟任何人脑不相上下。
 Bonus_QuestCapsBoost	+{0}%任务瓶盖奖励
 Bonus_SurvivalGuide_QuestCapsBoost	任务瓶盖
-Outfit_Name_VaultHazmatSuit	避难所科技防化服
-Outfit_Description_VaultHazmatSuit	避难所连体服上随手扣了顶防化头盔。上镜效果一流。
+Outfit_Name_VaultHazmatSuit	避难所科技核生化防护服
+Outfit_Description_VaultHazmatSuit	避难所连身衣上随手扣了顶核生化防护头盔。上镜效果一流。
 Outfit_Name_VaultExecSuit	避难所科技高管制服
 Outfit_Description_VaultExecSuit	给高级官员穿的避难所科技初级高管制服。对一位整天把“合作”挂在嘴边的家伙来说，穿上它正好能秀一把自己有多顺从。
 Outfit_Name_HostSuit	节目主持人西装
@@ -15629,8 +15629,8 @@ QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Choice0	避难所科技
 QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Answer0	没错！我们那套最先进、无论如何都能保你平安的技术，天下第一！
 QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Choice1	罗伯科
 QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Answer1	不对！罗伯科和豪斯先生是好朋友，可论可靠，谁也比不过避难所科技。
-QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Choice2	通用原子能
-QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Answer2	不对！答案是避难所科技。不过通用原子能倒是够意思，给我们的节目造出了巧手摄像先生。
+QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Choice2	通用原子国际
+QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Answer2	不对！答案是避难所科技。不过通用原子国际倒是够意思，给我们的节目造出了巧手摄像先生。
 QuestLoc_SSA_Drills_Intelligence_3_QuestName	智力：一起去购物！
 QuestLoc_SSA_Drills_Intelligence_3_QuestLongDesc	你在购物中心。你的祖母、你最好的朋友，还有一个完全陌生的人，买东西时都遇到了麻烦。替他们动动脑子吧。
 QuestLoc_SSA_Drills_Intelligence_3_QuestShortDesc	在商场里算算钱。
@@ -16211,7 +16211,7 @@ QuestLoc_SSA_MG2_Room2_Question_Line1_Choice1	那我就不打扰你们这对小�
 QuestLoc_SSA_MG2_Room2_Question_Line1_Answer1	啊，用幽默掩饰自己的贝塔行为。真有意思！
 QuestLoc_SSA_MG2_Room2_Question_Line1_Choice2	我倒也不介意亲自咬吉姆一口。
 QuestLoc_SSA_MG2_Room2_Question_Line1_Answer2	真的？你要是真咬，介意我在旁边观察做笔记吗？
-QuestLoc_SSA_MG2_Room4_Question_Line1	<对同伴说> 特莱曼先生，你也许是个表演家，但你确实有那份天赋。
+QuestLoc_SSA_MG2_Room4_Question_Line1	<对同伴说> 泰勒曼先生，你也许是个表演家，但你确实有那份天赋。
 QuestLoc_SSA_MG2_Room4_Question_Line2	我能感知真相。你和我是一样的，都与超自然力量相连。
 QuestLoc_SSA_MG2_Room4_Question_Line3	你选择了娱乐之路，当了个幻术师。
 QuestLoc_SSA_MG2_Room4_Question_Line4	而我做灵媒的工作，要更私密一些。
@@ -16416,7 +16416,7 @@ QuestLoc_SSA_ThinkTank_Room5_Question_Line2	真该好好读读那些小字条款
 QuestLoc_SSA_ThinkTank_Room6_Question_Line1	你知道吗，末日是一种思维方式。
 QuestLoc_SSA_ThinkTank_Room6_Question_Line2	外面世界会变成什么样，所有模拟都归我管。
 QuestLoc_SSA_ThinkTank_Room6_Question_Line3	喜欢我布置的这套吗？
-QuestLoc_SSA_ThinkTank_Room6_Question_Line4	我甚至为“末日降临日”画了套超写实的图纸。
+QuestLoc_SSA_ThinkTank_Room6_Question_Line4	我甚至为“辐射日”画了套超写实的图纸。
 QuestLoc_SSA_ThinkTank_Room6_Question_Line5	那你说，给我的奖励也在计划之内吗？
 QuestLoc_SSA_ThinkTank_Room6_Question_Line1_Choice0	小心那份炸弹方案，万一有人当真了，真把它实施了。
 QuestLoc_SSA_ThinkTank_Room6_Question_Line1_Answer0	你能想象吗？就因为一个文书失误，整个世界被核平了？我喜欢你的幽默。
@@ -16654,7 +16654,7 @@ MrHandycamDialog_Wasteland_30	凭什么什么都得我去捡？我是艺术家�
 MrHandycamDialog_Wasteland_31	瞧瞧这是些什么？一家人？骷髅爸爸、骷髅妈妈，还有两具可爱的小骷髅宝宝。
 MrHandycamDialog_Wasteland_32	看哪，一只泥沼蟹女王！我得悄悄靠近些，找个更好的机位。
 MrHandycamDialog_Wasteland_33	那是个尸鬼剧组成员吗？这就证明了，巧手摄像先生可比血肉之躯可靠多了。
-MrHandycamDialog_Wasteland_34	我到底该忠于谁？我明明是通用原子造出来的，身上却挂着避难所科技的涂装。
+MrHandycamDialog_Wasteland_34	我到底该忠于谁？我明明是通用原子国际造出来的，身上却挂着避难所科技的涂装。
 MrHandycamDialog_Wasteland_35	我的镜头上沾了块污渍。可在这废土上，上哪儿找镜头清洁剂去？
 MrHandycamDialog_Wasteland_36	没有导演给出调度，我总觉得有点找不着方向。
 MrHandycamDialog_Wasteland_37	真庆幸我升级了变焦。从这儿几乎能看见避难所了。
@@ -16665,7 +16665,7 @@ MrHandycamDialog_Wasteland_40	正在勘察拍摄场地。
 MrHandycamDialog_Wasteland_41	正在物色下一批明星！
 MrHandycamDialog_Wasteland_42	那些掠夺者穿着机器人装甲。吓人。刺激！
 MrHandycamDialog_Wasteland_43	今天的类型片：公路片。
-MrHandycamDialog_Wasteland_44	这只吞饮兽看样子正要给那位定居者一个大大的吻。浪漫！
+MrHandycamDialog_Wasteland_44	这只嗜吞螈看样子正要给那位定居者一个大大的吻。浪漫！
 MrHandycamDialog_Wasteland_45	这边跟其他方向也半斤八两。
 MrHandycamDialog_Wasteland_46	嗯，左还是右？我猜是往……右。
 MrHandycamDialog_Wasteland_47	嗯，左还是右？我猜是往……左。
@@ -16729,7 +16729,7 @@ MrHandycamDialog_WaterPlant_01	我琢磨着往水里加点小东西，图个…�
 MrHandycamDialog_WaterPlant_02	我琢磨着往水里加点小东西，图个……乐子。
 MrHandycamDialog_WaterPurification_01	干净、纯净的水。真是乏味得可怕。
 MrHandycamDialog_WaterPurification_02	干净、纯净的水。真是乏味得可怕。
-Weapon_Name_Broadsider	宽边炮
+Weapon_Name_Broadsider	舰炮枪
 Weapon_Description_Broadsider	这是一门舰炮，只是没装在船上。你可以亲手端着它，朝敌人开火。太酷了。
 Message_TutorialPopup_SSA_Title	避难所游戏
 Message_TutorialPopup_SSA_Top	31 名参赛者将加入你的避难所。
@@ -18246,7 +18246,7 @@ OELoc_SSA_Meet_001_ChoiceBReaction	那种东西我可从来不碰。
 OELoc_SSA_Meet_002_Title	认识参赛者：红釜
 OELoc_SSA_Meet_002_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_002_ChoiceATitle	公开他们的试镜录像
-OELoc_SSA_Meet_002_ChoiceADescription	[i][12FF15]“我老家的人说得一点没错：我就是货真价实的格拉夫顿怪物。他们最好照我说的办，不然我就开砸了。”[/i]
+OELoc_SSA_Meet_002_ChoiceADescription	[i][12FF15]“我老家的人说得一点没错：我就是货真价实的格拉夫顿怪兽。他们最好照我说的办，不然我就开砸了。”[/i]
 
    [0ECC11]   [+CAPS]
 OELoc_SSA_Meet_002_ChoiceAReaction	安保就该归我管。乖乖排队站好，你就不会有事。
@@ -18330,7 +18330,7 @@ OELoc_SSA_Meet_008_ChoiceBReaction	她就是个一心想当独裁者的货色。
 OELoc_SSA_Meet_009_Title	认识参赛者：珍妮·托雷斯
 OELoc_SSA_Meet_009_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_009_ChoiceATitle	听听他们的内心想法
-OELoc_SSA_Meet_009_ChoiceADescription	[i][12FF15]“要是我的水平够格把避难所大学打扫干净，那我也够格进他们那所避难所。”[/i]
+OELoc_SSA_Meet_009_ChoiceADescription	[i][12FF15]“要是我的水平够格把避难所科技大学打扫干净，那我也够格进他们那所避难所。”[/i]
 
    [0ECC11]   [+CAPS]
 OELoc_SSA_Meet_009_ChoiceAReaction	这屋子真脏。给我把拖把，我来收拾干净。
@@ -18363,7 +18363,7 @@ OELoc_SSA_Meet_011_ChoiceBDescription	[i][12FF15]肖曾拒绝签下避难所科�
 
    [0ECC11]   [+CAPS]
 OELoc_SSA_Meet_011_ChoiceBReaction	可我怎么觉得，避难所科技嘴上这么说，心里还是记着仇的。
-OELoc_SSA_Meet_012_Title	认识参赛者：祖勒菲娅·阿巴西
+OELoc_SSA_Meet_012_Title	认识参赛者：祖尔菲娅·阿巴西
 OELoc_SSA_Meet_012_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_012_ChoiceATitle	拍摄他们的自述镜头
 OELoc_SSA_Meet_012_ChoiceADescription	[i][12FF15]“作为组织心理学家，我的专业简直是为这件事量身定做的。我会让这伙杂牌军像上足了油的机器一样转起来。”[/i]
@@ -18371,7 +18371,7 @@ OELoc_SSA_Meet_012_ChoiceADescription	[i][12FF15]“作为组织心理学家，�
    [0ECC11]   [+CAPS]
 OELoc_SSA_Meet_012_ChoiceAReaction	说真的，监督者该由我来当。
 OELoc_SSA_Meet_012_ChoiceBTitle	揭晓他们入选的原因
-OELoc_SSA_Meet_012_ChoiceBDescription	[i][12FF15]祖勒菲娅在避难所科技的一家分部证明过自己。她很有希望赢下这场比赛。[/i]
+OELoc_SSA_Meet_012_ChoiceBDescription	[i][12FF15]祖尔菲娅在避难所科技的一家分部证明过自己。她很有希望赢下这场比赛。[/i]
 
    [0ECC11]   [+CAPS]
 OELoc_SSA_Meet_012_ChoiceBReaction	切……照我看，心理学家全是忽悠。

@@ -3451,7 +3451,7 @@ MrHandycamDialog_Wasteland_30	Why do I have to collect everything? I am an artis
 MrHandycamDialog_Wasteland_31	What do we have here? A family? Papa skeleton, mama skeleton, and two adorable baby skeletons.	瞧瞧这是些什么？一家人？骷髅爸爸、骷髅妈妈，还有两具可爱的小骷髅宝宝。
 MrHandycamDialog_Wasteland_32	Behold, a Mirelurk Queen! I shall sneak closer for a better angle.	看哪，一只泥沼蟹女王！我得悄悄靠近些，找个更好的机位。
 MrHandycamDialog_Wasteland_33	Is that a ghoul crewman? Proof that a Mr. Handycam is far more reliable than flesh and bone.	那是个尸鬼剧组成员吗？这就证明了，巧手摄像先生可比血肉之躯可靠多了。
-MrHandycamDialog_Wasteland_34	Where does my loyalty lie? I am a General Atomics creation, yet I bear the colors of Vault-Tec.	我到底该忠于谁？我明明是通用原子造出来的，身上却挂着避难所科技的涂装。
+MrHandycamDialog_Wasteland_34	Where does my loyalty lie? I am a General Atomics creation, yet I bear the colors of Vault-Tec.	我到底该忠于谁？我明明是通用原子国际造出来的，身上却挂着避难所科技的涂装。
 MrHandycamDialog_Wasteland_35	I have a smudge on my lens. Now, where might one find a lens cleaner in the Wasteland?	我的镜头上沾了块污渍。可在这废土上，上哪儿找镜头清洁剂去？
 MrHandycamDialog_Wasteland_36	I feel a bit lost without stage direction.	没有导演给出调度，我总觉得有点找不着方向。
 MrHandycamDialog_Wasteland_37	I'm glad I upgraded my zoom. I can almost see the Vault from here.	真庆幸我升级了变焦。从这儿几乎能看见避难所了。
@@ -3462,7 +3462,7 @@ MrHandycamDialog_Wasteland_40	Scouting filming locations.	正在勘察拍摄场�
 MrHandycamDialog_Wasteland_41	Hunting for the next generation of stars!	正在物色下一批明星！
 MrHandycamDialog_Wasteland_42	Those raiders are wearing robot armor. Frightening. Thrilling!	那些掠夺者穿着机器人装甲。吓人。刺激！
 MrHandycamDialog_Wasteland_43	Today's genre: the road-trip movie.	今天的类型片：公路片。
-MrHandycamDialog_Wasteland_44	This Gulper looks like it's giving that settler one big kiss. Romance!	这只吞饮兽看样子正要给那位定居者一个大大的吻。浪漫！
+MrHandycamDialog_Wasteland_44	This Gulper looks like it's giving that settler one big kiss. Romance!	这只嗜吞螈看样子正要给那位定居者一个大大的吻。浪漫！
 MrHandycamDialog_Wasteland_45	This direction looks as good as any.	这边跟其他方向也半斤八两。
 MrHandycamDialog_Wasteland_46	Hmmm. Left or right? I think... right.	嗯，左还是右？我猜是往……右。
 MrHandycamDialog_Wasteland_47	Hmmm. Left or right? I think... left.	嗯，左还是右？我猜是往……左。
@@ -5281,7 +5281,7 @@ OELoc_SSA_Meet_001_Description	Time to get to know one of our Dwellers.	是时�
 OELoc_SSA_Meet_001_Title	MEET THE CONTESTANTS: MALLORY GRANT	认识参赛者：马洛里·格兰特
 OELoc_SSA_Meet_002_ChoiceADescription	"[i][12FF15]What they say in my hometown is true: I am the REAL Grafton Monster. They better do as I say, or I'll start smashing.[/i]
 
-   [0ECC11]   [+CAPS]"	"[i][12FF15]“我老家的人说得一点没错：我就是货真价实的格拉夫顿怪物。他们最好照我说的办，不然我就开砸了。”[/i]
+   [0ECC11]   [+CAPS]"	"[i][12FF15]“我老家的人说得一点没错：我就是货真价实的格拉夫顿怪兽。他们最好照我说的办，不然我就开砸了。”[/i]
 
    [0ECC11]   [+CAPS]"
 OELoc_SSA_Meet_002_ChoiceAReaction	I should be in charge of security. Stay in line and nothing bad will happen to you.	安保就该归我管。乖乖排队站好，你就不会有事。
@@ -5393,7 +5393,7 @@ OELoc_SSA_Meet_008_Description	Time to get to know one of our Dwellers.	是时�
 OELoc_SSA_Meet_008_Title	MEET THE CONTESTANTS: HELENA MEDVEDEVA	认识参赛者：海伦娜·梅德韦杰娃
 OELoc_SSA_Meet_009_ChoiceADescription	"[i][12FF15]“If I am good enough to keep Vault University clean, I am good enough for their Vault.”[/i]
 
-   [0ECC11]   [+CAPS]"	"[i][12FF15]“要是我的水平够格把避难所大学打扫干净，那我也够格进他们那所避难所。”[/i]
+   [0ECC11]   [+CAPS]"	"[i][12FF15]“要是我的水平够格把避难所科技大学打扫干净，那我也够格进他们那所避难所。”[/i]
 
    [0ECC11]   [+CAPS]"
 OELoc_SSA_Meet_009_ChoiceAReaction	This room is dirty. Give me a mop so I can clean it up.	这屋子真脏。给我把拖把，我来收拾干净。
@@ -5448,13 +5448,13 @@ OELoc_SSA_Meet_012_ChoiceAReaction	Honestly, I should have been named Overseer.	
 OELoc_SSA_Meet_012_ChoiceATitle	FILM THEIR TALKING HEAD	拍摄他们的自述镜头
 OELoc_SSA_Meet_012_ChoiceBDescription	"[i][12FF15]Zulfani proved herself in one of Vault-Tec's branches. She is a strong candidate to win the contest.[/i]
 
-   [0ECC11]   [+CAPS]"	"[i][12FF15]祖勒菲娅在避难所科技的一家分部证明过自己。她很有希望赢下这场比赛。[/i]
+   [0ECC11]   [+CAPS]"	"[i][12FF15]祖尔菲娅在避难所科技的一家分部证明过自己。她很有希望赢下这场比赛。[/i]
 
    [0ECC11]   [+CAPS]"
 OELoc_SSA_Meet_012_ChoiceBReaction	Pff… psychologists are all hacks in my book.	切……照我看，心理学家全是忽悠。
 OELoc_SSA_Meet_012_ChoiceBTitle	REVEAL THE REASON BEHIND THEIR SELECTION	揭晓他们入选的原因
 OELoc_SSA_Meet_012_Description	Time to get to know one of our Dwellers.	是时候认识一下我们的一位居民了。
-OELoc_SSA_Meet_012_Title	MEET THE CONTESTANTS: ZULFIYA ABBASI	认识参赛者：祖勒菲娅·阿巴西
+OELoc_SSA_Meet_012_Title	MEET THE CONTESTANTS: ZULFIYA ABBASI	认识参赛者：祖尔菲娅·阿巴西
 OELoc_SSA_Meet_013_ChoiceADescription	"[i][12FF15]“I don't care much about living in a Vault. I'm here because it sounds risky and fun.”[/i]
 
    [0ECC11]   [+CAPS]"	"[i][12FF15]“住不住避难所，我倒不太在乎。我来这儿，是因为听上去又危险又好玩。”[/i]
@@ -5896,7 +5896,7 @@ Outfit_Description_Vault33Suit	The style of the future, as seen on TV!	电视上
 Outfit_Description_Vault66Suit	[Placeholder Vault66Suit Outfit Description]	66号避难所的标配制服。
 Outfit_Description_Vault99Suit	[Placeholder Vault99Suit Outfit Description]	99号避难所的标配制服。
 Outfit_Description_VaultExecSuit	Vault-Tec junior executive suit for senior officers. A good show of compliance for one preaching cooperation.	给高级官员穿的避难所科技初级高管制服。对一位整天把“合作”挂在嘴边的家伙来说，穿上它正好能秀一把自己有多顺从。
-Outfit_Description_VaultHazmatSuit	A HAZMAT helmet slapped onto a Vault Jumpsuit. Looks great on camera.	避难所连体服上随手扣了顶防化头盔。上镜效果一流。
+Outfit_Description_VaultHazmatSuit	A HAZMAT helmet slapped onto a Vault Jumpsuit. Looks great on camera.	避难所连身衣上随手扣了顶核生化防护头盔。上镜效果一流。
 Outfit_Description_VaultSecurityOutfit	Sometimes it takes more than a memo to enforce vault security.	有时候，除了备忘录，还需要更多手段来加强避难所的安全性。
 Outfit_Description_Vest	Break some hearts with the smartest look in the Vault.	用避难所里最潇洒的穿着让心碎成一片。
 Outfit_Description_WaitressUniform	Comes with a side of lip, a sprinkling of sass, and a bottomless cup.	附赠几分俏皮、几分泼辣，还有一只永远续杯的杯子。
@@ -6022,7 +6022,7 @@ Outfit_Name_NCRPowerArmor	NCR Power Armor	新加州共和国动力装甲
 Outfit_Name_NCR_Ranger	NCR Ranger Outfit	新加州共和国游骑兵制服
 Outfit_Name_NinjaSuit	Ninja Outfit	忍者装
 Outfit_Name_OrionsExplorerGear	Orion's Explorer Gear	奥赖恩的探险家服装
-Outfit_Name_OverseerClaffJumpsuit	Pioneer Overseer Suit	先驱监督者连体服
+Outfit_Name_OverseerClaffJumpsuit	Pioneer Overseer Suit	先驱监督者连身衣
 Outfit_Name_PaladinDansesPowerArmor	Paladin Danse's Power Armor	圣骑士丹斯的动力装甲
 Outfit_Name_PaladinDansesPowerArmorWithHelmet	Paladin Danse's Power Armor	圣骑士丹斯的动力装甲
 Outfit_Name_PaladinJacket	BoS Paladin Jacket	兄弟会圣骑士夹克
@@ -6104,7 +6104,7 @@ Outfit_Name_Vault33Suit	Vault 33 Suit	33号避难所制服
 Outfit_Name_Vault66Suit	[Placeholder Vault66Suit Outfit Name]	66号避难所制服
 Outfit_Name_Vault99Suit	[Placeholder Vault99Suit Outfit Name]	99号避难所制服
 Outfit_Name_VaultExecSuit	Vault-Tec Executive Suit	避难所科技高管制服
-Outfit_Name_VaultHazmatSuit	Vault-Tec HAZMAT Suit	避难所科技防化服
+Outfit_Name_VaultHazmatSuit	Vault-Tec HAZMAT Suit	避难所科技核生化防护服
 Outfit_Name_VaultSecurityOutfit	Vault Security Outfit	避难所保安制服
 Outfit_Name_Vest	Post-War Casanova	战后花花公子装
 Outfit_Name_WaitressUniform	Waitress Uniform	女服务员制服
@@ -10596,7 +10596,7 @@ QuestLoc_INS_QL3_Betrayal_3_Room4_Question_Line3	They're just machines.	它们�
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1	Who are you? Did you come to save us?	你们是谁？是来救我们的吗？
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Answer0	Well, thanks a bunch!	太好了，多谢！
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Answer1	So, you mean… they might be right? I have to go think about this!	所以，你是说……他们可能说得对？我得好好想想这事！
-QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Answer2	Not really. Unless you want this sweaty old jumpsuit!	还真没什么能拿来感谢的。除非你想要这件汗津津的旧连体服！
+QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Answer2	Not really. Unless you want this sweaty old jumpsuit!	还真没什么能拿来感谢的。除非你想要这件汗津津的旧连身衣！
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Choice0	I don't care who you are. Just go.	我不在乎你是谁。走吧。
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Choice1	Synths are programmed to think they're human.	合成人的程序设定就是让它们以为自己也是人类。
 QuestLoc_INS_QL3_Betrayal_3_Room5_Question_Line1_Choice2	You're saved. Got anything to thank us with?	你们得救了。有什么要感谢我们的吗？
@@ -13355,10 +13355,10 @@ QuestLoc_SSA_Drills_Intelligence_2_Room5_Question_Line4	What US city saw the big
 QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1	Hello, friend. I'm Sally, a Vault-Tec representative.	你好，朋友。我是莎莉，避难所科技的代表。
 QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Answer0	That's right! Nothing beats our state-of-the-art, keep-you-safe-no-matter-what technology!	没错！我们那套最先进、无论如何都能保你平安的技术，天下第一！
 QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Answer1	Nope! Robco and Mr. House are close friends, but nothing beats Vault-Tec reliability.	不对！罗伯科和豪斯先生是好朋友，可论可靠，谁也比不过避难所科技。
-QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Answer2	No! The answer is Vault-Tec. Though it was nice of GA to create the Handycam for our show.	不对！答案是避难所科技。不过通用原子能倒是够意思，给我们的节目造出了巧手摄像先生。
+QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Answer2	No! The answer is Vault-Tec. Though it was nice of GA to create the Handycam for our show.	不对！答案是避难所科技。不过通用原子国际倒是够意思，给我们的节目造出了巧手摄像先生。
 QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Choice0	Vault-Tec	避难所科技
 QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Choice1	RobCo	罗伯科
-QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Choice2	General Atomics	通用原子能
+QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line1_Choice2	General Atomics	通用原子国际
 QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line2	I have a question for you, sponsored by none other than Vault-Tec itself!	我有个问题要问你，本问题由避难所科技本尊赞助！
 QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line3	Of course, this whole show is a Vault-Tec enterprise, but… anyway!	当然，整个节目本来就是避难所科技自家办的，不过……算了，不提了！
 QuestLoc_SSA_Drills_Intelligence_2_Room6_Question_Line4	Here it is: what is the greatest incorporated company active in the United States?	问题来了：美国境内最伟大的公司是哪一家？
@@ -14023,7 +14023,7 @@ QuestLoc_SSA_MG2_Room2_Question_Line1_Choice2	I wouldn't mind taking a bite out 
 QuestLoc_SSA_MG2_Room2_Question_Line2	At the height of his rut, circling me as if I were his next mate.	在他发情期最亢奋的时候，绕着我打转，好像我是他的下一个交配对象。
 QuestLoc_SSA_MG2_Room2_Question_Line3	Nothing I can't handle. I am a wildlife specialist, after all.	没什么我搞不定的。毕竟我是野生动物专家嘛。
 QuestLoc_SSA_MG2_Room2_Question_Line4	Name's Mathilda, by the way.	顺便说一句，我叫玛蒂尔达。
-QuestLoc_SSA_MG2_Room4_Question_Line1	<Speaking to her companion> Mr. Telemann, you may be a showman, but you have the Gift.	<对同伴说> 特莱曼先生，你也许是个表演家，但你确实有那份天赋。
+QuestLoc_SSA_MG2_Room4_Question_Line1	<Speaking to her companion> Mr. Telemann, you may be a showman, but you have the Gift.	<对同伴说> 泰勒曼先生，你也许是个表演家，但你确实有那份天赋。
 QuestLoc_SSA_MG2_Room4_Question_Line1_Answer0	But I can see the warmth in your heart. You have nothing to fear.	但我能看见你心里的温暖。你没什么好怕的。
 QuestLoc_SSA_MG2_Room4_Question_Line1_Answer1	I knew you'd say that.	我就知道你会这么说。
 QuestLoc_SSA_MG2_Room4_Question_Line1_Answer2	Certainly, just give me a... oh! OH! NOOOOO! Oh, the humanity! Sorry, I need to lie down. I will meet you at the Vault.	当然可以，只要给我……哦！哦！不——！天哪，太惨了！抱歉，我得躺一会儿。咱们避难所见。
@@ -14167,7 +14167,7 @@ QuestLoc_SSA_ThinkTank_Room6_Question_Line1_Choice2	More than that: it's the who
 QuestLoc_SSA_ThinkTank_Room6_Question_Line1_Choice3	The plan will go awry without me playing a part in it.	要是没我参与，这计划准得出岔子。
 QuestLoc_SSA_ThinkTank_Room6_Question_Line2	I am in charge of all simulation of what the world beyond would look like.	外面世界会变成什么样，所有模拟都归我管。
 QuestLoc_SSA_ThinkTank_Room6_Question_Line3	Do you like my setup?	喜欢我布置的这套吗？
-QuestLoc_SSA_ThinkTank_Room6_Question_Line4	I even drew ultra-realistic plans for a Fallout Day.	我甚至为“末日降临日”画了套超写实的图纸。
+QuestLoc_SSA_ThinkTank_Room6_Question_Line4	I even drew ultra-realistic plans for a Fallout Day.	我甚至为“辐射日”画了套超写实的图纸。
 QuestLoc_SSA_ThinkTank_Room6_Question_Line5	So tell me, is a reward from me part of the plan?	那你说，给我的奖励也在计划之内吗？
 QuestLoc_SSA_VIPs_QuestLongDesc	The final three contestants are eagerly awaiting their escort to join the fray. Without a doubt, they consider themselves la crème de la crème.	最后三名参赛者正迫不及待地等人护送他们加入混战。毫无疑问，他们都自认是人中龙凤。
 QuestLoc_SSA_VIPs_QuestName	A Summit of Self-Importance	自命不凡的峰会
@@ -15034,7 +15034,7 @@ QuestLoc_SynthinaPinch_RaiderLine_2	Oh no, the Synths are mine! I'm gonna get a 
 QuestLoc_SynthsforSale_Conversation_1_NPCEnd_1	Maybe not, but we'll take our chances!	也许不会吧，但我们想试试看！
 QuestLoc_SynthsforSale_Conversation_1_NPCEnd_2	Oh my gosh, you can't just ask someone if they're robots!	哦我的天！你怎么能直接去问他们是不是机器人呢！
 QuestLoc_SynthsforSale_Conversation_1_NPCEnd_3	You know, I... uhh... I'm just not sure! How strange.	你知道嘛，我……呃……我真的不确定！真奇怪。
-QuestLoc_SynthsforSale_Conversation_1_NPCEnd_4	The jumpsuits are kind of a giveaway, aren't they? Thanks for the advice.	这些连体衣就是暴露你们的破绽，对吧？谢谢你的建议。
+QuestLoc_SynthsforSale_Conversation_1_NPCEnd_4	The jumpsuits are kind of a giveaway, aren't they? Thanks for the advice.	这些连身衣就是暴露你们的破绽，对吧？谢谢你的建议。
 QuestLoc_SynthsforSale_Conversation_1_NPCStart_1	Thank you so much. There was no way we could go back!	非常感谢。我们是不可能回头的！
 QuestLoc_SynthsforSale_Conversation_1_NPCStart_2	We'll have to find someplace to hide and lay low for a while.	我们必须找个地方躲起来，保持低调。
 QuestLoc_SynthsforSale_Conversation_1_NPCStart_3	But at least now we have a chance at a normal life.	但是至少现在我们有机会过上正常的生活。
@@ -17124,7 +17124,7 @@ Shop_SeasonPass_ShelterShowA_Blurb	"Unlock all the Season rewards:
   • [-][F7C531]BROADSIDER WEAPON[-] and [-][F7C531]MORE![-]"	"解锁所有赛季奖励：
   • 全新避难所外观[-][F7C531]主题[-]
   • 全新监督者办公室[-][F7C531]主题[-]
-  • [-][F7C531]宽边炮武器[-]及[-][F7C531]更多！[-]"
+  • [-][F7C531]舰炮枪武器[-]及[-][F7C531]更多！[-]"
 Shop_SeasonPass_ShelterShowA_Description	Get the most out of the season with this pass. Unlock the premium reward track, which includes a Vault Exterior THEME, an Overseer's Office THEME, new exclusive items, and more. You can claim the rewards in ALL your vaults.	用通行证获取赛季最大收益。解锁高级奖励赛道，包含避难所外观主题、监督者办公室主题、全新独家物品等更多内容。奖励可在所有避难所领取。
 Shop_SeasonPass_ShelterShowA_Premium_Blurb	"All the benefits of the Season Pass plus:
   • Exclusive [-][F7C531]MR. HANDYCAM[-] and [-][F7C531]OUTFIT[-]
@@ -19398,9 +19398,9 @@ Weapon_Name_BOSAssaultRifle_Hardened	Hardened BOS Assault Rifle	加固的兄弟�
 Weapon_Name_BOSAssaultRifle_Rusty	Rusty BOS Assault Rifle	生锈的兄弟会突击步枪
 Weapon_Name_BaseballBat	Baseball Bat	棒球棍
 Weapon_Name_BoomMic	Boom Mic	吊杆麦克风
-Weapon_Name_Broadsider	Broadsider	宽边炮
+Weapon_Name_Broadsider	Broadsider	舰炮枪
 Weapon_Name_ButchPistol	Butch's Pistol	布奇的手枪
-Weapon_Name_ButcherKnife	Butcher Knife	屠夫的刀
+Weapon_Name_ButcherKnife	Butcher Knife	屠刀
 Weapon_Name_CombatShotgun	Combat Shotgun	战斗霰弹枪
 Weapon_Name_CombatShotgun_CharonsShotgun	Charon's Shotgun	卡戎的霰弹枪
 Weapon_Name_CombatShotgun_DoubleBarrelled	Double-Barrel Combat Shotgun	双筒战斗霰弹枪
