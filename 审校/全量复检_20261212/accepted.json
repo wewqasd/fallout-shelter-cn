@@ -1,0 +1,914 @@
+[
+ {
+  "idx": 1,
+  "key": "ContestWidget_Progress",
+  "current": "回合 {0}/{1}",
+  "new": "回合{0}/{1}",
+  "severity": "suggest",
+  "reason": "符合 brief「汉字与数字之间不加空格」，也与库内主流计数串一致（Title_Dwellers_Quantity「居民{0}/{1}」、Crafting_FragmentsCounter「发现{0}/{1}的配方碎片」）；2.8 新增条目里仅此一处残留半角空格，语义不变，低成本统一。"
+ },
+ {
+  "idx": 2,
+  "key": "MrHandycamDialog_Wasteland_15",
+  "current": "我该找一户和善的人家，一路拍到他们难逃一死。",
+  "new": "我该找一户和善的人家，一路拍到他们咽气为止。",
+  "severity": "suggest",
+  "reason": "「拍到他们难逃一死」把状态当成可拍摄对象，动宾搭配不通；改后补出 until…的终止结构，同时保留「注定一死」的冷酷黑色幽默。"
+ },
+ {
+  "idx": 3,
+  "key": "MrHandycamDialog_Wasteland_17",
+  "current": "我生来就该走红毯，可不是来当一头被吹上天的飞天骡子！",
+  "new": "我生来就该走红毯，可不是来当什么“高级”飞天骡子的！",
+  "severity": "suggest",
+  "reason": "glorified 是「名义上好听、被美化」的贬义，不是「被吹上天」（被吹捧），且原译与「飞天」字面撞车、反讽对象跑偏；引号「高级」既留住反讽，也读得顺。"
+ },
+ {
+  "idx": 4,
+  "key": "MrHandycamDialog_Wasteland_34",
+  "current": "我到底该忠于谁？我明明是通用原子国际造出来的，身上却挂着避难所科技的涂装。",
+  "new": "我到底该忠于谁？我明明是通用原子国际造出来的，身上涂的却是避难所科技的涂装。",
+  "severity": "suggest",
+  "reason": "涂装是涂/漆在机身上的，不能「挂」，原译动宾搭配不当。只改搭配、保留「涂装」这一更贴 bear the colors（机身涂装/涂色）的说法；专名「通用原子国际」与旧译一致（term_A/term_B 均判定维持），不动。"
+ },
+ {
+  "idx": 6,
+  "key": "MrHandycamDialog_Wasteland_66",
+  "current": "哦，看哪，一个旧篮球场。这运动真不适合我。分队不是穿衫就是光膀子，我两样都没有。",
+  "new": "哦，看哪，一个旧篮球场。这运动真不适合我。打球的不是穿球衣就是光膀子，我既没有球衣，也没有皮肤。",
+  "severity": "suggest",
+  "reason": "shirts and skins 指野球分队一方穿衫、一方赤膊，原译「分队不是穿衫就是光膀子」缺交代且「穿衫」不成词，「我两样都没有」指代与原文「既没衬衫也没皮肤」错位；改后梗与机器人自嘲都清楚，也回到旧条目 MrHandyDialog_Wasteland_66「我没有衬衫，也没有皮肤」的意思。"
+ },
+ {
+  "idx": 7,
+  "key": "OELoc_SSA_Contest_001_ChoiceBDescription",
+  "current": "[i][12FF15]核子可乐能成为全世界最受欢迎、最清爽的饮料，自然有它的道理。选这个选项，看看我们能拿到多少。[/i]\n\n   [0ECC11]   [+量子核子可乐]  [+避难所幸福度]",
+  "new": "[i][12FF15]核子可乐能成为全世界最受欢迎、最清爽的饮料，自然有它的道理。选这个选项，看看我们能拿到多少。[/i]\n\n   [0ECC11]   [+核子可乐]  [+避难所幸福度]",
+  "severity": "must",
+  "reason": "EN 效果标签是 [+NUKA COLA]，并无 QUANTUM：同条正文与选项标题 REFRESHING BEVERAGES／「我爱死核子可乐了」都指普通可乐，库内只有 [+6 NUKA-COLA QUANTUM] 才译「量子核子可乐」。原译凭空多出「量子」，把普通奖励说成稀有道具，属误导性错译；只删「量子」，颜色码、方括号格式与换行原样保留。"
+ },
+ {
+  "idx": 8,
+  "key": "OELoc_SSA_Contest_008_ChoiceAReaction",
+  "current": "看来避难所人数要 -1了。",
+  "new": "看来避难所人数要-1了。",
+  "severity": "suggest",
+  "reason": "违反 brief「汉字与数字之间不加空格」，且库内是孤例；去掉半角空格即可，「-1」这个减法玩笑（本期是数字主题）保留不动。"
+ },
+ {
+  "idx": 9,
+  "key": "OELoc_SSA_Contest_005_Title",
+  "current": "玩具的故事",
+  "new": "玩具总动员",
+  "severity": "suggest",
+  "reason": "原标题 STORY OF TOYS 是《Toy Story》的谐音梗，现译只剩字面、标题也平淡。「玩具总动员」正是 Toy Story 的官方中文片名，5 个字符合 UI 标题要短的要求，玩家一眼能认出谐音，且与本期「对玩具的执念」内容相合。"
+ },
+ {
+  "idx": 10,
+  "key": "OELoc_SSA_Contest_007_ChoiceBReaction",
+  "current": "这决定真是冷酷到底。",
+  "new": "这决定真是冷得像块石头。",
+  "severity": "suggest",
+  "reason": "本期是石头剪刀布主题（RUNNING WITH SCISSORS、ROCK SOLID COMPETITOR、纸包石头），stone cold 兼指「石头」；「冷酷到底」只留「冷」、与主题的呼应断了。改后语义不变、仍是口语，把石头意象补回来。"
+ },
+ {
+  "idx": 11,
+  "key": "OELoc_SSA_Contest_018_Description",
+  "current": "要牌、停牌，还是开打。第三个选项可真是让我们的二十一点玩家留在了局里。同样刺激的是，看看谁会在淘汰环节爆掉！",
+  "new": "要牌、停牌，还是开打。第三个选项可真是让我们的二十一点玩家留在了局里。同样刺激的是，看看谁会在淘汰环节爆牌！",
+  "severity": "suggest",
+  "reason": "本句 hit/stay/bust 是二十一点术语，库内 bust 统一作「爆牌」（QuestLoc_SSA_Drills_Luck_2_CombatInit2「我爆牌了！」、QuestLoc_HouseWarming_1_Question4_Answer1「爆牌！」）；「爆掉」丢掉术语，也读不出「爆牌＝出局」的双关。"
+ },
+ {
+  "idx": 12,
+  "key": "OELoc_SSA_Contest_014_ChoiceAReaction",
+  "current": "看来我发表意见这一棒，挥空了。",
+  "new": "看来我这次发表意见，算是挥棒落空了。",
+  "severity": "suggest",
+  "reason": "原译把「发表意见」硬塞进「这一棒」的中心语位，读着打结；「挥棒落空」是本库棒球场景的固定说法（QuestLoc_TakeMeOuttotheBallGame「你这次要不要挥棒？」），既通顺又保住本期棒球黑粉的比喻。"
+ },
+ {
+  "idx": 13,
+  "key": "OELoc_SSA_Contest_017_ChoiceADescription",
+  "current": "[i][12FF15]虽然这位参赛者会说自己执行任务效率极高，但有选手反映，他在避难所任务上大包大揽、逞强过头。[/i]",
+  "new": "[i][12FF15]虽然这位参赛者会说自己执行任务效率极高，但有选手反映，他在避难所任务上揽的活太多。[/i]",
+  "severity": "suggest",
+  "reason": "overcommit 是「揽下超出自身负荷的活」，「大包大揽」已够；「逞强过头」是原文没有的评价，还把淘汰理由从时间管理带偏。删去后可保住「揽太多→忙不完→时间管理废柴」（淘汰时间管理废柴）的因果链，标记原样保留。"
+ },
+ {
+  "idx": 14,
+  "key": "OELoc_SSA_Contest_022_ChoiceAReaction",
+  "current": "巨型放射性蝎子？！这游戏根本就是想弄死我们！",
+  "new": "巨型辐射蝎？！这游戏根本就是想弄死我们！",
+  "severity": "suggest",
+  "reason": "Radscorpion/radioactive scorpion 全库均作「辐射蝎」（含同季 Contest_030_Description），此处「放射性蝎子」与同场 030 及旧文本不一致，统一为「辐射蝎」；语句其余部分不动。"
+ },
+ {
+  "idx": 15,
+  "key": "OELoc_SSA_Contest_022_Description",
+  "current": "巨型放射性蝎子！这段回忆值得珍藏。但现在，总得有人尝尝淘汰的毒刺。",
+  "new": "巨型辐射蝎！这段回忆值得珍藏。但现在，总得有人尝尝淘汰的毒刺。",
+  "severity": "suggest",
+  "reason": "与 022_ChoiceAReaction、030_Description 及旧文本统一为「辐射蝎」；「尝尝淘汰的毒刺」的双关保留不动。"
+ },
+ {
+  "idx": 16,
+  "key": "OELoc_SSA_Contest_024_Title",
+  "current": "改变一切的力量",
+  "new": "零钱的力量",
+  "severity": "suggest",
+  "reason": "024 整场描写（Money makes the world go 'round、账本/亏空、抛硬币、bet your bottom dollar）都落在钱上，A FORCE FOR CHANGE 的 change=零钱 是标题笑点；「零钱的力量」既保留 force=力量，又点出钱，4 字也合 UI 标题。"
+ },
+ {
+  "idx": 17,
+  "key": "OELoc_SSA_Contest_025_ChoiceBReaction",
+  "current": "我从动作片里学了不少！我的弹匣深得能装下所有敌人。要利用反派的长篇独白。从爆炸现场走开时一定要淡定。",
+  "new": "我从动作片里学了不少！我的弹匣比敌人的还深。要利用反派的长篇独白。从爆炸现场走开时一定要淡定。",
+  "severity": "must",
+  "reason": "原文是比较句 my clip is deeper than my enemies，现译读成「弹匣里装敌人」的悖理句，动作片式吹牛的笑点也丢了；改为比较句既忠实又通顺。"
+ },
+ {
+  "idx": 18,
+  "key": "OELoc_SSA_Contest_027_ChoiceATitle",
+  "current": "我们的行头",
+  "new": "我们的装备",
+  "severity": "suggest",
+  "reason": "这是「什么让你赢下比赛」的问卷答案，与 ChoiceB「我们的宠物」并列，指游戏里的 Outfit 类别（Generic_Outfit、Inventory_Title_Outfits 均译「装备」）；「行头」易被理解成外观服饰而非装备加成。"
+ },
+ {
+  "idx": 19,
+  "key": "OELoc_SSA_Contest_032_Title",
+  "current": "智力——将死！",
+  "new": "智力——检验（将死）！",
+  "severity": "suggest",
+  "reason": "028–034 是「属性——检验！」系列，032 的 CHECK(MATE) 兼指系列的 CHECK 与象棋将死；补回「检验」并用括注点出「将死」，与英文 CHECK(MATE) 的括号写法及系列格式都保持一致。"
+ },
+ {
+  "idx": 20,
+  "key": "OELoc_SSA_Contest_034_Title",
+  "current": "幸运——检验！",
+  "new": "运气——检验！",
+  "severity": "must",
+  "reason": "Luck 属性既定译名是「运气」（Help_Page02_BottomText「运气值（L）」、Casino_Upgrade_Info「运气（L）」、QuestLoc_SSA_Drills_Luck_1~4「运气：…」、[+LUCK]→[+运气]），且 028–033 六关都用属性面板原词，此处「幸运」与系列及 UI 术语脱节。"
+ },
+ {
+  "idx": 21,
+  "key": "OELoc_SSA_Contest_037_ChoiceADescription",
+  "current": "[i][12FF15]没人觉得这位选手能走到最后。现在，是时候证明大家说得对了？[/i]",
+  "new": "[i][12FF15]没人觉得这位选手能走到最后。现在，是时候证明大家说得没错了吧？[/i]",
+  "severity": "suggest",
+  "reason": "「是时候……了」直接挂问号读着别扭、「说得对了」也不顺；补「吧」让主持人的反问成立，「说得没错」更口语，原意与 [i][12FF15] 标签不变。"
+ },
+ {
+  "idx": 22,
+  "key": "OELoc_SSA_Contest_038_Title",
+  "current": "演出还得继续",
+  "new": "节目还得继续",
+  "severity": "suggest",
+  "reason": "本季是电视竞赛节目，同季 MrHandycamDialog_Generic_41 的同一句 The show must go on 已译「节目还得继续」，Contest_035 也把 this show 译「节目」；统一作「节目」更贴语境且字数不变。"
+ },
+ {
+  "idx": 23,
+  "key": "OELoc_SSA_EventRare_006_ChoiceATitle",
+  "current": "给他们来一轮猛辐射！",
+  "new": "拿辐射轰他们！",
+  "severity": "suggest",
+  "reason": "「一轮猛辐射」量词与名词不搭、作选项标题偏长；「拿辐射轰他们」短促有力，保留「辐射」这一关键信息（该选项结算为 +耐力/避难所受辐射/消辐宁），也找回 blast 的起哄语气。"
+ },
+ {
+  "idx": 26,
+  "key": "OELoc_SSA_Event_001_ChoiceBReaction",
+  "current": "抢——食——大——战——！",
+  "new": "食——物——大——战——！",
+  "severity": "suggest",
+  "reason": "原文是固定说法 food fight（互相扔食物），译「抢食大战」变成抢着吃，与上一条选项 FEED EVERYONE（-大量食物、+避难所幸福度）的语境矛盾；「食物大战」才是原意，拉长音的喊叫效果保留。"
+ },
+ {
+  "idx": 27,
+  "key": "OELoc_SSA_EventRare_009_Description",
+  "current": "实验室那帮家伙最近都在喝一种新配方，据说那玩意儿特别能彰显避难所科技的科研实力。谁想变聪明点？",
+  "new": "实验室那帮家伙最近都在喝一种新调制的饮料，那玩意儿最能体现避难所科技的本事。谁想变聪明点？",
+  "severity": "suggest",
+  "reason": "「喝一种新配方」搭配不当（喝的是饮料，不是配方）；原文是肯定的宣传口吻，译文加的「据说」把它降格成传闻，去掉更忠实。"
+ },
+ {
+  "idx": 28,
+  "key": "OELoc_SSA_Event_007_ChoiceADescription",
+  "current": "[i][12FF15]把这批口粮收进食品柜。[/i]\n\n   [0ECC11]   [+食物]",
+  "new": "[i][12FF15]把这批口粮收进储藏室。[/i]\n\n   [0ECC11]   [+食物]",
+  "severity": "suggest",
+  "reason": "同季 pantry 另两处（Event_003_ChoiceBDescription「我们会把储藏室补满」、Event_003_Title「洗劫储藏室被抓包」）都译「储藏室」，此处「食品柜」同词异译，且「食品柜」量级与一批口粮不符；标签与换行原样保留。"
+ },
+ {
+  "idx": 29,
+  "key": "OELoc_SSA_Event_021_Description",
+  "current": "“我们发现了几根堵得死死的管道！”看来我们可以关掉11C 号水泵，或者让大家享受超棒的淋浴水压。",
+  "new": "“我们发现了几根堵得死死的管道！”看来我们可以关掉11C号水泵，或者让大家享受超棒的淋浴水压。",
+  "severity": "suggest",
+  "reason": "「11C 号水泵」数字与「号」之间多一个半角空格，与 brief「汉字与数字之间不加空格」及全库「31号避难所」等写法不符，去掉即可。"
+ },
+ {
+  "idx": 30,
+  "key": "OELoc_SSA_Event_019_ChoiceBDescription",
+  "current": "[i][12FF15]这很重要。这可是救命的特效药，记得吗？[/i]\n\n   [0ECC11]   [+治疗针]  [-食物]",
+  "new": "[i][12FF15]这很重要。这可是救命的良药，记得吗？[/i]\n\n   [0ECC11]   [+治疗针]  [-食物]",
+  "severity": "suggest",
+  "reason": "「特效药」是原文 medicine 没有的增强义，且同事件 Description 里同一句 vital, life-saving medicine 已译「救命的良药」；统一「良药」既不增译也与本事件一致。"
+ },
+ {
+  "idx": 31,
+  "key": "OELoc_SSA_Event_028_ChoiceAReaction",
+  "current": "1000瓶盖！瞧见没？跟着卡里准没错！",
+  "new": "1,000瓶盖！瞧见没？跟着卡里准没错！",
+  "severity": "suggest",
+  "reason": "brief 明定 ≥1,000 用千分位逗号，本季同类数值（1,000／3,000／5,000／7,500）均带逗号，此处为漏改；只补一个逗号，语义与语气不变。"
+ },
+ {
+  "idx": 32,
+  "key": "OELoc_SSA_Event_032_ChoiceAReaction",
+  "current": "哈！我在门上划了道挺深的——灯怎么灭了？",
+  "new": "哈！我在门上划了好深一道——灯怎么灭了？",
+  "severity": "suggest",
+  "reason": "原文在“in the-”处被打断；现译断在形容词“挺深的”上，读感像话没说完。“划了好深一道”是更自然的口语省略，断句位置仍与原文对应，语义不变。"
+ },
+ {
+  "idx": 33,
+  "key": "OELoc_SSA_Event_033_ChoiceAReaction",
+  "current": "这水太好喝了，好到让我重新思考自己跟喝水这件事的全部关系！",
+  "new": "这水好喝到让我重新思考自己和喝水这件事的关系！",
+  "severity": "suggest",
+  "reason": "“全部关系”不与“关系”搭配，“太好喝了，好到”又叠用“好”，句子发滞；改后一次收进 so…that 结构，夸张玩笑仍在，无增删语义。"
+ },
+ {
+  "idx": 34,
+  "key": "OELoc_SSA_Event_037_ChoiceBDescription",
+  "current": "[i][12FF15]这位参赛者本该照看的岗位，好像突然就状况百出了……[/i]\n\n   [0ECC11]   [+瓶盖]  [火灾]",
+  "new": "[i][12FF15]这位参赛者本该值守的岗位，好像突然就出了大问题……[/i]\n\n   [0ECC11]   [+瓶盖]  [火灾]",
+  "severity": "suggest",
+  "reason": "“照看岗位”搭配不成立（岗位应“值守／守着”），“状况百出”把“状态极差”偏成“问题一个接一个”；改后既合搭配，也与 [火灾] 标签和反应句“之前一点异常迹象都没有”的语境吻合，颜色码、换行、效果标签全部保留。"
+ },
+ {
+  "idx": 35,
+  "key": "OELoc_SSA_Event_047_ChoiceAReaction",
+  "current": "嘿，我刚才是不是看见你二次蘸酱了？",
+  "new": "嘿，我刚才是不是看见你蘸了两次酱？",
+  "severity": "suggest",
+  "reason": "“二次蘸酱”是逐词名词化，中文口语不这么说，还易被读成“第二种蘸酱”；“蘸了两次酱”才是 double dip 的自然说法，轻松质问的口气不变。"
+ },
+ {
+  "idx": 36,
+  "key": "OELoc_SSA_Event_050_ChoiceADescription",
+  "current": "[i][12FF15]这招蠢得要命，可观众偏偏就吃这一套。[/i]\n\n   [0ECC11]   [+幸福度]  [+服装]  [-智力]",
+  "new": "[i][12FF15]这招蠢得要命，可观众偏偏就吃这一套。[/i]\n\n   [0ECC11]   [+幸福度]  [+装备]  [-智力]",
+  "severity": "must",
+  "reason": "术语冲突：[+OUTFIT] 是奖励栏物品分类标签，brief 定“装备（Outfit）”，全库 OUTFIT／OUTFITS（Generic_Outfit、Inventory_Title_Outfits、OELoc_StatusText_Outfit）一律作“装备”；本条与 b09 Event_034 是仅有的两处“+服装”。只改标签，正文不动。"
+ },
+ {
+  "idx": 37,
+  "key": "OELoc_SSA_Event_058_ChoiceAReaction",
+  "current": "我们抽了张黑桃3……然后就拿到了1000瓶盖？",
+  "new": "我们抽了张黑桃3……然后就拿到了1,000瓶盖？",
+  "severity": "suggest",
+  "reason": "英文 1,000 带千分位，brief 要求 ≥1,000 用千分位逗号；同赛季其余瓶盖数值均已带逗号，此处为漏改，一个字符即可对齐全库写法。"
+ },
+ {
+  "idx": 38,
+  "key": "OELoc_SSA_Event_056_ChoiceBReaction",
+  "current": "你觉得自己运气好吗？我可太觉得自己幸运了！",
+  "new": "你觉得自己运气好吗？我可觉得自己运气好得很！",
+  "severity": "suggest",
+  "reason": "“太……了”套在“觉得”上句法生硬、句尾拖沓；改后保留“运气好吗—运气好得很”的应答回环，也贴合 I sure do 的爽快口气。"
+ },
+ {
+  "idx": 39,
+  "key": "OELoc_SSA_Event_049_ChoiceBTitle",
+  "current": "晃晃盒子听瓶盖",
+  "new": "晃晃盒子听瓶盖响",
+  "severity": "suggest",
+  "reason": "listen for caps 是听瓶盖的叮当声（反应句“里面还真有不少瓶盖”、描述句“熟悉的叮当声”）；补一个“响”字把“摇—听—响”说圆，按钮长度仍合适。"
+ },
+ {
+  "idx": 40,
+  "key": "OELoc_SSA_Event_063_ChoiceADescription",
+  "current": "[i][12FF15]把电力旋钮直接拧到11。[/i]\n\n   [0ECC11]   [+大量电力]  [+瓶盖]",
+  "new": "[i][12FF15]把电力旋钮直接拧到11档。[/i]\n\n   [0ECC11]   [+大量电力]  [+瓶盖]",
+  "severity": "suggest",
+  "reason": "“拧到11”缺档位量词，可能被读成“拧11下”；补“档”既合中文对旋钮的习惯说法，也把 Spinal Tap“开到11”的梗落到实处。"
+ },
+ {
+  "idx": 41,
+  "key": "OELoc_SSA_Event_065_ChoiceBDescription",
+  "current": "[i][12FF15]当然，这只是比喻。要是说得不够明白——我们其实是要把他们培养成更厉害的厨子。[/i]\n\n   [0ECC11]   [+等级]  [+食物]  [+瓶盖]",
+  "new": "[i][12FF15]当然，这只是比喻。要是说得不够明白——我们其实是要把他培养成更厉害的厨子。[/i]\n\n   [0ECC11]   [+等级]  [+食物]  [+瓶盖]",
+  "severity": "suggest",
+  "reason": "them 指代“一名居民”的单数 they，选项效果只有 [+等级]；现译“他们”与单体效果及同批 064／066“一名居民”不一致，本季同类单数 they 亦作单数（Contest_028“可他渐渐撑不住了”），改单数即可，标记不动。"
+ },
+ {
+  "idx": 42,
+  "key": "OELoc_SSA_Event_073_ChoiceBTitle",
+  "current": "号召提高产水量",
+  "new": "号召增产净水",
+  "severity": "suggest",
+  "reason": "067／070／073 是同一组三连标题（RALLY POWER／FOOD／WATER PRODUCTION），现译前两条“号召增产X”、本条“号召提高产水量”，不成系列且更长；“净水”为本库既定说法（同事件 ChoiceB 即“把净水能力提上去一点”，Room_Water2_3 作“净水厂”），改后与兄弟标题同构。"
+ },
+ {
+  "idx": 43,
+  "key": "OELoc_SSA_Event_075_Description",
+  "current": "要不要用一瓶珍贵的量子核子可乐，给水厂的工人解解渴？",
+  "new": "要不要用一瓶珍贵的量子核子可乐，给水务工人解解渴？",
+  "severity": "suggest",
+  "reason": "water workers 同批 064 作“水务工人”，本条“水厂的工人”称谓不一；069／072／075 三句同构，统一称谓即可，句式、标记与语气不动。"
+ },
+ {
+  "idx": 44,
+  "key": "OELoc_SSA_Event_034_ChoiceBDescription",
+  "current": "[i][12FF15]明确表态：我们可不想让这身橡胶制服受到半点损伤。[/i]\n\n   [0ECC11]   [+瓶盖]  [+服装]",
+  "new": "[i][12FF15]明确表态：我们可不想让这身橡胶制服受到半点损伤。[/i]\n\n   [0ECC11]   [+瓶盖]  [+装备]",
+  "severity": "must",
+  "reason": "补充（审校遗漏，b09）：同一处 [+OUTFIT] 误作“+服装”，与 brief 术语“装备（Outfit）”及全库 OUTFIT／OUTFITS→“装备”冲突；只改奖励标签，正文保持原样。"
+ },
+ {
+  "idx": 45,
+  "key": "OELoc_SSA_Meet_001_ChoiceATitle",
+  "current": "录制他们的心声",
+  "new": "录制他的心声",
+  "severity": "suggest",
+  "reason": "英文 THEIR 在单人 Meet 场景中是性别中性的单数指代；FR ses / DE seine / IT suoi / RU「МЫСЛИ УЧАСТНИКА」均作单数，且 ChoiceB 原文用 him（马洛里为男性），现译“他们的”会被读成复数一群人。改“他的”指代准确。注：该问题实际覆盖 Meet 系列 26 个 Choice 标题（b13 19、b14 7），本次仅裁决列出的这一条，其余需 Lead 统一处理。"
+ },
+ {
+  "idx": 46,
+  "key": "OELoc_SSA_Event_079_ChoiceADescription",
+  "current": "[i][12FF15]这伙人看着挺糙的。作为演员，戏路似乎也窄。不过这并不妨碍他们当个好劳力。[/i]\n\n   [0ECC11]   [+5 居民]",
+  "new": "[i][12FF15]这伙人看着挺糙的。作为演员，戏路似乎也窄。不过这并不代表他们当不了好劳力。[/i]\n\n   [0ECC11]   [+5 居民]",
+  "severity": "suggest",
+  "reason": "“他们”复数主语后接“当个好劳力”数量不协调，且原文 won't be good labor 是“不会成为好劳力”；ES「no trabajen bien」、IT「non siano bravi lavoratori」、RU「не выйдет хорошая рабочая сила」均作“不能成为好劳力”。改“不代表他们当不了好劳力”更贴原意。"
+ },
+ {
+  "idx": 47,
+  "key": "OELoc_SSA_Meet_011_ChoiceADescription",
+  "current": "[i][12FF15]“我是艺人的经纪人，一向擅长应付那些自我膨胀的大人物。我会让其他参赛者都跟着我的调子跳舞。”[/i]\n\n   [0ECC11]   [+瓶盖]",
+  "new": "[i][12FF15]“我是艺人的经纪人，一向擅长应付那些自我膨胀的家伙。我会让其他参赛者都跟着我的调子跳舞。”[/i]\n\n   [0ECC11]   [+瓶盖]",
+  "severity": "suggest",
+  "reason": "big egos 只指自我感觉极好，不含“大人物/权贵”的身份义；ES egos enormes、FR egos démesurés、IT ego enormi、DE großen Egos、RU раздутым эго 均无“大人物”。改“家伙”去掉无中生有的身份含义（不用“主儿”以免方言过重）。"
+ },
+ {
+  "idx": 48,
+  "key": "OELoc_SSA_Meet_002_ChoiceAReaction",
+  "current": "安保就该归我管。乖乖排队站好，你就不会有事。",
+  "new": "安保就该归我管。规矩点，你就不会有事。",
+  "severity": "suggest",
+  "reason": "stay in line 是“守规矩、别乱来”的习语，不是字面“排队站好”；ES「Portaos bien」、FR「Restez dans les clous」、DE「Tanz nicht aus der Reihe」、RU「Ведите себя как следует」均作“规矩点/别越界”。改“规矩点”贴合安保头子的威吓口吻。"
+ },
+ {
+  "idx": 49,
+  "key": "OELoc_SSA_Meet_013_ChoiceBDescription",
+  "current": "[i][12FF15]避难所科技认定乔治娅是颗定时炸弹，她那点混乱足够让所有人看得开心。[/i]\n\n   [0ECC11]   [+瓶盖]",
+  "new": "[i][12FF15]避难所科技认定乔治娅是颗定时炸弹，她闹出的乱子足够让所有人看得开心。[/i]\n\n   [0ECC11]   [+瓶盖]",
+  "severity": "suggest",
+  "reason": "“她那点”带减量语气，与 enough chaos 的“足够多乱子”不符；ES「suficiente caos」、IT「abbastanza caos」、DE「genug Chaos」、RU「знатный хаос」均强调分量，无“那一点”的削弱。改“她闹出的乱子”既去矛盾又保留节目效果。"
+ },
+ {
+  "idx": 50,
+  "key": "OELoc_SSA_Meet_014_ChoiceADescription",
+  "current": "[i][12FF15]“我在战火纷飞的国家长大。为了找一个安身的地方，我失去了一切。为了来到这里，我不得不牺牲了亲人。”[/i]\n\n   [0ECC11]   [+瓶盖]",
+  "new": "[i][12FF15]“我在战火纷飞的国家长大。为了找一个安全的安身之处，我失去了一切。为了来到这里，我不得不牺牲了亲人。”[/i]\n\n   [0ECC11]   [+瓶盖]",
+  "severity": "suggest",
+  "reason": "safe place to stay 的“安全”在现译中丢失；ES「lugar seguro」、IT「posto sicuro」、DE「sicheren Ort」、RU「безопасного убежища」均保留，且 ChoiceAReaction 正是“还有什么地方比避难所更安全？”。补“安全的”后问答呼应成立。"
+ },
+ {
+  "idx": 51,
+  "key": "OELoc_StatusText_Radaway",
+  "current": "{0} 消辐宁",
+  "new": "{0}消辐宁",
+  "severity": "suggest",
+  "reason": "占位符代入数字后“3 消辐宁”多出半角空格，违反 brief“汉字与数字之间不加空格”；全库 225 处“占位符紧贴汉字”的计数串中，仅本条、Stimpak 与 2.7 旧句 Message_ExperimentalVaultWarning 三处带空格。只删空格，语义不变。"
+ },
+ {
+  "idx": 52,
+  "key": "OELoc_StatusText_Stimpak",
+  "current": "{0} 治疗针",
+  "new": "{0}治疗针",
+  "severity": "suggest",
+  "reason": "同 RadAway：占位符与“治疗针”之间多余半角空格，按全库计数串惯例收紧；与上一条一起改才不会出现两个相邻奖励标签一个紧贴、一个带空格。"
+ },
+ {
+  "idx": 53,
+  "key": "QuestLoc_SSA_Diplomatic_Room2_Question_Line1_Answer1",
+  "current": "我明白了。只有对你们有利可图时，道德才算回事。",
+  "new": "我明白了。只有在你们能捞到好处时，道德才算回事。",
+  "severity": "suggest",
+  "reason": "“对你们有利可图”搭配不成立（有利可图不及物）；ES「cuando os conviene」、FR「si vous pouvez en tirer profit」、IT「quando ci guadagnate qualcosa」、DE「wenn es etwas zu holen gibt」、RU「когда от нее есть выгода」均作“当你们能从中得利时”。改“能捞到好处”语义准确，也保留讽刺语气。"
+ },
+ {
+  "idx": 54,
+  "key": "QuestLoc_SSA_Diplomatic_Room6_Question_Line3",
+  "current": "它软乎乎的，里面塞满了假血。",
+  "new": "它软乎乎的，里面灌满了假血。",
+  "severity": "suggest",
+  "reason": "“塞满”通常带固体宾语，假血是液体；ES「lleno de sangre falsa」、FR「remplie de faux sang」、IT「pieno di sangue finto」、DE「voller unechtem Blut」、RU「полон бутафорской крови」均作“装满/充满假血”。改“灌满”符合搭配，也保住玩偶黏腻的喜感。"
+ },
+ {
+  "idx": 55,
+  "key": "QuestLoc_SSA_Drills_Agility_3_Room1_Question_Line2",
+  "current": "我们一路追踪恐怖分子到了这里。他们的头目只知道叫“墨菲”。",
+  "new": "我们一路追踪恐怖分子到了这里。只知道他们的头目叫“墨菲”。",
+  "severity": "suggest",
+  "reason": "known only as 的主语是“人们”，现译“他们的头目只知道叫……”把“知道”的主语落到头目身上，读着语法错位；ES「A su líder solo se lo conoce como」、FR「Il semblerait que leur leader s'appelle」、DE「Ihr Anführer wird ... genannt」均以“人们知道/他被称为”为结构。改后主语归位、符合口语。"
+ },
+ {
+  "idx": 56,
+  "key": "QuestLoc_SSA_Drills_Agility_3_Room8_Question_Line1_Answer1",
+  "current": "哇哈哈！咱们把这屋子刷成红的吧！",
+  "new": "哇哈哈！咱们把这屋子染红吧！",
+  "severity": "suggest",
+  "reason": "paint the room red 是“血洗、见血”的固定狠话；FR「rouge sang」、DE「Tauchen wir den Raum in Rot」都保留“血染”的意象，现译“刷成红的”读成装修，威胁意味和语境全丢。改“染红”保留比喻又不失狠劲。"
+ },
+ {
+  "idx": 57,
+  "key": "QuestLoc_SSA_Drills_Agility_3_Room9_Question_Line1_Answer3",
+  "current": "你是“有产者”的鹰犬；我是“无产者”的。只要还没人人平等，就不可能有和平！",
+  "new": "你是“有产者”的鹰犬；我是为“无产者”而战的。只要还没人人平等，就不可能有和平！",
+  "severity": "suggest",
+  "reason": "英文省略的是中性的 agent，中文并列省略会把前面的“鹰犬”一并带下来，读成“我是无产者的鹰犬”，等于墨菲自骂走狗；ES/DE 均重复谓语（representas/stehst für），RU 用「служишь ... неимущим」。补出“为‘无产者’而战”消除歧义并保住对仗。"
+ },
+ {
+  "idx": 58,
+  "key": "QuestLoc_SSA_Drills_Agility_3_Room9_Question_Line3",
+  "current": "所谓清算，也没什么拦不住的。",
+  "new": "这场清算，原本是拦得住的。",
+  "severity": "suggest",
+  "reason": "原译双重否定在中文里极易读成“没什么能拦住它”，恰与原文“这场清算并非无法阻止”相反；ES「podría haberse evitado」、FR「Il n'était pas trop tard pour agir」、RU「вполне можно было бы избежать」均作“本来可以阻止/避免”，下句“贪欲从不退让”也建立在此因果上。改肯定说法后逻辑闭合。"
+ },
+ {
+  "idx": 59,
+  "key": "QuestLoc_SSA_Drills_Charisma_1_QuestName",
+  "current": "魅力：石头、布、剪刀",
+  "new": "魅力：石头剪刀布",
+  "severity": "suggest",
+  "reason": "任务标题用中文惯用说法「石头剪刀布」比照英文顺序硬排的「石头、布、剪刀」更像游戏名；任务内的「石头……布……剪刀！」揭晓顺序仍保留，二者不冲突。"
+ },
+ {
+  "idx": 60,
+  "key": "QuestLoc_SSA_Drills_Charisma_1_QuestShortDesc",
+  "current": "名副其实，跟名字写的一模一样。",
+  "new": "名副其实。",
+  "severity": "suggest",
+  "reason": "「名副其实」已完整对应 Exactly what it says on the tin，后半句「跟名字写的一模一样」是同义重复；UI 短描述删去重复更利落。"
+ },
+ {
+  "idx": 61,
+  "key": "QuestLoc_SSA_Drills_Charisma_1_Room4_Question_Line2",
+  "current": "不，我的名字跟“纸”可没关系。我叫A4白。",
+  "new": "不，我的名字跟“纸”可没关系——我叫A4白，A4纸的白。",
+  "severity": "suggest",
+  "reason": "A4 White 的笑点全在「A4 纸是白的」，现译「A4白」对中文读者不够显豁；补「A4纸的白」把纸—白—A4 White 这条双关接上，且反驳「跟纸没关系」的反差更好笑。"
+ },
+ {
+  "idx": 62,
+  "key": "QuestLoc_SSA_Drills_Agility_4_Room4_Question_Line1_Answer0",
+  "current": "毁灭仪式。你竟不知这仪式？你是住在石头底下吗？",
+  "new": "毁灭仪式。你竟不知这仪式？你是住在变质岩块底下吗？",
+  "severity": "suggest",
+  "reason": "metamorphic clump 是「住在石头底下」的极客式改写，现译丢掉「变质岩」的地质梗；改「变质岩块」仍读得通，且贴合外星祭司故作高深的腔调。"
+ },
+ {
+  "idx": 63,
+  "key": "QuestLoc_SSA_Drills_Agility_4_Room5_Question_Line1",
+  "current": "帮忙。我迷路了。你是人类？",
+  "new": "帮帮我。我迷路了。你是人类？",
+  "severity": "suggest",
+  "reason": "「帮忙」在中文里不能像 Help 那样单独成句；「帮帮我」既通顺，又保留外星人破碎短句的节奏。"
+ },
+ {
+  "idx": 64,
+  "key": "QuestLoc_SSA_Drills_Charisma_2_Room5_Question_Line1_Answer1",
+  "current": "对，我在场。我还是不敢相信……哦，约翰尼！",
+  "new": "对，我们在一起。我还是不敢相信……哦，约翰尼！",
+  "severity": "must",
+  "reason": "must：问句是 Were you with Susie...，Yes, I was 省略的是「和苏西在一起」；「我在场」会被读成承认自己在案发现场，且与同房间 Answer0「我们俩在一起」、苏西的证词矛盾。"
+ },
+ {
+  "idx": 65,
+  "key": "QuestLoc_SSA_Drills_Charisma_2_Room8_Question_Line1_Answer1",
+  "current": "被甩的那个？不可能！她太软弱、太好说话了。这是你的参与奖。",
+  "new": "被甩的那个？不可能！她太软弱，也太容易原谅人了。这是你的参与奖。",
+  "severity": "suggest",
+  "reason": "forgiving 指苏西太容易原谅人，正回扣她「没为那件事怪过他」的台词；「好说话」偏「好商量」，线索变淡，改后更准。"
+ },
+ {
+  "idx": 66,
+  "key": "QuestLoc_SSA_Drills_Endurance_1_Room0_Question_Line3",
+  "current": "你将和我们员工里最会盯人的几位过招。",
+  "new": "你将和我们员工里最养眼、也最会瞪眼的几位过招。",
+  "severity": "suggest",
+  "reason": "lookers 在瞪眼比赛里是「好看的人／会看的人」双关；现译只剩「盯人」，改后「养眼＋瞪眼」两个意思并置，玩笑才成立。"
+ },
+ {
+  "idx": 67,
+  "key": "QuestLoc_SSA_Drills_Charisma_4_Room0_Question_Line3",
+  "current": "如果你能帮我们查出凶手，就能拿到一份超级大奖。",
+  "new": "如果你能帮我们查出凶手，就能拿到一份精美的奖品。",
+  "severity": "suggest",
+  "reason": "beautiful prize 是「漂亮／精美的奖品」，现译「超级大奖」把 beautiful 偷换成「大」，还夸大了奖品规格；改回「精美」更忠实，也保留主持人吹嘘的语气。"
+ },
+ {
+  "idx": 68,
+  "key": "QuestLoc_SSA_Drills_Charisma_3_Room3_Question_Line5",
+  "current": "你的避难所也跟我的一样罪恶吗？我能加入吗？",
+  "new": "你的避难所也跟我的一样罪孽深重吗？我能加入吗？",
+  "severity": "suggest",
+  "reason": "「一样罪恶」拿「罪恶」直接作谓语搭配生硬；修女口吻用「罪孽深重」才接得住宗教语域，并与上一行「到处都是罪」呼应。"
+ },
+ {
+  "idx": 69,
+  "key": "QuestLoc_SSA_Drills_Endurance_2_Room3_Question_Line1_Answer0",
+  "current": "还好吗？我解锁了自己都不知道的一部分潜能。我感觉超棒！",
+  "new": "还好？我这会儿才发现，自己身上还有这种本事。感觉棒极了！",
+  "severity": "suggest",
+  "reason": "Okay? 是回声反问，现译「还好吗？」容易被读成反问玩家；「还好？」保留回声，后半句「解锁潜能」的游戏腔也改成自然口语。"
+ },
+ {
+  "idx": 70,
+  "key": "QuestLoc_SSA_Drills_Endurance_2_CombatInit2",
+  "current": "你这废物。你就只配这个！",
+  "new": "你这败类。你就只配这种下场！",
+  "severity": "suggest",
+  "reason": "degenerate 是「堕落／败类」而非「废物」；「你就只配这个」的「这个」在中文里没有着落，补成「这种下场」才完整。"
+ },
+ {
+  "idx": 71,
+  "key": "QuestLoc_SSA_Drills_Endurance_4_QuestName",
+  "current": "耐力：看着就反胃",
+  "new": "耐力：太不养眼",
+  "severity": "suggest",
+  "reason": "Queasy on the Eyes 是 easy on the eyes（养眼）的反转双关；「太不养眼」保住这层文字游戏，也比「看着就反胃」更像短标题。"
+ },
+ {
+  "idx": 72,
+  "key": "QuestLoc_SSA_Drills_Endurance_1_Room5_Question_Line2",
+  "current": "我叫里普·克拉波。我就是你的对手。",
+  "new": "我叫里普·拍手。我就是你的对手。",
+  "severity": "suggest",
+  "reason": "本关四个对手都把名字梗译进中文（瞧着帅／盯得紧／永不眨眼），Clappo 谐 clap，正是他拍脸绝招和「在他脸前拍手」选项的由来；「里普·拍手」沿用同一做法，名字与招式不再脱节。"
+ },
+ {
+  "idx": 73,
+  "key": "QuestLoc_SSA_Drills_Intelligence_1_QuestObjective1",
+  "current": "试着撬开保险箱",
+  "new": "试着破解保险箱密码",
+  "severity": "suggest",
+  "reason": "本任务保险箱是四位密码锁（同任务 Room0「可你能破解密码吗？」「推算出四位数的密码」、Room6「你要输入什么密码？」），「撬开」是物理撬锁，和密码玩法矛盾；这里 crack the safe 就是破解密码。"
+ },
+ {
+  "idx": 74,
+  "key": "QuestLoc_SSA_Drills_Intelligence_1_QuestLongDesc",
+  "current": "找出线索，帮你撬开保险箱。这是一场数字推理挑战。",
+  "new": "找出线索，帮你破解保险箱密码。这是一场数字推理挑战。",
+  "severity": "suggest",
+  "reason": "补充项：与同一任务已接受的 QuestObjective1 同源（crack the safe 指密码箱），同步修改，避免同一任务内「撬开」与密码玩法并存。"
+ },
+ {
+  "idx": 75,
+  "key": "QuestLoc_SSA_Drills_Endurance_4_Room7_Question_Line1_Answer2",
+  "current": "你、在、干、什么？我……哦。这感觉不错。谢谢你。请收下这个，就当纪念咱们这段缘分。",
+  "new": "你、在、干、什么？我……哦。这感觉不错。谢谢你。请收下这个，就当给咱们这份情谊留个纪念。",
+  "severity": "suggest",
+  "reason": "bond 指相拥之后结下的情谊/交情，「缘分」偏指命中注定的相遇，语义有偏移；「给……留个纪念」搭配也更自然。"
+ },
+ {
+  "idx": 77,
+  "key": "QuestLoc_SSA_Drills_Intelligence_4_QuestObjective1",
+  "current": "回答谜题",
+  "new": "解开谜题",
+  "severity": "suggest",
+  "reason": "同一英文在 QuestLoc_SSA_Drills_Perception_2_QuestObjective1 作「解开谜题」，本任务 LongDesc 也已用「解一道谜题」；中文对谜题习惯说「解/猜」，「回答谜题」偏生硬，统一为「解开谜题」。"
+ },
+ {
+  "idx": 78,
+  "key": "QuestLoc_SSA_Drills_Luck_1_Room1_Question_Line1_Choice1",
+  "current": "服装",
+  "new": "装备",
+  "severity": "must",
+  "reason": "术语冲突：brief 定 Outfit=装备，全库 Inventory_Title_Outfits／Generic_Outfit／Objective_CollectOutfit 均作「装备」；本按钮是背包物品类别，同屏「武器」「宠物」都对准游戏分类，「服装」会被当成外观类衣物。"
+ },
+ {
+  "idx": 79,
+  "key": "QuestLoc_SSA_Drills_Luck_1_Room3_Question_Line1_Choice1",
+  "current": "服装",
+  "new": "装备",
+  "severity": "must",
+  "reason": "同上：同一 EN「Outfit」的道具类别选项，按 brief 术语统一为「装备」，与「武器」「宠物」同屏对齐。"
+ },
+ {
+  "idx": 80,
+  "key": "QuestLoc_SSA_Drills_Luck_1_Room7_Question_Line1_Choice1",
+  "current": "服装",
+  "new": "装备",
+  "severity": "must",
+  "reason": "同上：同一 EN「Outfit」的道具类别选项，按 brief 术语统一为「装备」。"
+ },
+ {
+  "idx": 81,
+  "key": "QuestLoc_SSA_Drills_Luck_1_Room1_Question_Line2",
+  "current": "我这儿有武器、服装和宠物。其中一样特别棒。",
+  "new": "我这儿有武器、装备和宠物。其中一样特别棒。",
+  "severity": "suggest",
+  "reason": "本句列的就是同屏三个选项，按钮统一为「武器/装备/宠物」后，正文仍写「服装」会造成同屏两种叫法；随按钮同步。"
+ },
+ {
+  "idx": 82,
+  "key": "QuestLoc_SSA_Drills_Luck_1_Room3_Question_Line2",
+  "current": "那我给你三个选项：武器、服装，还是宠物？",
+  "new": "那我给你三个选项：武器、装备，还是宠物？",
+  "severity": "suggest",
+  "reason": "本句三个选项与同屏按钮一一对应，随按钮统一为「装备」。"
+ },
+ {
+  "idx": 83,
+  "key": "QuestLoc_SSA_Drills_Luck_3_Room3_Question_Line1",
+  "current": "发现参赛者。启动协议：线上抽签。",
+  "new": "发现参赛者。协议：开始抽签。",
+  "severity": "suggest",
+  "reason": "online 是机器运行状态（同批 Luck_3_Room2「抽奖机器人已上线」），不是互联网；「线上抽签」会被读成上网抽签，与避难所内的抽奖机器人矛盾，且「启动协议：…」与同批 Room6「协议：不服从指令」句式不一致。"
+ },
+ {
+  "idx": 84,
+  "key": "QuestLoc_SSA_Drills_Luck_3_Room2_Question_Line1_Answer1",
+  "current": "一是被选中的数字。你的奖励：不被摧毁。",
+  "new": "被选中的数字是一。你的奖励：不被摧毁。",
+  "severity": "suggest",
+  "reason": "「一是被选中的数字」在中文里首先会按「一是……二是……」的列举句式读；调换语序即可消歧，机器人短句口吻不变，选项按钮仍为 0/1。"
+ },
+ {
+  "idx": 85,
+  "key": "QuestLoc_SSA_Drills_Luck_3_QuestLongDesc",
+  "current": "进入一座全是机器人的避难所。它们说不定会动用那种可能伤人的高强度武力，也可能不会。全凭运气！",
+  "new": "进入一座满是机器人的避难所。它们也许会动用可能伤人的那一档武力，也许不会。全凭运气！",
+  "severity": "suggest",
+  "reason": "原文 only「a potentially harmful level of aggressive force」，现译多出「高强度」；去掉原文所无的修饰，用「那一档武力」保留 level 的官僚腔，「动用武力」搭配也更顺。"
+ },
+ {
+  "idx": 86,
+  "key": "QuestLoc_SSA_Drills_Luck_4_CombatInit6",
+  "current": "也许教授会把你踢得满地找牙！",
+  "new": "“也许”教授会把你踢得满地找牙！",
+  "severity": "suggest",
+  "reason": "Maybe 与副词「也许」同形，句首「也许教授会……」会被读成推测句，人名与笑点都没了；加引号标出人名即可消歧，不改译名、不增字。"
+ },
+ {
+  "idx": 87,
+  "key": "QuestLoc_SSA_Drills_Luck_4_Room1_Question_Line5",
+  "current": "扮成一个普通的有钱赌鬼，然后把那家伙拿下，也许！",
+  "new": "扮成一个普通的有钱赌鬼，然后把那个叫“也许”的家伙拿下！",
+  "severity": "suggest",
+  "reason": "原译句末「，也许！」不能独立成句，人名回声也丢了；补出「叫“也许”的」点明追捕目标就是 Maybe，保住祈使语气，未采用会把命令读成「或许」的副词化改法。"
+ },
+ {
+  "idx": 88,
+  "key": "QuestLoc_SSA_Drills_Luck_4_Room11_Question_Line5",
+  "current": "那你打算怎么办？杀了我？别让我在这儿慢慢炖着啊，斯托克！",
+  "new": "那你打算怎么办？杀了我？别让我在这儿干熬着啊，斯托克！",
+  "severity": "suggest",
+  "reason": "simmer 此处是「把人晾着干等/悬着」的习语（前文他自陈 indecisive），不是字面小火慢炖；「干熬」既保留「熬」的厨房比喻，又是地道中文说法。"
+ },
+ {
+  "idx": 89,
+  "key": "QuestLoc_SSA_Drills_Perception_4_QuestName",
+  "current": "感知：倒数读秒",
+  "new": "感知：数到十就出局",
+  "severity": "suggest",
+  "reason": "「Down for the Count」是拳击「被数到十即出局」，且本关主题正是数玩具/数机器人；现译「倒数读秒」会被读成限时倒计时，既丢数数的双关也丢出局义。同季 OELoc_SSA_Contest_021_Title 已作「数到十就出局」，统一后可消除同句异译。"
+ },
+ {
+  "idx": 90,
+  "key": "QuestLoc_SSA_Drills_Perception_3_QuestShortDesc",
+  "current": "察觉某些战斗机器人的某个特点。",
+  "new": "留意战斗机器人的特别之处。",
+  "severity": "suggest",
+  "reason": "现译一句里「某些……某个」两个不定指叠用，读来绕口；改后保留原文不点破的含糊提示，与同任务长描述「注意到它们的某个特点」呼应，且更像任务列表的短描述。"
+ },
+ {
+  "idx": 91,
+  "key": "QuestLoc_SSA_Drills_Perception_4_Room6_Question_Line4",
+  "current": "你看着挺硬朗。希望你能一路撑到最后。我是肯定撑不住了。",
+  "new": "你看着挺强悍的。希望你能一路撑到最后。我是肯定撑不住了。",
+  "severity": "suggest",
+  "reason": "「硬朗」在中文主要形容老年人身子骨结实，用来夸年轻参赛者「You look tough」语境错位；全库同句 QuestLoc_HouseWarming_1_Question1_Answer3 已作「你看起来挺强悍的」，改一词即可对齐，后两句原样保留。"
+ },
+ {
+  "idx": 92,
+  "key": "QuestLoc_SSA_Drills_Perception_4_Room6_Question_Line5",
+  "current": "拿着这个。把他们点着！要么就化作一团烈焰，光荣谢幕！",
+  "new": "拿着这个。把他们点着！要么就在烈焰中光荣谢幕！",
+  "severity": "suggest",
+  "reason": "「go out in a blaze of glory」是「在烈焰/荣光中壮烈收场」，现译「化作一团烈焰」字面成「自己变成一团火」，与前句「把他们点着」混在一起易生歧义；「在烈焰中」准确对应 in a blaze，并保留「谢幕」的节目语境。"
+ },
+ {
+  "idx": 93,
+  "key": "QuestLoc_SSA_Drills_Strength_3_Room2_Question_Line1_Choice0",
+  "current": "饶了我吧，老爷子，您这一大把年纪的连番炮火就省省吧。",
+  "new": "饶了我吧老爷子，您都耄耋之年了，这连番轰炸就省省吧。",
+  "severity": "suggest",
+  "reason": "原文看点是用大词 octogenarian 挤兑对方，紧接着 Answer0「哈？什么？这话什么意思？我听不懂。」正是老人被大词噎住；现译「一大把年纪」是大白话，且「一大把年纪的连番炮火」搭配别扭。改用「耄耋之年」以保住笑点落点，同时把「一大把年纪的连番炮火」这种「年纪在开炮」的定语结构拆成「您都……了，这连番轰炸就省省吧」。"
+ },
+ {
+  "idx": 94,
+  "key": "QuestLoc_SSA_FB_QuestObjective2",
+  "current": "驾，小甜心！",
+  "new": "驾，奶油小马！",
+  "severity": "suggest",
+  "reason": "英语把道具名 Giddyup Buttercup 重新断句成「Giddy up, Buttercup!」，本关耐力赛的奖品又正是「世世代代考验父母耐力」的玩具（Room7_Line2），西语本地化作「Arre Caballito」也点明是小马；项目旧译 Junk_Name_GiddyupButtercup / MrHandycamDialog_Wasteland_69 统一作「奶油小马」，改后可保住这件玩具的梗且与库内译名一致。"
+ },
+ {
+  "idx": 95,
+  "key": "QuestLoc_SSA_FC_Room2_Question_Line1_Answer1",
+  "current": "恕我直言，我被你迷住了。我怎么舍得拦你呢？",
+  "new": "不瞒你说，我被你迷住了。我怎么舍得拦你呢？",
+  "severity": "suggest",
+  "reason": "「I dare say」是「我敢说/不瞒你说」式的委婉开场，不是「恕我直言」（pardon my bluntness）；「恕我直言」通常领起难听话，与后面调情语气相冲。改「不瞒你说」保留守卫做作的搭讪腔，其余不动。"
+ },
+ {
+  "idx": 96,
+  "key": "QuestLoc_SSA_FA_Room4_Question_Line1_Answer2",
+  "current": "在障碍赛场上肯定不行。看来你是行家。好好享受你的新宠物吧。",
+  "new": "障碍赛场上可没人能赢它，这倒是真的。看来你是行家。好好享受你的新宠物吧。",
+  "severity": "must",
+  "reason": "原答承接玩家 Choice2「没人能比得过柯利牧羊犬」，且答对才送宠物（同组 Answer0/1 均无奖励）；现译「在障碍赛场上肯定不行」省略主语，最近的名词是柯利牧羊犬，读成「柯利牧羊犬在障碍赛上不行」，与紧接着「送新宠物、夸你是行家」自相矛盾。补出对比对象后语义与上下文一致。"
+ },
+ {
+  "idx": 97,
+  "key": "QuestLoc_SSA_MG1_Room9_Question_Line1_Choice0",
+  "current": "话不多的男人。",
+  "new": "还真是惜字如金。",
+  "severity": "suggest",
+  "reason": "这是玩家当面点评约翰的台词，现译「话不多的男人。」是名词短语，像人物简介/旁白标签，不像对话；改成口语短句后与紧接着 Answer0 的极简回答「对。」形成一唱一和，语义不变。"
+ },
+ {
+  "idx": 98,
+  "key": "QuestLoc_SSA_MG1_Room0_Question_Line1_Answer2",
+  "current": "避难所科技不鼓励在指定遭遇之外使用玩具武器。",
+  "new": "避难所科技不鼓励在指定对战环节之外使用玩具武器。",
+  "severity": "suggest",
+  "reason": "「designated encounters」在节目语境指规定的对战环节，现译「指定遭遇」是 encounter 的硬译，中文里「遭遇」更易读成「碰上的变故/麻烦」，整句出戏；「指定对战环节」既对应原义又保住口语感。"
+ },
+ {
+  "idx": 99,
+  "key": "QuestLoc_SSA_MG2_Room8_Question_Line1_Choice1",
+  "current": "幸运",
+  "new": "运气",
+  "severity": "must",
+  "reason": "LUCK 是 SPECIAL 属性，全库统一作「运气」（Special_Luck=LUCK→运气、Help_Page02_BottomText「运气值（L）」、Room_Casino_Desc「训练运气」等），2.7 旧文本同一英文（same_en_old）也译「运气」；此处与同屏「智力/感知/敏捷」并列，必须统一。"
+ },
+ {
+  "idx": 100,
+  "key": "QuestLoc_SSA_MG2_Room8_Question_Line1",
+  "current": "刚才那些就是全部的人了。",
+  "new": "刚才那些人就是全部了。",
+  "severity": "suggest",
+  "reason": "去掉直译的「的人」，主持人报幕语气更自然，句意不变。"
+ },
+ {
+  "idx": 101,
+  "key": "QuestLoc_SSA_MG2_Room8_Question_Line5",
+  "current": "你见过灵媒摩根娜·永星了。她有什么特别之处？",
+  "new": "你见过灵媒摩根娜·永星了。她哪一项 S.P.E.C.I.A.L. 最出众？",
+  "severity": "suggest",
+  "reason": "点明 what makes her special 的 SPECIAL 双关，与四个属性选项自洽；缩略语按库内惯例保留原文写法（S.P.E.C.I.A.L.）。"
+ },
+ {
+  "idx": 102,
+  "key": "QuestLoc_SSA_MG2_Room8_Question_Line1_Answer1",
+  "current": "恐怕永星夫人更擅长给别人算命，自己却不太会享福。下次运气好点吧。",
+  "new": "恐怕永星夫人更擅长给别人算命，自己却没那份福气。下次运气好点吧。",
+  "severity": "suggest",
+  "reason": "enjoying one 指自己没有那份好运，「没那份福气」比「不太会享福」（会不会过舒服日子）准确，并接住 fortune/fortunes 的双关。"
+ },
+ {
+  "idx": 103,
+  "key": "QuestLoc_SSA_Party_Room2_Question_Line2",
+  "current": "我们来自6-7号避难所。我们都是大学三年级的学生，比你们强多了。",
+  "new": "我们来自6-7号避难所。我们可都是大三学生，比你们强多了。",
+  "severity": "suggest",
+  "reason": "挑衅炫耀的台词用「大三学生」才像口语，「大学三年级的学生」是书面说明、语气偏软；juniors in college 语义不变。"
+ },
+ {
+  "idx": 104,
+  "key": "QuestLoc_SSA_ThinkTank_Room2_Question_Line1_Choice3",
+  "current": "我可以在宿舍里搞点“干扰”，你懂的。",
+  "new": "我可以在宿舍里横插一脚，你懂的。",
+  "severity": "suggest",
+  "reason": "「搞点‘干扰’」在中文里搭配不成立、像没译完的占位，「横插一脚」既有搅局本义，又接得住「你懂的」的暧昧暗示（答句「就你这张脸…把气氛搞凉」也衔接得上）。"
+ },
+ {
+  "idx": 105,
+  "key": "QuestLoc_SSA_VIPs_Room2_Question_Line2",
+  "current": "二位要是来找夫人的，她在顶楼。",
+  "new": "你们要是来找夫人的，她在顶楼。",
+  "severity": "suggest",
+  "reason": "原文 you 不限人数，出任务可带 1–3 名居民，「二位」会与队伍人数对不上；同任务其他台词一律用「你们」，统一即可，信息与语气不变。"
+ },
+ {
+  "idx": 106,
+  "key": "QuestLoc_SSA_VIPs_Room6_Question_Line3",
+  "current": "这档比赛不过是我在董事会挣个位子的跳板。",
+  "new": "这届避难所游戏不过是我在董事会挣个位子的跳板。",
+  "severity": "suggest",
+  "reason": "These Games 特指本季节目「避难所游戏」，与同任务其他台词（这届避难所游戏）统一；「不过是…的跳板」「挣个位子」保留原文傲慢语气。"
+ },
+ {
+  "idx": 107,
+  "key": "QuestLoc_SSA_Victory_Room0_Question_Line4",
+  "current": "我们要直击核心，看看究竟是什么让你们如此 S.P.E.C.I.A.L.。",
+  "new": "我们要直击核心，看看究竟是什么让你们这么 S.P.E.C.I.A.L. 的。",
+  "severity": "suggest",
+  "reason": "消除全库唯一的「S.P.E.C.I.A.L.。」双句点，收在「的。」；句式与既有「可真够 S.P.E.C.I.A.L. 的」一致，get to the core 与 SPECIAL 双关都保留。"
+ },
+ {
+  "idx": 108,
+  "key": "QuestLoc_SSA_Victory_Room10_Question_Line1",
+  "current": "避难所科技祝贺你们完成比赛。",
+  "new": "避难所科技祝贺你们完成这届避难所游戏。",
+  "severity": "suggest",
+  "reason": "the Games 是本季节目名「避难所游戏」，此处又是全季最后一句祝贺，不应改用泛称「比赛」；与同任务「这届避难所游戏」统一。"
+ },
+ {
+  "idx": 109,
+  "key": "QuestLoc_SSA_Victory_Room2_Question_Line1_Answer2",
+  "current": "我为你们敏锐的感知鼓掌。",
+  "new": "我为你们敏锐的洞察力鼓掌。",
+  "severity": "suggest",
+  "reason": "sense of observation 是「观察力」；改后既准确，也不与属性术语「感知（Perception）」混用。"
+ },
+ {
+  "idx": 110,
+  "key": "QuestLoc_SSA_Victory_Room8_Question_Line1_Choice0",
+  "current": "让我打开你的后盖板，给你来一手灵巧的重新接线。",
+  "new": "让我打开你的后盖板，灵巧地重新接几根线。",
+  "severity": "suggest",
+  "reason": "「来一手灵巧的重新接线」搭配打结，改后是正常动宾结构，语义与原文一致，玩家选项更易读。"
+ },
+ {
+  "idx": 111,
+  "key": "ShelterShowA_IntroPopup_Body",
+  "current": "在本季全新的实验避难所中考验你的监督者本领吧！实验避难所会带来全新变数和独特奖励。赛季只持续短短一段时间——别错过了！",
+  "new": "在本赛季新实验避难所中考验您作为监督者的实力！实验避难所引入全新玩法和独家奖励。赛季时间有限——千万别错过！",
+  "severity": "suggest",
+  "reason": "英文与 Season1_IntroPopup_Body 逐字相同，旧文本（Season1/Enclave/Institute/NewVegasA/NewVegasB）统一译作此句（same_en_old 已列），同一弹窗跨赛季应一致；旧译本身通顺准确，接受恢复统一措辞。"
+ },
+ {
+  "idx": 112,
+  "key": "QuestLoc_SSA_Victory_Room4_Question_Line3",
+  "current": "但真正让这家公司进入大众意识的，是2031年成立的避难所科技大学。",
+  "new": "但真正让这家公司走进大众视野的，是2031年成立的避难所科技大学。",
+  "severity": "suggest",
+  "reason": "「进入大众意识」是 collective consciousness 的逐字直译，中文习惯说「走进大众视野」，句意不变、更顺。"
+ },
+ {
+  "idx": 113,
+  "key": "Theme_ShortName_ShelterShowB",
+  "current": "赢家晚宴",
+  "new": "赢家赢家，废土晚宴",
+  "severity": "suggest",
+  "reason": "原文把 Wasteland 与「Winner, Winner」的重复都整词省掉了；各语言版本均保留二者（德语 Gewinner, Gewinner, Ödland-Dinner，西语/法语同），补回后 9 字，与库内 10 字短名「幸运38号顶层公寓」同量级，可在主题列表放下。"
+ },
+ {
+  "idx": "extra-dean-name",
+  "key": "Outfit_Name_DeanDominoSuit",
+  "current": "迪恩的燕尾服",
+  "new": "迪恩的晚礼服",
+  "severity": "suggest",
+  "reason": "中文维基《迪恩·多米诺》物品清单作「迪恩的晚礼服」；Tuxedo 为无尾礼服，燕尾服（tailcoat）另有其服。"
+ },
+ {
+  "idx": "extra-dean-desc",
+  "key": "Outfit_Description_DeanDominoSuit",
+  "current": "这件迷倒千万人的燕尾服，几个世纪以来从未离身。现在，你也能穿上它了！",
+  "new": "这件迷倒千万人的晚礼服，几个世纪以来从未离身。现在，你也能穿上它了！",
+  "severity": "suggest",
+  "reason": "同上，与物品名同步。"
+ },
+ {
+  "idx": "extra-unify",
+  "key": "OELoc_SSA_Meet_011_ChoiceATitle",
+  "current": "录制他们的心声",
+  "new": "录制他的心声",
+  "severity": "suggest",
+  "reason": "同一英文 RECORD THEIR THOUGHTS，Meet_001 已按单数 their 作「他的心声」；本条同为单人介绍，统一。"
+ },
+ {
+  "idx": "extra-unify",
+  "key": "QuestLoc_SSA_Drills_Charisma_1_Room0_Question_Line5",
+  "current": "避难所科技感谢各位的配合。",
+  "new": "避难所科技感谢你的配合。",
+  "severity": "suggest",
+  "reason": "同句 15 处中 14 处作「你的配合」，统一人称。"
+ },
+ {
+  "idx": "extra-unify",
+  "key": "QuestLoc_SSA_Drills_Agility_4_Room8_Question_Line4",
+  "current": "避难所科技感谢各位的配合！",
+  "new": "避难所科技感谢你的配合！",
+  "severity": "suggest",
+  "reason": "同上，感叹句版本统一。"
+ }
+]

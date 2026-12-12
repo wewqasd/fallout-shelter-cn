@@ -1,0 +1,112 @@
+[
+ {
+  "key": "MrHandycamDialog_Generic_40",
+  "reason": "现译「没有哪门生意比得上避难所科技的生意！」忠实、通顺，也保住了「生意」重复的自夸句式；建议加入原文没有的「演艺」，但〈There's No Business Like Show Business〉在中文环境并非熟典，谐音仍无法被听出，反而多出一层解释、句子更绕，不算确实更好，维持现译。",
+  "source": "adj_1"
+ },
+ {
+  "key": "OELoc_SSA_Event_032_Description",
+  "reason": "“构造”在此可作“建造物／结构”解，“最坚不可摧的构造之一”汉语成立，不算误译；改成“设计”属同义词替换，忠实度与通顺度都无实质提升，按“拿不准就拒绝”维持原文。",
+  "source": "adj_3"
+ },
+ {
+  "key": "OELoc_SSA_Meet_008_ChoiceADescription",
+  "reason": "原文 men 直译即“男人”，ES los hombres、FR les hommes、IT gli uomini、DE Männer 四语官方本地化均保留男性指向（仅俄文作 люди）；现译与多数官方本地化一致，改成“人”反而抹去原文的性别指向，属可接受直译，不是必须修改。",
+  "source": "adj_4"
+ },
+ {
+  "key": "QuestLoc_SSA_Drills_Charisma_1_Room2_Question_Line1_Answer0",
+  "reason": "现译「剪到骨头里→砸到骨头里」保留了剪刀手先顺口说 cut、再改口成 smashed 的故意口误和剪刀主题；suggestion 换成泛化的「伤到我骨子里」反而拆掉这层动词双关，属可接受意译，维持。",
+  "source": "adj_5"
+ },
+ {
+  "key": "QuestLoc_SSA_Drills_Charisma_1_Room6_Question_Line1",
+  "reason": "「打一局」在中文里本就可指玩游戏，「跟我打」有上下文限定，不会误解为开战；suggestion 的「玩……跟我比」只是语气偏好，未明显更优，维持。",
+  "source": "adj_5"
+ },
+ {
+  "key": "QuestLoc_SSA_Drills_Endurance_4_Room3_Question_Line1_Choice2",
+  "reason": "现译已通顺呈现「挑衅—让他逐把报枪名—他数枪数到眨眼」的笑点链，双关 Gunnar/gunner 因译名音译本就无法保留；建议句「这名字一听就是个枪手」是原文没有的说明性增译，且按钮明显变长，收益不足以压过忠实性，保留现译。",
+  "source": "adj_6"
+ },
+ {
+  "key": "QuestLoc_SSA_Drills_Strength_3_Room1_Question_Line1_Choice0",
+  "reason": "「blank」是作者自造的「空白/空脑袋」式骂词（同词在 Line4「You're completely blank!」复用），现译「草包」以「空袋子」喻蠢，语义与语气相当，且与 Line4 的处理前后一致；改成「（哔——）」会引入节目里并未出现的消音设定（同室「鼻涕娃」等骂词也未消音），并与 Line4 的「草包」对不上。",
+  "source": "adj_7"
+ },
+ {
+  "key": "QuestLoc_SSA_Drills_Strength_3_Room2_Question_Line4",
+  "reason": "「三U」只有在下一句保留 Useless/Ugly/Unlovable 原文时才成立，而下一句已意译为「没用、丑陋、没人爱」，中文读者看不到三个 U，保留缩写反而费解；「三无产品」是现成中文贬语，与「没用、丑陋、没人爱」三连解释自洽，「三」也数得上，属可接受的归化处理。",
+  "source": "adj_7"
+ },
+ {
+  "key": "QuestLoc_SSA_Drills_Strength_2_Room7_Question_Line2",
+  "reason": "「躺赢」在口语中也可指对手未完成而白得胜利，与上文「只有你们坚持到了最后」及「别得意」的揶揄语气自洽，属可接受意译；改成解释句虽更细，但啰嗦且失掉主持人损人的语气。",
+  "source": "adj_7"
+ },
+ {
+  "key": "QuestLoc_SSA_MG2_Room4_Question_Line1",
+  "reason": "「你也许是个表演家，但……」在汉语里本就是让步句式（等于「你固然是表演家」），并非在怀疑对方职业，语义与原文一致；「不假……可……」只是同义润色，现译不算错，不必改动。",
+  "source": "adj_7"
+ },
+ {
+  "key": "QuestLoc_SSA_MG1_Room9_Question_Line1_Answer1",
+  "reason": "原文同样是省略句（And full of machines.），承上句「满是人的避难所」语义清楚，并无截断感，也符合约翰寡言的人设；加「里头」只是可选润色，非必要改动。",
+  "source": "adj_7"
+ },
+ {
+  "key": "QuestLoc_SSA_MG2_Room4_Question_Line1_Choice1",
+  "reason": "现译重复「江湖骗子」保留的正是原文 That's what you both are 的强调手法，中文读来通顺；改后只是删掉句尾名词，属风格取舍，无实质改进。",
+  "source": "adj_8"
+ },
+ {
+  "key": "QuestLoc_SSA_MG2_Room6_Question_Line1",
+  "reason": "「打这场正义之战」已是通顺搭配（打一场正义之战），改「为正义而战」属同义替换，还丢掉「这场」的指代，不算更好。",
+  "source": "adj_8"
+ },
+ {
+  "key": "QuestLoc_SSA_Party_Room2_Question_Line1_Choice2",
+  "reason": "「有根骨头要跟你好好算算」保留了 bone to pick 的字面双关，中文可读、语义无误；suggestion 是另一种双关措辞（骨头账），非改进。",
+  "source": "adj_8"
+ },
+ {
+  "key": "QuestLoc_SSA_Party_Room4_Question_Line1_Choice0",
+  "reason": "「还有……」在口语里可表补充列举、被截断也自然（正与原文 and... 的直译感相合），「而且」并非更优，属可接受表达。",
+  "source": "adj_8"
+ },
+ {
+  "key": "QuestLoc_SSA_Victory_Room5_Question_Line1_Choice2",
+  "reason": "「恨不得」在口语里表强烈意愿，可承接 I'd give 的夸张许诺语气；改「我肯定…」略生硬，不算更贴原文。",
+  "source": "adj_8"
+ },
+ {
+  "key": "QuestLoc_SSA_Victory_Room6_Question_Line1",
+  "reason": "现译不误；suggestion 的「你这位…个体」在中文里「位＋个体」搭配别扭，「漫不经心」（careless）也与 lackadaisical（懒散乏力）有偏差，不算改进。",
+  "source": "adj_8"
+ },
+ {
+  "key": "Wasteland_ExteriorName_ShelterShowA",
+  "reason": "现译「演播机库」以机库为中心语，与德语 Studio-Hangar、俄语「拍摄机库」等各语言处理一致；「机库演播室」反转中心语，属同义重排，改专名收益不足。",
+  "source": "adj_8"
+ },
+ {
+  "key": "MrHandycamDialog_Wasteland_54",
+  "reason": "MrHandycam_Wasteland_54 与旧文本同句同译（2026-12-12 刚统一），改回新译会重新造成同一英文两种译法。",
+  "source": "lead"
+ },
+ {
+  "key": "OELoc_SSA_Contest_038_ChoiceADescription",
+  "reason": "[+14 居民] 的方括号内空格与旧库 8 处同构标签（[+5 居民] 等）一致，去掉反而破坏标签风格。",
+  "source": "lead"
+ },
+ {
+  "key": "OELoc_SSA_Contest_038_ChoiceBDescription",
+  "reason": "同上：[+6 量子核子可乐] 保持括号内空格，与旧库标签风格一致。",
+  "source": "lead"
+ },
+ {
+  "key": "QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Choice3",
+  "reason": "1337 是 1337/leet 梗（同组答案为玩笑金额），加千分位逗号会破坏梗，保留原样。",
+  "source": "lead"
+ }
+]
