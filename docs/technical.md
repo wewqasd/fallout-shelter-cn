@@ -60,7 +60,7 @@
 |---|---|---|
 | 载体 | `data.unity3d`（UnityFS/LZ4，481MB） | APK 内 `assets/bin/Data/bed523bd…`（6.9MB） |
 | 引擎 | Unity 6000.0.58 | Unity 6000.0.66（IL2CPP） |
-| I2 term | 14064 条，6 语言列（en/es/fr/it/de/ru，无中文） | 11876 条，7 语言列（cn=lang[6]） |
+| I2 term | 17182 条，6 语言列（en/es/fr/it/de/ru，无中文） | 11876 条，7 语言列（cn=lang[6]） |
 | 中文字体 | 无（英文 TTF） | 内置优化思源黑体（`NotoSansSC_sdf32_optimized_12k_lz4_2020`） |
 
 安卓版官方中文即翻译表 85% 的来源；其内置优化字体是 `noto_sans_sc_cn.ttf` 的基底源头。
@@ -80,7 +80,7 @@ objs = list(env.objects)          # 全部对象（MonoBehaviour / Font / MonoSc
 
 ### 2.2 文本在哪：I2 LanguageSource
 
-两版游戏（Steam / 安卓）都用 **I2 Localization** 插件存文本。Steam 版全部 14064 条文本
+两版游戏（Steam / 安卓）都用 **I2 Localization** 插件存文本。Steam 版全部 17182 条文本
 在**一个** 7.4 MB 的 MonoBehaviour 里（pid≈20953，resources.assets），二进制布局：
 
 ```
@@ -120,7 +120,7 @@ python scripts/extract_i2.py <data.unity3d> <out.json>
 # 输出 {key: [6 语言值]}，即 data/i2_dump.json（EN 源，基准参照）
 ```
 
-- `data/translations.json`：**权威翻译表** {key: 中文}（14064 键），
+- `data/translations.json`：**权威翻译表** {key: 中文}（17182 键），
   `fs_cn.patcher` 写回时使用；`.tsv` 为同内容编辑用表格（两者必须保持同步）。
 - **TSV 多行值格式（"无 tab 续行"）**：值含换行时，`key<TAB>首段` 起一行，
   后续每段（含**空段落**，即 `\n\n` 中的空行）各占一行、不带 tab；

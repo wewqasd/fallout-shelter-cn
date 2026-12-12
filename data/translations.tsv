@@ -207,7 +207,7 @@ VictorDialog_Wasteland_17	我想小睡一会儿，顺便把轮子里的辐射蟑
 Stats_Power_Production	电力生产/分钟
 Bonus_SurvivalGuide_DamageBoost	伤害
 SnipSnipDialog_RadioStation_02	麦克风测试，麦克风测试，1、2、3。这玩意儿开着吗？
-Tutorial_Tip_05	观察力(P)高的居民在水房里工作得更好。
+Tutorial_Tip_05	感知(P)高的居民在水房里工作得更好。
 Button_Instant	立即
 QuestLoc_GameShowGauntletI_Conversation_4_Team_4	忏悔星期二。
 QuestLoc_CollateralMurder_QuestObjective_1	去见罗伯科工厂里的定居者们。
@@ -774,7 +774,7 @@ Message_TutorialPopup_01_Body	当任何一项资源不足时，屏幕顶端的�
 资源条上的所需资源线显示了避难所当前的资源需求。
 QuestLoc_HeatoftheKnight_QuestLongDescription	需要让钢铁兄弟会相信我们的避难所值得成为一个哨所！是时候去支援罗伯科办公大楼里的那支士兵小队了。
 QuestLoc_GameShowGauntletA_Conversation_2_Team_1	战舰。
-Weapon_Description_Magnum_ArmorPiercing	想在 300 码外一枪崩掉穿金属装甲的雇佣兵吗？好好享受吧。
+Weapon_Description_Magnum_ArmorPiercing	想在300码外一枪崩掉穿金属装甲的雇佣兵吗？好好享受吧。
 QuestLoc_TheBansheesKeen_Conversation_2_NPCStart_1	你们！马上让那噪音停下来！
 Objective_BarberShop_Plural	个性化{0}位居民
 QuestLoc_OBrother_Answer03_NPC02	只有一个出口，我可不想和那东西打架。祝你好运。
@@ -1112,7 +1112,7 @@ Help_Page11_MainText	将居民放进训练房间里将会提升他们的SPECIAL�
 每一个属性都有对应的训练房间。
 
 力量：举重房
-观察力：军械库
+感知：军械库
 耐力：健身房
 魅力：会客室
 智力：教室
@@ -1158,7 +1158,7 @@ Achievement_Xbox_Description_03	完成10个任务
 QuestLoc_FriendlySettlement_Conversation_1D_NPCStart_1	听着，居民们，没必要紧张。我们已经不做掠夺者啦，我们退休了。
 Title_Personalized_Ads	允许与第三方共享我的使用数据，以改进营销并在第三方网站上展示更相关的广告。
 SnipSnipDialog_Wasteland_7	我的内部指南针显示我现在正朝南。看来我该朝这个方向飘……
-Message_Tutorial_67	如果不需要任何新居民，您可以{关闭}{广播站}的对外召唤功能，但其仍能在避难所内部播放广播，提升居民{幸福度}。
+Message_Tutorial_67	如果不需要任何新居民，您可以{关闭}{广播室}的对外召唤功能，但其仍能在避难所内部播放广播，提升居民{幸福度}。
 Pet_Description_militarymacaw_l2	知道200个词，却只会说“隧道蛇统治一切！”
 SeasonPass_UpsellModal_Base	有了赛季通行证，Fallout赛季才更精彩。
 立即领取你已解锁的所有赛季奖励！奖励可在所有避难所中领取。
@@ -1417,7 +1417,7 @@ Speech_Eviction_3	这段日子挺实在，也挺美好——就是没好到哪�
 QuestLoc_FoodFight_Conversation_1B_NPCEnd_2	挺会猜的！
 QuestLoc_NoRestfortheWicked_Conversation_1_NPCStart_4	拿着这个，说不定有用！
 Encounter_Random_Message75	我打算往那边走上一阵子。
-Shop_SeasonPass_Premium_Description	将赛季通行证提升至新高度。获得普通通行证全部权益，外加以下内容：25枚赛季徽章、凯特和泽克、T-60f 动力装甲、重型战斗甲、指挥官制服、2个宠物笼子、辐射极琉矿加特林激光枪，以及5000瓶盖。
+Shop_SeasonPass_Premium_Description	将赛季通行证提升至新高度。获得普通通行证全部权益，外加以下内容：25枚赛季徽章、凯特和泽克、T-60f 动力装甲、重型战斗甲、指挥官制服、2个宠物笼子、辐射极琉矿加特林激光枪，以及5,000瓶盖。
 Speech_Happiness_Happy5	无忧无虑，啥烦心事都没有！
 Speech_Quest_Loot_Dweller_16	哎哟，你好呀……
 QuestLoc_AllsFairinLoveandNuclearWar_Conversation_1_NPCEnd_2	好主意！你应该去告诉他们。来，拿着这个壮壮胆。
@@ -1535,7 +1535,7 @@ Speech_Generic_Dweller34	我这真是干劲十足、活力满满！
 QuestLoc_DenofThieves_Conversation_1_NPCEnd_1	成交！
 QuestLoc_AllsFairinLoveandNuclearWar_Conversation_3_NPCEnd_2	好吧，但是出去前一定戴上帽子。外面挺冷的。
 QuestLoc_DeathandDenial_Conversation_5_NPCStart_1	啊，侦探！我是特拉米尔准将，这是我侄女维琪。
-QuestLoc_SpelunKingTrainingB_QuestLongDescription	一年一度的洞穴探险赛即将开始，但是该送哪一个居民过去呢？让我们派遣那些有魅力又观察力敏锐的居民去吧，看看他们有多厉害！
+QuestLoc_SpelunKingTrainingB_QuestLongDescription	一年一度的洞穴探险赛即将开始，但是该送哪一个居民过去呢？让我们派遣那些有魅力又感知敏锐的居民去吧，看看他们有多厉害！
 QuestLoc_GoingToTown_1_Question1_Answer3	现在你说到点子上了。试试这个，你睡得前所未有的好。
 QuestLoc_Tonics_Answer01_NPC01	哦！幸好你找到了我！我得和你一起去看看到底需要什么药。你有瓶盖吗？
 QuestLoc_HopontheRoachCoach_Conversation_1_NPCStart_3	我们团队的其他成员跑掉了，把我留在这。真失望。
@@ -1873,7 +1873,7 @@ QuestLoc_ExtremePrejudice_Conversation_2_NPCEnd_1	迈克？
 QuestLoc_FriendlySettlement_Conversation_2D_Team_4	你们有多余的杂物吗？我们有东西想要打造。
 LunchBox_Card_Title	一张包含以下内容的卡牌：
 QuestLoc_GivemeLibertyandorDeath_QuestObjective_1	发现144号避难所的位置。
-QuestLoc_GameShowGauntletI_Conversation_2_Team_3	巧手先生噶抓。
+QuestLoc_GameShowGauntletI_Conversation_2_Team_3	嘎抓。
 MrHandyDialog_Wasteland_90	也许我应该登上那个山丘，看看周围的环境。
 QuestLoc_WastelandTheMusical_Conversation_5_Team_1	呃……好的？
 SnipSnipDialog_Wasteland_38	一个致力于清洁的家务机器人，在末世废土中游荡。我的强迫症要发作了。
@@ -2717,7 +2717,7 @@ QuestLoc_DivideandConquer_RaiderLine_1	这是万恶的平方根。
 Speech_Eviction_26	切。无所谓。
 QuestLoc_ParleyTime_QuestName	谈判时间
 Weapon_Description_InstituteRifle_VirgilsRifle	他有大量的空闲时间来设计这种致命的激光。
-Help_Page10_BottomText	提示：如果储藏空间不够，您可以升级您的储藏室，建造更多的储藏室，给您的居民穿戴装备或是卖掉它们。
+Help_Page10_BottomText	提示：如果储藏空间不够，您可以升级或增建储藏室，把物品装备给居民，或者直接卖掉。
 QuestLoc_JustDeserts_Conversation_4_NPCStart_4	隔壁房间有我送给你们的感谢礼。如果有需要，我会再联系你们。——德鲁西拉”
 QuestLoc_HostageNegotiations_Conversation_3_NPCStart_3	我有的东西不多，但全都给你！
 QuestLoc_WastelandTheMusical_Conversation_4_NPCEnd_1	♪ 罪人们总想绕道而行 ♪
@@ -2867,7 +2867,7 @@ QuestLoc_ALaborofLove_Conversation_1_Team_2	我们只想在这里举行一个婚
 QuestLoc_SuperDuperTrooper_QuestLongDescription	你的一个居民在探索废土的时候听到来自大无敌超市的枪声！应该去调查下。
 QuestLoc_RaidingParty_Conversation_2_NPCStart_1	我们快要没有喝的了。真烦躁！
 QuestLoc_TheThinlyVeiledPlotThickens_QuestLongDescription	404号避难所在一次掠夺者袭击中被摧毁了……120号避难所可能会有更多的信息。
-Speech_Conversation_NPC2_Topic14_Response3	想要一位名作家。他可以给我的自传起名：“居民：酷炫人生侧写”。
+Speech_Conversation_NPC2_Topic14_Response3	想要一位名作家。他能为我的传记执笔：“居民：酷炫人生侧写”。
 Speech_Happiness_Happy13	多好的一天啊！
 Speech_Kid35	避难所真的需要一些新玩具。
 QuestLoc_HumanBeanJuice_Conversation_1_NPCStart_4	他要是还在这一带，那肯定跟他们在一起。
@@ -3253,7 +3253,7 @@ Help_Page26_MainText	任务能让您探索新的地点，遇见新的居民和�
 
 当箭头出现在十字线的中心时，请点击移动的箭头。离中心越近，暴击伤害的倍率就越高。
 
-居民的运气（L）属性越高，暴击蓄力器的恢复速度也就越快。居民的观察力（P）属性越高，箭头移动的速度越慢。
+居民的运气（L）属性越高，暴击蓄力器的恢复速度也就越快。居民的感知（P）属性越高，箭头移动的速度越慢。
 
 点击右上角的地图图标查看必须完成和可选完成的任务目标。
 
@@ -3494,7 +3494,7 @@ Speech_Room_SomeoneUnhappy_Nukacola	再多的糖也无法让我们的关系甜�
 QuestLoc_GoingToTown_1_Question3_Choice2	什么？
 QuestLoc_CheesePlease_RaiderLine_2	这个地方似乎没有奶酪……
 QuestLoc_ScientificProgress_Conversation_1_NPCStart_1	为什么要这么做，我们又没对你怎么样！
-Room_Armory_Desc	将居民分配在这里训练观察力
+Room_Armory_Desc	将居民分配在这里训练感知
 QuestLoc_AtDeathsDoor_Conversation_1_NPCEnd_2	明白。但我们宁愿和你一起冒险，也不愿白白送死！
 QuestLoc_FriendlySettlement_Conversation_2D_NPCEnd_1	哈，这个怎么样？当年它可帮了我不少忙。
 QuestLoc_APaleImitation_RaiderLine_1	嘿！有人找到了避难所，可他们连张邀请函都没有！
@@ -3552,7 +3552,7 @@ VictorDialog_Athletics_01	真佩服人类没有轮子照样能走来走去。
 MrHandyDialog_Generic_02	人类如此之多，我的时间却如此之少。
 KeyboardMapping_OpenWindowSurvivalGuide	生存指南
 QuestLoc_GoingToTown_2_CombatInit2	你别想把我带到楼上那些怪人那里！
-QuestLoc_SpelunKingTrainingB_QuestShortDescription	有魅力又观察力敏锐的居民真的有本事赢得大赛吗？
+QuestLoc_SpelunKingTrainingB_QuestShortDescription	有魅力又感知敏锐的居民真的有本事赢得大赛吗？
 Weapon_Name_UltraciteGatling1	辐射极琉矿加特林激光枪
 Speech_Conversation_NPC1_Topic6	我真希望我能有只宠物。你呢？
 QuestLoc_RescueSanta_QuestObjective_1	拯救圣诞老人！
@@ -3641,7 +3641,7 @@ Weapon_Description_InstitutePistol_Apotheosis	未来的力量在你手中。
 LunchBox_Content_Card1	瓶盖（100%）
 Objective_CollectCapsOnQuests	在任务中收集{0}个瓶盖
 QuestLoc_GameShowGauntletG_Conversation_1_Team_2	亚伯拉罕林肯。
-QuestLoc_SpelunKingTrainingA_QuestShortDescription	强壮又观察力敏锐的居民真的有本事赢得大赛吗？
+QuestLoc_SpelunKingTrainingA_QuestShortDescription	强壮又感知敏锐的居民真的有本事赢得大赛吗？
 QuestLoc_SpringingtheTrap_Conversation_1_Team_1	那就有劳赐福了。“瘟疫”在哪儿？
 Message_TutorialPopup_21_Body_Part2_Xbox	要攻击特定敌人，先选中居民，再按住使目标出现，然后选择敌人。
 Objective_StopIncident	终止1次事件
@@ -4106,7 +4106,7 @@ QuestLoc_Sabotage_QuestShortDescription	对抗毒害避难所供水的阴谋。
 Help_Page02_MainText	每个居民都有SPECIAL属性。
 
 S（力量）
-P（观察力）
+P（感知）
 E（耐力）
 C（魅力）
 I（智力）
@@ -4314,7 +4314,7 @@ QuestLoc_WeaponsRun_QuestObjective_2	寻找更多的武器存货。
 QuestLoc_GoingToTown_2_QuestName	二手物资
 Pet_Description_laperm_l	认为老鼠是为了供它玩耍而被创造的。
 SnipSnipDialog_Generic_22	听说有个灯泡学坏了？他们把它关进了“棱镜”（prism，谐音监狱 prison）。懂吗？棱镜？
-Weapon_Description_AlienBlaster	一种外星起源的先进技术武器。
+Weapon_Description_AlienBlaster	来自外星的高科技武器。
 QuestLoc_KHAAANNNNN_Conversation_1_Team_1	我不会为一个喝不了酒的小鬼送命。离我们避难所远点，这笔交易就算谈成。
 QuestLoc_ChristmasattheRaiderCamp_Conversation_2_NPCStart_1	圣诞老人的小帮手，是吧？
 QuestLoc_PaulasinaPickle_Conversation_1_NPCStart_1	你们是救援小队的吗？老天保佑你们是！
@@ -5594,7 +5594,7 @@ Weapon_Name_032Pistol	.32手枪
 QuestLoc_ThisGoldenRing_QuestObjective_1	找到任何黄金做的物品。
 QuestLoc_PlayBall_QuestObjective_1	寻找罗基·杰宾森的棒球衫。
 Speech_Quest_Loot_Dweller_26	两个字：好物！
-Tutorial_Tip_11	军械库可以让您训练居民的观察力（P）。
+Tutorial_Tip_11	军械库可以让您训练居民的感知（P）。
 Help_Page10_Title	储藏室
 QuestLoc_FoodFight_Conversation_1C_NPCEnd_1	行，我们来解决这个。
 MrHandy_Category_Name	避难所科技
@@ -5690,7 +5690,7 @@ Objective_PerformPerfectCriticalHit	释放{0}次完美暴击
 QuestLoc_GameShowGauntletF_Conversation_2_Team_4	合成人！我讨厌合成人！
 Encounter_Progression_Repeatable_JunkLocation8	找找公馆里是否还剩下什么有价值的东西。
 QuestLoc_LiveDeadDrop_Conversation_1_NPCStart_1	“乌鸦在午夜飞。”
-Stats_Average_Perception	居民平均观察力
+Stats_Average_Perception	居民平均感知
 QuestLoc_HumansLikeUs_Conversation_1_Team_2	你们看到天空中奇怪的光了吗？
 QuestLoc_ThePathofPaulaPlumbkin_Conversation_1_NPCStart_1	你们比上次那个入侵者还要糟糕，那个宝拉什么来着？
 QuestLoc_S2_QL2_Q4_Roswell_Question1_Choice3	我们是来……呃……出公差的。我们打算全靠谈判混过去！
@@ -5817,7 +5817,7 @@ QuestLoc_DeathRevealed_Conversation_3_NPCStart_3	所以我们今天让你们流�
 Speech_Happiness_Parent13	孩子就像巧克力！永远都不嫌多！
 Weapon_Description_Minigun_Rusty	枪管转起来没那么快，但一旦转起来……哎哟。
 Encounter_Defeat_Location12	我不小心惹恼了一个商人，只好一路躲着枪子儿逃出来。
-Special_Perception	观察力
+Special_Perception	感知
 Objective_WastelandMakeFriend_Plural	在废土上交{0}个朋友
 QuestLoc_MaskHysteria_Conversation_1_NPCEnd_3	你的勇敢让我们印象深刻。你可以平安离开了。
 QuestLoc_GameShowGauntletK_Conversation_2_NPCEnd_1	选得不错，但不对。再见，现在你要……“掉脑袋”了！
@@ -5900,7 +5900,7 @@ Help_Page26_MainText_PC	任务能让您探索新的地点，遇见新的居民�
 
 当箭头出现在十字线的中心时，请点击移动的箭头。离中心越近，暴击伤害的倍率就越高。
 
-居民的运气（L）属性越高，暴击蓄力器的恢复速度也就越快。居民的观察力（P）属性越高，箭头移动的速度越慢。
+居民的运气（L）属性越高，暴击蓄力器的恢复速度也就越快。居民的感知（P）属性越高，箭头移动的速度越慢。
 
 点击右上角的地图图标查看必须完成和可选完成的任务目标。
 
@@ -5919,7 +5919,7 @@ Encounter_Message_Creature10	一只辐射蝎。
 QuestLoc_AgainstTheOdds_Conversation_1_NPCStart_1	虽然你们已经做了这么多，但现在你们完蛋了！
 Resource_Stimpack	{0}治疗针
 QuestLoc_ChristmasattheRaiderCamp_Conversation_1_Team_1	圣诞老人正在看着你。最好表现好点，不然什么礼物都得不到！
-Achievement_Xbox_Description_16	在美发室里改变10个居民的外形
+Achievement_Xbox_Description_16	在美发店里改变10个居民的外形
 Junk_Name_DuctTape	胶带
 Objective_Rush_Plural	执行{0}次成功的极速模式
 QuestLoc_TheSecretofREDACTED_Conversation_4_NPCStart_4	避难所科技在居民身上做实验已经有*很多年了*！
@@ -5997,7 +5997,7 @@ Help_Page26_MainText_PS4	任务能让您探索新的地点，遇见新的居民�
 
 当箭头出现在十字线的中心时，按下来停下移动的箭头。离中心越近，暴击伤害的倍率就越高。
 
-居民的运气（L）属性越高，暴击蓄力器的恢复速度也就越快。居民的观察力（P）属性越高，箭头移动的速度越慢。
+居民的运气（L）属性越高，暴击蓄力器的恢复速度也就越快。居民的感知（P）属性越高，箭头移动的速度越慢。
 
 按下来查看必须和选择性完成的任务目标。
 
@@ -6675,7 +6675,7 @@ QuestLoc_DeathclawDeeLite_1_Question2_Choice1	那就是头头了。谁都别被�
 Help_Page26_Title	任务
 QuestLoc_APoorlyThoughtOutPlan_QuestObjective_1	除掉掠夺者首领。
 QuestLoc_LittleRedRadiumHood_Conversation_1_Team_3	物资怎么样了？
-QuestLoc_GameShowGauntletB_Conversation_1_Team_3	派普怀特。
+QuestLoc_GameShowGauntletB_Conversation_1_Team_3	派普·莱特。
 QuestLoc_SantasHelpers_Conversation_2_NPCEnd_2	圣诞老人的帮手也太坏了吧！快滚出我们的避难所！
 QuestLoc_TheCaseoftheCapturedCanine_QuestObjective_1	从狂尸鬼手里拯救狗狗。
 QuestLoc_SpyonRaiders_Conversation_1C_NPCStart_2	我们是“尖钉之钉”。我们太邪恶，所以尖钉之上还有尖钉。
@@ -6777,7 +6777,7 @@ Encounter_Victory_Location1	我找到一扇没上锁的门进了广播塔，里�
 QuestLoc_LittleMissWasteland_Conversation_1_NPCEnd_1	好的！走过那扇门，然后开始吧。
 QuestLoc_PowertothePeople_Conversation_2_Team_4	如果我让你冷静点，不要攻击我们……你会同意吗？
 QuestLoc_ScienceCooperative_Conversation_1D_Team_1	所以你们的意思是，你们毫无用处。
-Achievement_Xbox_Completed_16	在美发室里改变了10个居民的外形
+Achievement_Xbox_Completed_16	在美发店里改变了10个居民的外形
 Objective_Wasteland_Plural	将{0}名居民派到废土
 QuestLoc_GameShowGauntletC_Conversation_2_Team_3	这问题很刁钻啊。她没有姓。
 Emergency_Ghouls	狂尸鬼袭击
@@ -6994,7 +6994,7 @@ QuestLoc_WondersofScience_Conversation_1_NPCStart_1	啊，你好呀！我是霍�
 Message_Tutorial_62	{点击}{废土}来打开{废土任务日志}。
 Junk_Name_BrahminHide	双头牛皮
 QuestLoc_FactoryFloorofFear_QuestLongDescription	居民在探索时发现了一张告示，警告大家远离那片老旧的工业区。如果一直没人靠近，里面说不定还留着些有用的东西。
-Room_Overseer_Upgrade_Level3	可同时派遣居民执行 3 个任务
+Room_Overseer_Upgrade_Level3	可同时派遣居民执行3个任务
 Encounter_Random_Message219	也许我很快就该回去了。
 Speech_Conversation_NPC2_Topic41_Response2	当然是手织袜子。这是我的拿手活。
 Room_Upgrade_Not_Enough_Dwellers	需要{0}个居民
@@ -7546,7 +7546,7 @@ Weapon_Name_PipeRifle_NightVision	夜视管道步枪
 QuestLoc_ALaborofLove_Conversation_2_NPCEnd_3	骗我一次，是你们可耻。骗我第二次……绝不会再上当！
 Speech_Conversation_NPC2_Topic7_Response1	当然。但得让我守一垒才行。好戏都在那儿上演。
 QuestLoc_PierIntoFuture_Answer01_NPC02	好好！冷静点。我只是想活下去。祝你好运，朋友。
-QuestLoc_HumansLikeUs_QuestLongDescription	有好几份报告说，在离这里不远的废土上有奇怪的光在盘旋。灯光聚集在一个废弃的旧矿井上。我们需要在外星访客的谣言开始传播之前进行调查！
+QuestLoc_HumansLikeUs_QuestLongDescription	有好几份报告说，在离这里不远的废土上有奇怪的光在盘旋。灯光聚集在一座废弃的旧矿井上空。我们需要在外星访客的谣言开始传播之前进行调查！
 QuestLoc_TheYolksonYou_Conversation_2_NPCStart_3	这些东西非常具有攻击性而且带着辐射。就……很糟糕。
 QuestLoc_ChristmasattheRaiderCamp_Conversation_3_Team_2	钱怎么样？很多很多的钱。
 Objective_CollectOutfitsOnQuests	在任务中收集1件装备
@@ -7797,7 +7797,7 @@ Help_Page26_MainText_Xbox	任务能让您探索新的地点，遇见新的居民
 
 当箭头出现在十字线的中心时，按下来停下移动的箭头。离中心越近，暴击伤害的倍率就越高。
 
-居民的运气（L）属性越高，暴击蓄力器的恢复速度也就越快。居民的观察力（P）属性越高，箭头移动的速度越慢。
+居民的运气（L）属性越高，暴击蓄力器的恢复速度也就越快。居民的感知（P）属性越高，箭头移动的速度越慢。
 
 按下来查看必须和选择性完成的任务目标。
 
@@ -8268,7 +8268,7 @@ QuestLoc_CoveWatch_RaiderLine_2	一群废物……抓住他们！
 QuestLoc_DogGone_Conversation_2_Team_4	恐怕你大错特错了。它甚至都不是我们的狗。
 QuestLoc_HoneymoonHorror_Conversation_1_Team_1	来替你们完成任务。那些治疗针就交给我们吧。
 Speech_Eviction_24	至少现在我可以拥有自己的家了。
-Speech_Room_SomeoneUnhappy_WaterPlant	要是我们有技术能清除……你这个杂质……就好了。
+Speech_Room_SomeoneUnhappy_WaterPlant	要是我们有技术能净化……你……就好了。
 QuestLoc_SavingDaylight_QuestLongDescription	我们需要赶在忏悔者阿尔瓦拉多和原子之子的教会引爆那枚2000万吨级的核装置之前阻止他们，否则整个地区都会被蒸发！
 Encounter_Random_Message158	探险家日志。新条目：超级变种人块头很大。巨兽型就更大了。
 Help_Page20_BottomText	提示：尝试将居民多拖拽至几个不同的房间，看他/她最适合在哪里工作。
@@ -8650,7 +8650,7 @@ Help_Page26_MainText_Switch	任务能让您探索新的地点，遇见新的居�
 
 当箭头出现在十字线的中心时，按下来停下移动的箭头。离中心越近，暴击伤害的倍率就越高。
 
-居民的运气（L）属性越高，暴击蓄力器的恢复速度也就越快。居民的观察力（P）属性越高，箭头移动的速度越慢。
+居民的运气（L）属性越高，暴击蓄力器的恢复速度也就越快。居民的感知（P）属性越高，箭头移动的速度越慢。
 
 按下来查看必须和选择性完成的任务目标。
 
@@ -9000,7 +9000,7 @@ Title_ShopSmall	商店
 QuestLoc_SantasHelpers_QuestShortDescription	传播圣诞的节日气氛！
 QuestLoc_TheHauntingofVault110_QuestObjective_1	吓一吓掠夺者首领。
 Speech_Happiness_Happy14	如果快乐是一种精神状态，那么我的精神状态超级棒！
-Weapon_Name_LaserPistol_Tuned	调谐激光手枪
+Weapon_Name_LaserPistol_Tuned	调谐型激光手枪
 KeyboardMapping_OpenWindowDailyReport	每日报告
 QuestLoc_GoingToTown_3_Question4_Choice2	<取一点血清，然后销毁>
 QuestLoc_S2_QL2_Q2_Field_Question1_Choice2	我们在找这里带队的圣骑士。我们有份文件要签。
@@ -9046,7 +9046,7 @@ Objective_CraftStimpack_Plural	打造{0}个治疗针
 Pet_Siamese	暹罗猫
 QuestLoc_GameShowGauntletC_Conversation_1_NPCEnd_1	想得美。相反你会……“掉脑袋”！
 QuestLoc_Dog_Answer01_PC02	没必要这样。我们可以帮你找……是什么来着，一条狗？
-QuestLoc_SpelunKingTrainingA_QuestLongDescription	一年一度的洞穴探险赛即将开始，但是该送哪一个居民过去呢？让我们派遣那些强壮又观察力敏锐的居民去吧，看看他们有多厉害！
+QuestLoc_SpelunKingTrainingA_QuestLongDescription	一年一度的洞穴探险赛即将开始，但是该送哪一个居民过去呢？让我们派遣那些强壮又感知敏锐的居民去吧，看看他们有多厉害！
 QuestLoc_ReturntoVault333_RaiderLine_1	是真的吗？你们杀了我哥哥？我不会再被你们打败的！
 Speech_Conversation_NPC1_Topic9	我正在读这本很棒的书。讲的是一名教师爱上了一个修理工。
 Speech_Room_SomeoneUnhappy_Storage	如果我能的话，我会把你锁在储藏室里。永远。
@@ -9489,7 +9489,7 @@ MainMenu_TapToStart	进入避难所{0}
 QuestLoc_ExtremePrejudice_Conversation_4_Team_3	你的……我的意思是，我们的监督者什么都知道。他肯定说的是实话。
 QuestLoc_VaultTecExperimentReviewB_Conversation_3_NPCEnd_4	我很喜欢，给你吧。
 Room_Cafeteria	餐厅
-Armory_Upgrade_Info	加速观察力（P）的训练
+Armory_Upgrade_Info	加速感知（P）的训练
 NoRating	没有评级
 QuestLoc_SpyonRaiders_Conversation_2E_NPCStart_1	你们是谁？新加入“推铅笔帮”的？
 Encounter_Random_Message119	我应该往东吗？
@@ -9919,7 +9919,7 @@ QuestLoc_Snipping_01_Answer01_PC01	你是谁？
 Weapon_Description_SurgicalRipper	类似齿锯，但更有可能保持器官完整。如果你想要的话。
 MrHandyDialog_Medbay_02	想象一下，居然需要“治疗针”来做自我维护。哦，人类，你们真是笑死我了。
 QuestLoc_SetEmUpFamine_Conversation_2_Team_1	没有，那可能在任何地方。同时，144号避难所仍在忙着唤醒“死亡”。
-Outfit_Description_ScribeRobe	被钢铁兄弟会里最棒最闪耀的人穿过。
+Outfit_Description_ScribeRobe	钢铁兄弟会精英们的制服。
 QuestLoc_OperationSandman_RaiderLine_2	入侵者！“死亡”将被唤醒！
 MrHandyDialog_Classroom_02	啊，教育。这是他们唯一永远无法真正从你身上夺走的东西。
 QuestLoc_PaulasinaPickle_Conversation_1_Team_1	宝拉有提到她去哪里了吗？
@@ -10975,7 +10975,7 @@ QuestLoc_SpyonRaiders_Conversation_2D_NPCStart_2	老实讲，我有点受够了�
 Speech_Quest_NotAlone_Dweller_41	加把劲！没有回头路可走了。
 QuestLoc_S2_QL3_Q3_Insider_Question4	市民，求你帮忙。你听到了我们的求救信号。我们的战斗抑制器已被破坏，随时会失效！
 Weapon_Description_PlasmaThrower_Agitated	严格从分子层面讲，这东西确实能让人兴奋起来。
-QuestLoc_ADeliciousTrailofDanger_Conversation_1_NPCStart_3	最后一次看到它，它正在狼吞虎咽地吃着索尔斯伯利牛肉饼，肉汁溅得到处都是……
+QuestLoc_ADeliciousTrailofDanger_Conversation_1_NPCStart_3	最后一次看到它，它正在狼吞虎咽地吃着索尔兹伯里牛排，肉汁溅得到处都是……
 QuestLoc_PowertothePeople_Conversation_2_Team_2	你知道吗，作为一个掠夺者，你这用词还真是堪称典范。
 QuestLoc_DeathandDenial_Conversation_5_NPCEnd_3	对不起，我侄女记性不好。我肯定她记不起昨晚发生的事了。
 QuestLoc_ALaborofLove_Conversation_2_NPCStart_3	它会对皮肤产生神奇的作用。
@@ -11292,7 +11292,7 @@ Junk_Desc_Camera	调查隐藏的真相或者拍摄避难所全家福。
 QuestLoc_GameShowGauntletC_Conversation_2_NPCEnd_2	哦！不太妙。你要……“掉脑袋”！
 QuestLoc_ChristmasattheRaiderCamp_Conversation_3_NPCEnd_2	哈！来，给你。
 QuestLoc_GroomforDoubt_Conversation_1_NPCEnd_1	这可不太是我想要的回应。
-QuestLoc_BacktotheOutfield_QuestShortDescription	在 428 号避难所寻找教练。
+QuestLoc_BacktotheOutfield_QuestShortDescription	在428号避难所寻找教练。
 Outfit_Name_RaiderArmor_Heavy	重型掠夺者装甲
 QuestLoc_VaultTecSavesChristmas_QuestlineName	避难所科技拯救了圣诞节！
 Weapon_Description_PlasmaRifle_MeanGreenMonster	可能是有史以来人类制造的最残酷的高科技武器。
@@ -13037,7 +13037,7 @@ QuestLoc_ENC_QL2_Defective_3_Room4_Question_Line1_Choice1	<保持沉默>
 QuestLoc_ENC_QL2_Defective_3_Room4_Question_Line1_Choice2	<递上加入你们避难所的邀请函>
 QuestLoc_ENC_QL2_Defective_3_Room4_Question_Line1_Choice3	所有英克雷都必须灭亡。让我们再往这些坟墓上添几个名字吧！
 QuestLoc_ENC_QL2_Defective_3_Room5_Question_Line1	这地方看起来像个死胡同。
-QuestLoc_ENC_QL2_Defective_3_Room5_Question_Line2	<凭借你的观察力，你发现后面有一扇隐藏的门。>
+QuestLoc_ENC_QL2_Defective_3_Room5_Question_Line2	<凭借你的感知，你发现后面有一扇隐藏的门。>
 QuestLoc_ENC_QL2_Defective_3_Room5_Question_Line3	有意思。我好奇门后有什么。
 QuestLoc_ENC_QL2_Defective_3_Room6_Question_Line1	避难所居民！你们怎么找到我的？
 QuestLoc_ENC_QL2_Defective_3_Room6_Question_Line1_Answer0	行啊。那把你的黄金全都交给我吧！……是啊，我想也没戏。
@@ -14886,7 +14886,7 @@ ContestWidget_Ready	准备！
 DisabledWastelandExplorationMessage	本赛季期间，居民无法被拖到室外。他们无法探索废土，也无法被手动驱逐。
 OverseerEvent_Header	罗伯科工业统一操作系统
 版权所有 2075-2077 罗伯科工业
-OverseerEvent_EvictDesc	被驱逐后，所选居民装备的武器、护甲和宠物将返还至你的库存。
+OverseerEvent_EvictDesc	被驱逐后，所选居民身上的武器、装备和宠物将返还至你的库存。
 
 确定要驱逐{0}吗？
 OverseerEvent_ContestTitle	竞赛决策
@@ -14899,7 +14899,7 @@ Shop_SeasonPass_ShelterShowA_Premium_Blurb	包含赛季通行证全部权益，�
   • 独家[-][F7C531]巧手摄像先生[-]和[-][F7C531]装备[-]
   • [-][F7C531]额外[-]宠物、装备和武器
   • [-][F7C531]25枚徽章[-]立即提升赛季等级
-Shop_SeasonPass_ShelterShowA_Premium_Description	将赛季通行证提升至新高度。获得普通通行证全部权益，外加以下内容：25枚赛季徽章、全新的巧手摄像先生助手、新的滚轮鱼宠物、传奇缅因猫、幸运正装、专家飞行服、重型避难所连身衣、屠刀、“吐铅者”旋转机枪，以及7500瓶盖。
+Shop_SeasonPass_ShelterShowA_Premium_Description	将赛季通行证提升至新高度。获得普通通行证全部权益，外加以下内容：25枚赛季徽章、全新的巧手摄像先生助手、新的滚轮鱼宠物、传奇缅因猫、幸运正装、专家飞行服、重型避难所连身衣、屠刀、“吐铅者”旋转机枪，以及7,500瓶盖。
 Shop_SeasonPass_ShelterShowA_Blurb	解锁所有赛季奖励：
   • 全新避难所外观[-][F7C531]主题[-]
   • 全新监督者办公室[-][F7C531]主题[-]
@@ -15086,11 +15086,11 @@ QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line3	核末日之后一百年�
 QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line4	一个人、一条狗，还有一只蜘蛛。
 QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line5	你门口一共有多少条腿？
 QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line1_Choice0	6
-QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line1_Answer0	不对，错得离谱！你脑子里的灯还亮着吗？好吧，感谢参与！
+QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line1_Answer0	不对，错得离谱！你脑子还转得动吗？好吧，感谢参与！
 QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line1_Choice1	10
 QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line1_Answer1	有意思，可惜不对！感谢参与。
 QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line1_Choice2	14
-QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line1_Answer2	你数了腿，但这些变异生物都多长了一条腿，一共 17 条！感谢参与。
+QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line1_Answer2	你数了腿，但这些变异生物都多长了一条腿，一共17条！感谢参与。
 QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line1_Choice3	17
 QuestLoc_SSA_Drills_Perception_2_Room0_Question_Line1_Answer3	答对了！正如说明里提示的那样，它们全是变异生物。这是你的奖品！
 QuestLoc_SSA_Drills_Perception_3_QuestName	感知：人多势众
@@ -15315,7 +15315,7 @@ QuestLoc_SSA_Drills_Charisma_1_Room1_Question_Line1_Answer2	哈哈！让人摸�
 QuestLoc_SSA_Drills_Charisma_1_Room2_Question_Line1	嘿，最近忙啥呢？我叫安东尼·T·乔珀。
 QuestLoc_SSA_Drills_Charisma_1_Room2_Question_Line2	我的计划是把所有对手统统剪掉。
 QuestLoc_SSA_Drills_Charisma_1_Room2_Question_Line3	也别想行贿。我绝不跟你做交易，想都别想。
-QuestLoc_SSA_Drills_Charisma_1_Room2_Question_Line4	我果断又精准。你最后只会变成剪辑室地板上的废片。
+QuestLoc_SSA_Drills_Charisma_1_Room2_Question_Line4	我果断又精准。你最后只会被剪掉。
 QuestLoc_SSA_Drills_Charisma_1_Room2_Question_Line5	行，那就废话少说……石头、布、剪刀，出！
 QuestLoc_SSA_Drills_Charisma_1_Room2_Question_Line1_Choice0	石头
 QuestLoc_SSA_Drills_Charisma_1_Room2_Question_Line1_Answer0	砰！你把我剪到骨头里了。或者该说，把我砸到骨头里了……喏，拿着这个。
@@ -15589,10 +15589,10 @@ QuestLoc_SSA_Drills_Intelligence_2_Room0_Question_Line5	现在，去吧！让我
 QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line1	好，你好！你……呃，准备好回答第一个问题了吗？
 QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line2	我叫马修。我是个数学家！
 QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line3	准备好回答一道数学题了吗？
-QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line4	8 和 24 的乘积是多少？
+QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line4	8和24的乘积是多少？
 QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line1_Choice0	乘积？呃……日历也算产品吧？
 QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line1_Answer0	哦，不，乘积的意思是两个数相乘。抱歉……
-QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line1_Choice1	8 和 24 的乘积是 32
+QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line1_Choice1	8和24的乘积是32
 QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line1_Answer1	不对，那是它们的和。乘积的意思是相乘。抱歉……
 QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line1_Choice2	……164
 QuestLoc_SSA_Drills_Intelligence_2_Room1_Question_Line1_Answer2	不对，那……错了。不过算沾点边吧。抱歉。
@@ -15644,37 +15644,37 @@ QuestLoc_SSA_Drills_Intelligence_3_Room0_Question_Line2	有几位顾客算钱时
 QuestLoc_SSA_Drills_Intelligence_3_Room0_Question_Line3	你能帮帮他们吗？
 QuestLoc_SSA_Drills_Intelligence_3_Room0_Question_Line4	等你帮完了，最后来找我！
 QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1	哦，你好啊，亲爱的。我得付钱取药，可是……
-QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line2	我手头只有 25 美分硬币！
-QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line3	我的药费是 203.50 美元。我需要多少枚 25 美分硬币？
-QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Choice0	203.50 美元就是 808 枚 25 美分硬币。
+QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line2	我手头只有25美分硬币！
+QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line3	我的药费是203.50美元。我需要多少枚25美分硬币？
+QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Choice0	203.50美元就是808枚25美分硬币。
 QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Answer0	嗯……我觉得不对……我得再数一遍。还是谢谢你，亲爱的。
-QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Choice1	……812 枚 25 美分硬币。
+QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Choice1	……812枚25美分硬币。
 QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Answer1	嗯……我觉得不对……我得再数一遍。还是谢谢你，亲爱的。
-QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Choice2	……814 枚 25 美分硬币。
+QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Choice2	……814枚25美分硬币。
 QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Answer2	哦，就这么点？那我开始数了！谢谢你，亲爱的。来，这点心意收下。
-QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Choice3	别用 25 美分硬币，用瓶盖！
+QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Choice3	别用25美分硬币，用瓶盖！
 QuestLoc_SSA_Drills_Intelligence_3_Room1_Question_Line1_Answer3	瓶盖？膝盖骨？我总共就两块膝盖骨，而且还得留着自己用。哎哟……
 QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1	呃，你好。能请你帮个忙吗？
 QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line2	我想买这些核子可乐，可还没想好拿几瓶。
-QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line3	每瓶 1.50 美元，我有 13 美元。我能买几瓶？
-QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Choice0	用 13 美元，按每瓶 1.50 美元算，你能买 6 瓶可乐。
+QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line3	每瓶1.50美元，我有13美元。我能买几瓶？
+QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Choice0	用13美元，按每瓶1.50美元算，你能买6瓶可乐。
 QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Answer0	这样对吗？我有点不确定……嗯……
-QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Choice1	……8 瓶。
+QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Choice1	……8瓶。
 QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Answer1	哦！对，说得通。对！谢谢！来，拿着这个。
-QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Choice2	……9 瓶。
+QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Choice2	……9瓶。
 QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Answer2	你确定吗？我觉得钱可能不够买那么多……
-QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Choice3	……10 瓶。
+QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Choice3	……10瓶。
 QuestLoc_SSA_Drills_Intelligence_3_Room2_Question_Line1_Answer3	你确定吗？我觉得钱可能不够买那么多……
 QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1	嗨，朋友！还记得你给过我钱去买那玩意儿吗？
-QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line2	你给了我 500 美元，可那玩意儿我只花了 337 美元。
+QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line2	你给了我500美元，可那玩意儿我只花了337美元。
 QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line3	我现在欠你多少？
-QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Choice0	你只欠我 1 美元。
+QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Choice0	你只欠我1美元。
 QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Answer0	啥——？你确定？哦，你人真好。给你！
-QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Choice1	……163 美元。
+QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Choice1	……163美元。
 QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Answer1	好，再谢谢你一次！给你。
-QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Choice2	……263 美元。
+QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Choice2	……263美元。
 QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Answer2	嗯，听着没错！给你。
-QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Choice3	……1337 美元。
+QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Choice3	……1337美元。
 QuestLoc_SSA_Drills_Intelligence_3_Room6_Question_Line1_Answer3	哦，当然。这……说得通。给你！
 QuestLoc_SSA_Drills_Intelligence_4_QuestName	智力：红火箭谜题！
 QuestLoc_SSA_Drills_Intelligence_4_QuestLongDesc	只派一名居民——你最聪明的那位——去红火箭解一道谜题。
@@ -15944,7 +15944,7 @@ QuestLoc_SSA_Drills_Luck_1_Room7_Question_Line1_Answer1	这玩意儿是我随手
 QuestLoc_SSA_Drills_Luck_1_Room7_Question_Line1_Choice2	宠物
 QuestLoc_SSA_Drills_Luck_1_Room7_Question_Line1_Answer2	这家伙一路跟着我过来的。叫什么名字我也不知道。
 QuestLoc_SSA_Drills_Luck_2_QuestName	运气：黑杰克
-QuestLoc_SSA_Drills_Luck_2_QuestLongDesc	黑杰克。你要尽量把点数凑到 21 点，但绝不能超过。每张牌的数字都会加进你的总分。人头牌算 10 点。A 算 11 点或 1 点。
+QuestLoc_SSA_Drills_Luck_2_QuestLongDesc	黑杰克。你要尽量把点数凑到21点，但绝不能超过。每张牌的数字都会加进你的总分。人头牌算10点。A 算11点或1点。
 QuestLoc_SSA_Drills_Luck_2_QuestShortDesc	玩玩黑杰克，赢点奖品。
 QuestLoc_SSA_Drills_Luck_2_QuestObjective1	玩几局黑杰克
 QuestLoc_SSA_Drills_Luck_2_CombatInit2	我爆牌了！现在轮到我打爆你！
@@ -15954,27 +15954,27 @@ QuestLoc_SSA_Drills_Luck_2_Room0_Question_Line2	今天玩的是个老游戏，�
 QuestLoc_SSA_Drills_Luck_2_Room0_Question_Line3	要牌还是停牌？这是个千古难题。还是说，你打算直接动手？
 QuestLoc_SSA_Drills_Luck_2_Room0_Question_Line4	每局你只有一次选择。赢过庄家，就能拿到一些诱人的奖品。
 QuestLoc_SSA_Drills_Luck_2_Room0_Question_Line5	避难所科技感谢你的配合！
-QuestLoc_SSA_Drills_Luck_2_Room1_Question_Line1	你好啊。你现在 13 点。要牌还是停牌？
+QuestLoc_SSA_Drills_Luck_2_Room1_Question_Line1	你好啊。你现在13点。要牌还是停牌？
 QuestLoc_SSA_Drills_Luck_2_Room1_Question_Line1_Choice0	要牌
-QuestLoc_SSA_Drills_Luck_2_Room1_Question_Line1_Answer0	你拿到的是……一张 8！现在总共 21 点。你赢了！这是你的奖品。
+QuestLoc_SSA_Drills_Luck_2_Room1_Question_Line1_Answer0	你拿到的是……一张8！现在总共21点。你赢了！这是你的奖品。
 QuestLoc_SSA_Drills_Luck_2_Room1_Question_Line1_Choice1	停牌
-QuestLoc_SSA_Drills_Luck_2_Room1_Question_Line1_Answer1	哦。真的？你才 13 点。我是 20 点。我赢了。抱歉！
+QuestLoc_SSA_Drills_Luck_2_Room1_Question_Line1_Answer1	哦。真的？你才13点。我是20点。我赢了。抱歉！
 QuestLoc_SSA_Drills_Luck_2_Room1_Question_Line1_Choice2	我直接宰了你，奖品归我。
 QuestLoc_SSA_Drills_Luck_2_Room1_Question_Line1_Answer2	哦，别！求你！别打我！哈哈，开玩笑的。放马过来吧！
-QuestLoc_SSA_Drills_Luck_2_Room3_Question_Line1	欢迎。你现在 16 点。要牌还是停牌？
+QuestLoc_SSA_Drills_Luck_2_Room3_Question_Line1	欢迎。你现在16点。要牌还是停牌？
 QuestLoc_SSA_Drills_Luck_2_Room3_Question_Line1_Choice0	要牌
-QuestLoc_SSA_Drills_Luck_2_Room3_Question_Line1_Answer0	你拿到的是……一张 J！加起来 26 点。你爆了。太可惜啦！现在轮到我揍你了！
+QuestLoc_SSA_Drills_Luck_2_Room3_Question_Line1_Answer0	你拿到的是……一张 J！加起来26点。你爆了。太可惜啦！现在轮到我揍你了！
 QuestLoc_SSA_Drills_Luck_2_Room3_Question_Line1_Choice1	停牌
-QuestLoc_SSA_Drills_Luck_2_Room3_Question_Line1_Answer1	你现在 16 点，我 15 点！你赢了！打得漂亮。
+QuestLoc_SSA_Drills_Luck_2_Room3_Question_Line1_Answer1	你现在16点，我15点！你赢了！打得漂亮。
 QuestLoc_SSA_Drills_Luck_2_Room3_Question_Line1_Choice2	暴力
 QuestLoc_SSA_Drills_Luck_2_Room3_Question_Line1_Answer2	我最喜欢这样了！
 QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line1	你好。这是你最后一局，可得好好打。
 QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line2	我跟这帮混混不一样，我可是正经的发牌员。
-QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line3	你现在 18 点。要牌还是停牌？
+QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line3	你现在18点。要牌还是停牌？
 QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line1_Choice0	要牌
-QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line1_Answer0	你拿到的是……一张 2！你现在 20 点。我也 20 点。奖品照样给你吧。
+QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line1_Answer0	你拿到的是……一张2！你现在20点。我也20点。奖品照样给你吧。
 QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line1_Choice1	停牌
-QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line1_Answer1	不赖嘛。可我是 20 点！所以我赢了！算你倒霉。
+QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line1_Answer1	不赖嘛。可我是20点！所以我赢了！算你倒霉。
 QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line1_Choice2	跟我打啊，胆小鬼！
 QuestLoc_SSA_Drills_Luck_2_Room6_Question_Line1_Answer2	打？可我不过是个发牌员啊！
 QuestLoc_SSA_Drills_Luck_3_QuestName	运气：是机不是机
@@ -16015,7 +16015,7 @@ QuestLoc_SSA_Drills_Luck_3_Room5_Question_Line1_Answer2	A 不是我选中的数�
 QuestLoc_SSA_Drills_Luck_3_Room5_Question_Line1_Choice3	F
 QuestLoc_SSA_Drills_Luck_3_Room5_Question_Line1_Answer3	那正是正确的数字。我选的是十六进制一位数里最大的那个。这是你的奖品。
 QuestLoc_SSA_Drills_Luck_4_QuestName	运气：杰米·斯托克的冒险！
-QuestLoc_SSA_Drills_Luck_4_QuestLongDesc	杰米·斯托克，身份成谜的国际人士。执照允许他在 30 多个国家夺人性命、提起诉讼。而现在，轮到你来扮演他了。
+QuestLoc_SSA_Drills_Luck_4_QuestLongDesc	杰米·斯托克，身份成谜的国际人士。执照允许他在30多个国家夺人性命、提起诉讼。而现在，轮到你来扮演他了。
 QuestLoc_SSA_Drills_Luck_4_QuestShortDesc	身份成谜的国际人士。
 QuestLoc_SSA_Drills_Luck_4_QuestObjective1	击败恐怖分子头目
 QuestLoc_SSA_Drills_Luck_4_QuestObjective2	结束后与主持人对话
@@ -16046,12 +16046,12 @@ QuestLoc_SSA_Drills_Luck_4_Room2_Question_Line1_Answer0	哦，说英语的呀。
 QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1	欢迎，我的朋友。要坐下来吗？
 QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line2	我来给您发牌。咱们玩的是“钓鱼”。
 QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line3	您打算怎么做？
-QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Choice0	有 3 吗？
-QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Answer0	啊，你把我那张 3 要走了。这是你的彩金。玩得漂亮，我的朋友。
-QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Choice1	有 8 吗？
+QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Choice0	有3吗？
+QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Answer0	啊，你把我那张3要走了。这是你的彩金。玩得漂亮，我的朋友。
+QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Choice1	有8吗？
 QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Answer1	没有，抱歉。多谢参与。
-QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Choice2	有 10 吗？
-QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Answer2	啊，你把我所有的 10 都赢走了。这可是笔大彩金。恭喜，先生。
+QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Choice2	有10吗？
+QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Answer2	啊，你把我所有的10都赢走了。这可是笔大彩金。恭喜，先生。
 QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Choice3	有 A 吗？
 QuestLoc_SSA_Drills_Luck_4_Room4_Question_Line1_Answer3	没有，抱歉。多谢参与。
 QuestLoc_SSA_Drills_Luck_4_Room5_Question_Line1	嗡嗡。安保机器人协议已启动。
@@ -16062,7 +16062,7 @@ QuestLoc_SSA_Drills_Luck_4_Room5_Question_Line5	猜猜本机最喜欢的数字�
 QuestLoc_SSA_Drills_Luck_4_Room5_Question_Line1_Choice0	0？
 QuestLoc_SSA_Drills_Luck_4_Room5_Question_Line1_Answer0	零是个绝佳的数字，也是本机的最爱。你可以过去了。
 QuestLoc_SSA_Drills_Luck_4_Room5_Question_Line1_Choice1	7？
-QuestLoc_SSA_Drills_Luck_4_Room5_Question_Line1_Answer1	在赌场里押幸运 7，真是老套透顶。不了，谢谢。准备战斗。
+QuestLoc_SSA_Drills_Luck_4_Room5_Question_Line1_Answer1	在赌场里押幸运7，真是老套透顶。不了，谢谢。准备战斗。
 QuestLoc_SSA_Drills_Luck_4_Room6_Question_Line1	你是谁？！等等……斯托克特工？！
 QuestLoc_SSA_Drills_Luck_4_Room6_Question_Line2	糟了……不惜一切代价保护教授！
 QuestLoc_SSA_Drills_Luck_4_Room6_Question_Line1_Choice0	教授的股票早就跌到谷底了。
@@ -16107,7 +16107,7 @@ Message_Tutorial_OE_DragDwellers3	进避难所去吧！
 Message_Tutorial_OE_DragDwellers4	从那边那扇老大的门穿过去就行。
 Message_Tutorial_OE_DragDwellers5	趁那玩意儿还没滚下来关上，大家快进去！
 Message_Tutorial_OE_DragDwellers6	避难所科技感谢你的配合。
-Message_Tutorial_OE_MoreDwellers	让我们欢迎另外 7 名参赛者来到我们的节目！
+Message_Tutorial_OE_MoreDwellers	让我们欢迎另外7名参赛者来到我们的节目！
 Message_Tutorial_OE_ContestEventOpen	每一回合，主持人卡里·S·马蒂克都会要求你做出{竞赛决策}。你的每一个选择都会带来后果。
 Message_Tutorial_OE_ContestEventInfo	避难所科技需要时间观察你在相关{任务}中的表现，之后{竞赛决策}才会开放。
 Message_Tutorial_OE_ContestEventClose	完成你的第一个{任务}，即可解锁{竞赛决策}。
@@ -16244,7 +16244,7 @@ QuestLoc_SSA_MG2_Room8_Question_Line1_Answer0	看来这种特质，你们俩谁�
 QuestLoc_SSA_MG2_Room8_Question_Line1_Choice1	幸运
 QuestLoc_SSA_MG2_Room8_Question_Line1_Answer1	恐怕永星夫人更擅长给别人算命，自己却不太会享福。下次运气好点吧。
 QuestLoc_SSA_MG2_Room8_Question_Line1_Choice2	感知
-QuestLoc_SSA_MG2_Room8_Question_Line1_Answer2	避难所科技为你的洞察力鼓掌。敏锐的观察力，可是成功灵媒的看家本领。
+QuestLoc_SSA_MG2_Room8_Question_Line1_Answer2	避难所科技为你的洞察力鼓掌。敏锐的感知，可是成功灵媒的看家本领。
 QuestLoc_SSA_MG2_Room8_Question_Line1_Choice3	敏捷
 QuestLoc_SSA_MG2_Room8_Question_Line1_Answer3	避难所科技很失望，你这答案根本没动脑子。
 QuestLoc_SSA_VIPs_QuestName	自命不凡的峰会
@@ -16304,7 +16304,7 @@ QuestLoc_SSA_Diplomatic_Room1_Question_Line1	嘿，你们就是隔壁避难所�
 QuestLoc_SSA_Diplomatic_Room1_Question_Line2	避难所科技也逼你们打那些治疗针吗？
 QuestLoc_SSA_Diplomatic_Room1_Question_Line3	这肯定不是真货吧？
 QuestLoc_SSA_Diplomatic_Room1_Question_Line4	他们到底往我们身体里灌了些什么？
-QuestLoc_SSA_Diplomatic_Room1_Question_Line1_Choice0	<LIE> 我尝过了。樱桃味的。
+QuestLoc_SSA_Diplomatic_Room1_Question_Line1_Choice0	<撒谎> 我尝过了。樱桃味的。
 QuestLoc_SSA_Diplomatic_Room1_Question_Line1_Answer0	真的？我超——喜欢樱桃。我得去尝尝。
 QuestLoc_SSA_Diplomatic_Room1_Question_Line1_Choice1	它能拖慢你的速度，好让避难所科技看好的选手稳赢。
 QuestLoc_SSA_Diplomatic_Room1_Question_Line1_Answer1	我就知道……等等，你又是怎么知道的？
@@ -16329,7 +16329,7 @@ QuestLoc_SSA_Diplomatic_Room3_Question_Line4	他们正在我们内部挑拨离�
 QuestLoc_SSA_Diplomatic_Room3_Question_Line1_Choice0	在我看来，议会是最糟糕的政府形式。
 QuestLoc_SSA_Diplomatic_Room3_Question_Line1_Answer0	在我看来，你可能就是那些破坏我们的势力之一。我们会盯着你的。
 QuestLoc_SSA_Diplomatic_Room3_Question_Line1_Choice1	长老会？那边那位看着还没到刮胡子的年纪呢。
-QuestLoc_SSA_Diplomatic_Room3_Question_Line1_Answer1	他有一颗老灵魂。
+QuestLoc_SSA_Diplomatic_Room3_Question_Line1_Answer1	他少年老成。
 QuestLoc_SSA_Diplomatic_Room3_Question_Line1_Choice2	我们只有一位监督者。这样更好。
 QuestLoc_SSA_Diplomatic_Room3_Question_Line1_Answer2	直到他们决定该淘汰的人是你？
 QuestLoc_SSA_Diplomatic_Room4_Question_Line1	嘿，你。对，就是你。有注射剂X吗？
@@ -16429,8 +16429,8 @@ QuestLoc_SSA_ThinkTank_Room6_Question_Line1_Answer3	这确实在计划清单上�
 QuestLoc_SSA_Party_QuestName	万圣狂欢夜
 QuestLoc_SSA_Party_QuestLongDesc	万圣节就要到了。让我们在中立地带庆祝避难所之间的友谊吧。
 QuestLoc_SSA_Party_QuestShortDesc	参加一场有其他避难所来客的万圣节派对。
-QuestLoc_SSA_Party_QuestObjective1	结识 3.1415 号避难所的派对客人
-QuestLoc_SSA_Party_QuestObjective2	结识 6-7 号避难所的派对客人
+QuestLoc_SSA_Party_QuestObjective1	结识3.1415号避难所的派对客人
+QuestLoc_SSA_Party_QuestObjective2	结识6-7号避难所的派对客人
 QuestLoc_SSA_Party_QuestObjective3	结识[编号已涂黑]号避难所的派对客人
 QuestLoc_SSA_Party_Room0_Question_Line1	哇哦！在陵墓里开派对……好阴森啊！
 QuestLoc_SSA_Party_Room1_Question_Line1	欢迎来到这片死亡之地！
@@ -16438,7 +16438,7 @@ QuestLoc_SSA_Party_Room1_Question_Line2	当然，这不过是又一场测试。
 QuestLoc_SSA_Party_Room1_Question_Line3	你们的监督者选中了你们，作为你们避难所最优秀的代表。
 QuestLoc_SSA_Party_Room1_Question_Line4	接下来，你们要与其他避难所的代表队来几场模拟对战。
 QuestLoc_SSA_Party_Room2_Question_Line1	呕——你们是从老头避难所来的吧？
-QuestLoc_SSA_Party_Room2_Question_Line2	我们来自 6-7 号避难所。我们都是大学三年级的学生，比你们强多了。
+QuestLoc_SSA_Party_Room2_Question_Line2	我们来自6-7号避难所。我们都是大学三年级的学生，比你们强多了。
 QuestLoc_SSA_Party_Room2_Question_Line3	来吧，小子们。咱们拿棍子把这群会走路的骷髅揍趴下。
 QuestLoc_SSA_Party_Room2_Question_Line1_Choice0	你们整座避难所都缺了点该有的严肃劲儿。
 QuestLoc_SSA_Party_Room2_Question_Line1_Answer0	行吧，老化石！
@@ -16669,16 +16669,16 @@ MrHandycamDialog_Wasteland_44	这只嗜吞螈看样子正要给那位定居者�
 MrHandycamDialog_Wasteland_45	这边跟其他方向也半斤八两。
 MrHandycamDialog_Wasteland_46	嗯，左还是右？我猜是往……右。
 MrHandycamDialog_Wasteland_47	嗯，左还是右？我猜是往……左。
-MrHandycamDialog_Wasteland_48	不。不！走开，狗狗！走开！我不是消防栓！我是巧手先生这一型号的……啊！不！坏狗狗！
+MrHandycamDialog_Wasteland_48	不。不！走开，狗狗！走开！我不是消防栓！我是巧手先生……啊！不！坏狗！
 MrHandycamDialog_Wasteland_49	看啊。一个狂尸鬼正在啃一个人的手臂。这可不是每天都能看到的景象。
 MrHandycamDialog_Wasteland_5	正在校准传感器……
 MrHandycamDialog_Wasteland_50	要是我有汗腺的话，现在应该大汗淋漓了。
 MrHandycamDialog_Wasteland_51	哦，太棒了，开始自言自语了。我正缺这个呢——精神错乱。
 MrHandycamDialog_Wasteland_52	这辈子吸的“新鲜空气”已经够多了，多谢，不必了。
 MrHandycamDialog_Wasteland_53	或许我该哼点歌，这能振奋精神。
-MrHandycamDialog_Wasteland_54	探索可真有意思。也够吓人。更别提还无聊到极点。
+MrHandycamDialog_Wasteland_54	探索很有趣，也很恐怖，但也无聊透顶了。
 MrHandycamDialog_Wasteland_55	试试……这个方向。
-MrHandycamDialog_Wasteland_56	我干脆从这片街区穿过去，看看能通到哪儿……
+MrHandycamDialog_Wasteland_56	让我看看穿过这个街区能到哪里……
 MrHandycamDialog_Wasteland_57	我想知道这条路通向哪里。
 MrHandycamDialog_Wasteland_58	一条穿过焦枯树林的阴森小径？这诱惑真是难以抵挡。
 MrHandycamDialog_Wasteland_59	我真的不明白有什么好大惊小怪的，这外面也没什么大不……哦，天哪，这有个被砍下来的脑袋！
@@ -16688,10 +16688,10 @@ MrHandycamDialog_Wasteland_61	我可以从这滩血上面飘过去……
 MrHandycamDialog_Wasteland_62	鼹鼠洞，也许我最好走另一条路。
 MrHandycamDialog_Wasteland_63	嗯，远处有些大块头人类，也许……啊，没错，超级变种人。该掉头了。
 MrHandycamDialog_Wasteland_64	那是……“叮”？居然真有人朝我开枪？真没礼貌！
-MrHandycamDialog_Wasteland_65	要是我有脚，这会儿准疼得要命。
-MrHandycamDialog_Wasteland_66	哦，看哪，一个旧篮球场。这运动不适合我，我没有衬衫，也没有皮肤。
+MrHandycamDialog_Wasteland_65	如果我有脚，现在肯定会很疼。
+MrHandycamDialog_Wasteland_66	哦，看哪，一个旧篮球场。这运动真不适合我。分队不是穿衫就是光膀子，我两样都没有。
 MrHandycamDialog_Wasteland_67	啊，一个旧棒球场。这游戏类似板球，但要差得多。
-MrHandycamDialog_Wasteland_68	小孩的木制积木，来自战前。不知道那孩子现在在哪儿……哦。
+MrHandycamDialog_Wasteland_68	小孩的木制积木，来自战前。不知道那孩子后来怎么样了……哦。
 MrHandycamDialog_Wasteland_69	天哪！一匹“奶油小马”，真是优雅的坐骑。
 MrHandycamDialog_Wasteland_7	我的内部指南针显示我现在正朝南。看来我该朝这个方向飘……
 MrHandycamDialog_Wasteland_70	一扇锁着的门，但是我却没带开锁用的发夹。
@@ -16704,27 +16704,27 @@ MrHandycamDialog_Wasteland_76	天哪，这里乱得都没有办法清理了，�
 MrHandycamDialog_Wasteland_77	我要在外面再待一会儿……
 MrHandycamDialog_Wasteland_78	这个方向看起来……嗯，看起来很糟糕。但其他方向又有什么不同呢？
 MrHandycamDialog_Wasteland_79	那就向北走吧。
-MrHandycamDialog_Wasteland_8	我的内部指南针显示我现在正朝西。看来我该朝这个方向飘……
+MrHandycamDialog_Wasteland_8	我的内部指南针显示我现在正朝西。看来我就顺着这个方向飘下去了……
 MrHandycamDialog_Wasteland_80	那就向南走吧。
 MrHandycamDialog_Wasteland_81	那就向东走吧。
 MrHandycamDialog_Wasteland_82	那就向西走吧。
-MrHandycamDialog_Wasteland_83	看起来像是一座旧办公楼。啊，商业的骨架。
+MrHandycamDialog_Wasteland_83	看起来像是一座旧办公楼。啊，商业的残骸。
 MrHandycamDialog_Wasteland_84	一家旧咖啡店。如果那是一家茶馆，我可能会感到一丝悲伤。
-MrHandycamDialog_Wasteland_85	又一所被毁的学校。先念书变聪明，再造炸弹，最后把自己炸个精光。这就是人类。
+MrHandycamDialog_Wasteland_85	又一所被毁的学校。学习进步，制造炸弹，毁灭自己。这就是人类。
 MrHandycamDialog_Wasteland_86	探索真是累人的活儿，如果我有毛孔，现在一定像桑拿房里的胖子一样汗如雨下。
 MrHandycamDialog_Wasteland_87	如果我是人类，我现在一定会非常渴。看来他们对核子可乐的痴迷也不是没有原因的。
 MrHandycamDialog_Wasteland_88	嚯！一个岔路口。我们走……右边！
 MrHandycamDialog_Wasteland_89	哟，瞧瞧……一个岔路口！我们走……左边！
 MrHandycamDialog_Wasteland_9	我的内部指南针显示我现在正朝东。看来我该朝这个方向飘……
 MrHandycamDialog_Wasteland_90	也许我应该登上那个山丘，看看周围的环境。
-MrHandycamDialog_Wasteland_91	这才叫大楼呢。人类可真擅长造出宏伟的东西，然后再亲手把它们毁掉。
-MrHandycamDialog_Wasteland_92	一个兔子玩偶钉在门上。真不知道该怎么理解这个……
+MrHandycamDialog_Wasteland_91	这栋建筑真高。人类非常擅长建造宏伟的建筑，然后再摧毁它们。
+MrHandycamDialog_Wasteland_92	一个兔子玩偶钉在门上，这该怎么理解呢？
 MrHandycamDialog_Wasteland_93	哦，真有趣。一块潦草写就的标牌。“进来就死！”表意够明确了。
-MrHandycamDialog_Wasteland_94	看啊，两个人类正拿撬胎棍把对方往死里打。加油啊，人类。
+MrHandycamDialog_Wasteland_94	看啊，两个人类正在用轮胎扳手把对方往死里打。人类真是太棒了。
 MrHandycamDialog_Wasteland_95	这是什么？啊，原来我正在雷区上啊。我再也不会羡慕别的生物有腿了。
-MrHandycamDialog_Wasteland_96	我听说大战其实是一个失控的人工智能引起的。想想看——它居然“想要”这么一团乱。
+MrHandycamDialog_Wasteland_96	我听说大战是由一个反叛的人工智能引发的。真是怪了——它怎么会想要把一切弄得这么混乱？
 MrHandycamDialog_Wasteland_97	哇哦……一套旧的动力装甲。这才叫底盘！
-MrHandycamDialog_Wasteland_98	每走一步，都是嗑剩的药和空酒瓶。这可太能说明问题了。
+MrHandycamDialog_Wasteland_98	到处都是用过的药剂和空酒瓶，这很能说明问题了。
 MrHandycamDialog_WaterPlant_01	我琢磨着往水里加点小东西，图个……乐子。
 MrHandycamDialog_WaterPlant_02	我琢磨着往水里加点小东西，图个……乐子。
 MrHandycamDialog_WaterPurification_01	干净、纯净的水。真是乏味得可怕。
@@ -16732,9 +16732,9 @@ MrHandycamDialog_WaterPurification_02	干净、纯净的水。真是乏味得可
 Weapon_Name_Broadsider	舰炮枪
 Weapon_Description_Broadsider	这是一门舰炮，只是没装在船上。你可以亲手端着它，朝敌人开火。太酷了。
 Message_TutorialPopup_SSA_Title	避难所游戏
-Message_TutorialPopup_SSA_Top	31 名参赛者将加入你的避难所。
+Message_TutorialPopup_SSA_Top	31名参赛者将加入你的避难所。
 Message_TutorialPopup_SSA_CompleteQuests	完成特殊演练与任务。
-Message_TutorialPopup_SSA_EvictDwellers	淘汰不合格的参赛者，直到只剩 4 人，并为最终赢家加冕。
+Message_TutorialPopup_SSA_EvictDwellers	淘汰不合格的参赛者，直到只剩4人，并为最终赢家加冕。
 Message_TutorialPopup_SSA_BuildVault	建造你的避难所。训练你的居民。
 Message_TutorialPopup_SSA_Hint	避难所科技规则：仅限参赛者。不许生小孩。除任务外不得外出。午餐盒只会多给瓶盖，不会开出居民。
 Theme_ShortName_ShelterShowB	赢家晚宴
@@ -16796,16 +16796,16 @@ QuestLoc_SSA_Victory_Room2_Question_Line1_Answer0	令人不安。避难所的生
 QuestLoc_SSA_Victory_Room2_Question_Line1_Choice1	一个摄像头。
 QuestLoc_SSA_Victory_Room2_Question_Line1_Answer1	错了。这可不是对着镜头聊几句的环节。
 QuestLoc_SSA_Victory_Room2_Question_Line1_Choice2	两个摄像头，位置安排得恰到好处。
-QuestLoc_SSA_Victory_Room2_Question_Line1_Answer2	我为你们敏锐的观察力鼓掌。
+QuestLoc_SSA_Victory_Room2_Question_Line1_Answer2	我为你们敏锐的感知鼓掌。
 QuestLoc_SSA_Victory_Room2_Question_Line1_Choice3	三个摄像头，把各个角度都覆盖了。
 QuestLoc_SSA_Victory_Room2_Question_Line1_Answer3	看来你们纯粹是在乱猜，而且还全猜错了。
 QuestLoc_SSA_Victory_Room4_Question_Line1	啊，你们是来听避难所科技历史课的吧——我没弄错吧？我很少弄错。
 QuestLoc_SSA_Victory_Room4_Question_Line2	避难所科技的历史源远流长，早已织进美国自己的发展进程里。
-QuestLoc_SSA_Victory_Room4_Question_Line3	但真正让这家公司进入大众意识的，是 2031 年成立的避难所科技大学。
-QuestLoc_SSA_Victory_Room4_Question_Line4	从 40 年代起，它急剧扩张；2054 年的“安全屋计划”更是启动了一项宏伟工程——建起一张避难所网络。
-QuestLoc_SSA_Victory_Room4_Question_Line5	到了 60 年代，避难所科技研发了一系列你们如今耳熟能详的技术，比如哔哔小子……
+QuestLoc_SSA_Victory_Room4_Question_Line3	但真正让这家公司进入大众意识的，是2031年成立的避难所科技大学。
+QuestLoc_SSA_Victory_Room4_Question_Line4	从40年代起，它急剧扩张；2054年的“安全屋计划”更是启动了一项宏伟工程——建起一张避难所网络。
+QuestLoc_SSA_Victory_Room4_Question_Line5	到了60年代，避难所科技研发了一系列你们如今耳熟能详的技术，比如哔哔小子……
 QuestLoc_SSA_Victory_Room4_Question_Line1_Choice0	<保持沉默>
-QuestLoc_SSA_Victory_Room4_Question_Line1_Answer0	……以及避难所科技辅助瞄准系统。这就把我们带到了今天——2077 年，以及这届避难所游戏。感谢各位耐心听讲。
+QuestLoc_SSA_Victory_Room4_Question_Line1_Answer0	……以及避难所科技辅助瞄准系统。这就把我们带到了今天——2077年，以及这届避难所游戏。感谢各位耐心听讲。
 QuestLoc_SSA_Victory_Room4_Question_Line1_Choice1	停。快停下。
 QuestLoc_SSA_Victory_Room4_Question_Line1_Answer1	我停下了。你们缺少赢家必备的耐心。真让人失望。
 QuestLoc_SSA_Victory_Room4_Question_Line1_Choice2	请继续。
@@ -16870,9 +16870,9 @@ QuestList_FilterType_QuestlineQuests	任务线
 Outfit_Name_WinnerSuit	竞赛冠军夹克
 Outfit_Description_WinnerSuit	这套庆典服装是避难所游戏冠军的标志。
 Outfit_Name_Vault66Suit	66号避难所连身衣
-Outfit_Description_Vault66Suit	66号避难所的标配制服。
+Outfit_Description_Vault66Suit	66号避难所的标准连身衣。
 Outfit_Name_Vault99Suit	99号避难所连身衣
-Outfit_Description_Vault99Suit	99号避难所的标配制服。
+Outfit_Description_Vault99Suit	99号避难所的标准连身衣。
 Weapon_Name_BoomMic	吊杆麦克风
 Weapon_DescriptionBoomMic	遗憾的是，它几乎一点“轰”响都没有——除非砸中你的时候，你正戴着耳机。
 Objective_CompleteSSAVIPQuest	欢迎所有参赛者
@@ -16888,7 +16888,7 @@ Stats_PetBreeds_DefaultMiniDeathClaw	幼年死爪
 OELoc_StatusText_Attack	攻击
 OELoc_StatusText_Emergency	紧急
 OELoc_StatusText_Inventory	+物品
-OELoc_StatusText_Outfit	+服装
+OELoc_StatusText_Outfit	+装备
 OELoc_StatusText_Weapon	+武器
 OELoc_StatusText_Pet	+宠物
 OELoc_StatusText_Elimination	淘汰
@@ -16906,407 +16906,407 @@ OELoc_SSA_Event_004_Description	我们有些物资明显过期了。也许该处
 OELoc_SSA_Event_004_ChoiceATitle	扔掉过期食物
 OELoc_SSA_Event_004_ChoiceADescription	[i][12FF15]拿不准，就扔掉！[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [-FOOD]  [+CAPS]
+   [0ECC11]   [+避难所幸福度]  [-食物]  [+瓶盖]
 OELoc_SSA_Event_004_ChoiceAReaction	呕——那味儿太冲了！幸好我们没吃那玩意儿！
 OELoc_SSA_Event_004_ChoiceBTitle	不浪费，不愁缺
 OELoc_SSA_Event_004_ChoiceBDescription	[i][12FF15]大概没——事——啦！[/i]
 
-   [0ECC11]   [+FOOD]  [-VAULT HAPPINESS]  [+CAPS]
+   [0ECC11]   [+食物]  [-避难所幸福度]  [+瓶盖]
 OELoc_SSA_Event_004_ChoiceBReaction	呃……好恶心……我要吐了……
 OELoc_SSA_Event_005_Title	食物，美妙的食物
 OELoc_SSA_Event_005_Description	我们发现了一大批食物，只是稍微有点烂得吓人。怎么办？
 OELoc_SSA_Event_005_ChoiceATitle	原样上桌
 OELoc_SSA_Event_005_ChoiceADescription	[i][12FF15]要饭的哪能挑三拣四。应该还能吃。[/i]
 
-   [0ECC11]   [+LOTS OF FOOD]  [-VAULT HEALTH]  [-VAULT HAPPINESS]
+   [0ECC11]   [+大量食物]  [-避难所生命值]  [-避难所幸福度]
 OELoc_SSA_Event_005_ChoiceAReaction	恶心。但管饱！
 OELoc_SSA_Event_005_ChoiceBTitle	吃前先辐照
 OELoc_SSA_Event_005_ChoiceBDescription	[i][12FF15]用辐射猛照一遍就能杀光有害细菌。只会留下一点点残余辐射。[/i]
 
-   [0ECC11]   [+FOOD]  [VAULT IRRADIATED]
+   [0ECC11]   [+食物]  [避难所受辐射]
 OELoc_SSA_Event_005_ChoiceBReaction	呃，这是怎么做的？热乎乎的还发光。
 OELoc_SSA_Event_006_Title	水里有东西
 OELoc_SSA_Event_006_Description	净水系统好像让什么东西漏了进来。这些小碎屑……在游泳？？
 OELoc_SSA_Event_006_ChoiceATitle	修理并冲洗系统
 OELoc_SSA_Event_006_ChoiceADescription	[i][12FF15]我们需要额外供电，过程中还会损失一些水。[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [-POWER]  [-WATER]
+   [0ECC11]   [+避难所幸福度]  [-电力]  [-水]
 OELoc_SSA_Event_006_ChoiceAReaction	干干净净，清清爽爽的水！
 OELoc_SSA_Event_006_ChoiceBTitle	会游的小东西里全是蛋白质！
 OELoc_SSA_Event_006_ChoiceBDescription	[i][12FF15]加点火，加点盐，脏水一秒变美味浓汤！[/i]
 
-   [0ECC11]   [+FOOD]  [-VAULT HEALTH]
+   [0ECC11]   [+食物]  [-避难所生命值]
 OELoc_SSA_Event_006_ChoiceBReaction	这味道真是独一份，完全说不出是个啥。
 OELoc_SSA_Event_011_Title	抛开书本
 OELoc_SSA_Event_011_Description	参赛者想要点新的读物。我们该找装满实用知识的书，还是装满虚构故事的书？
 OELoc_SSA_Event_011_ChoiceATitle	弄些有用的培训手册
 OELoc_SSA_Event_011_ChoiceADescription	[i][12FF15]内容详尽到极致，虽然有点无聊，但全是教学干货。[/i]
 
-   [0ECC11]   [+LEVEL]  [+INTELLIGENCE]
+   [0ECC11]   [+等级]  [+智力]
 OELoc_SSA_Event_011_ChoiceAReaction	“理论专家与从事应用工作的一线实践者之间存在分歧……”嗯哼，没错。
 OELoc_SSA_Event_011_ChoiceBTitle	来点傻乎乎的漫画放松
 OELoc_SSA_Event_011_ChoiceBDescription	[i][12FF15]咚！嗖！啪！[/i]
 
-   [0ECC11]   [+HAPPINESS]  [+CAPS]
+   [0ECC11]   [+幸福度]  [+瓶盖]
 OELoc_SSA_Event_011_ChoiceBReaction	哈哈哈！嘿嘿，哎呀，这段可真逗！
 OELoc_SSA_Event_012_Title	小小调个音
 OELoc_SSA_Event_012_Description	参赛者觉得避难所里放对了音乐，大家能干更多活。可到底放什么音乐，谁也说服不了谁。
 OELoc_SSA_Event_012_ChoiceATitle	换个电台吧
 OELoc_SSA_Event_012_ChoiceADescription	[i][12FF15]放点更带劲的音乐，能让大家干活更利索。[/i]
 
-   [0ECC11]   [+HAPPINESS]  [+POWER]
+   [0ECC11]   [+幸福度]  [+电力]
 OELoc_SSA_Event_012_ChoiceAReaction	哎哟不错，这节奏真带感！
 OELoc_SSA_Event_012_ChoiceBTitle	稳定才是王道
 OELoc_SSA_Event_012_ChoiceBDescription	[i][12FF15]这可是避难所科技精心挑选的。[/i]
 
-   [0ECC11]   [+LVL]  [+CAPS]
+   [0ECC11]   [+等级]  [+瓶盖]
 OELoc_SSA_Event_012_ChoiceBReaction	啊……重复又熟悉的东西，永远让人安心。
 OELoc_SSA_Event_014_Title	欢乐之夜
 OELoc_SSA_Event_014_Description	该给全体参赛者办场小小的庆祝会了。大餐，还是游戏之夜？
 OELoc_SSA_Event_014_ChoiceATitle	开饭啦
 OELoc_SSA_Event_014_ChoiceADescription	[i][12FF15]避难所的口粮有时实在寒酸。大伙儿多半会喜欢一顿丰盛的大餐。[/i]
 
-   [0ECC11]   [+ALL LOTS OF HAPPINESS]  [+CAPS]  [-FOOD]
+   [0ECC11]   [+全体大量幸福度]  [+瓶盖]  [-食物]
 OELoc_SSA_Event_014_ChoiceAReaction	哇哦，这也太好吃了吧。把肉汁递过来！
 OELoc_SSA_Event_014_ChoiceBTitle	能拿真钱赌一把吗？
 OELoc_SSA_Event_014_ChoiceBDescription	[i][12FF15]或者……至少来一大堆瓶盖？[/i]
 
-   [0ECC11]   [+LOTS OF CAPS]  [+ALL HAPPINESS]
+   [0ECC11]   [+大量瓶盖]  [+全体幸福度]
 OELoc_SSA_Event_014_ChoiceBReaction	叮叮当当，进账！
 OELoc_SSA_Event_015_Title	健身日常
 OELoc_SSA_Event_015_Description	今天是练腿日！全体都有——踏步，深蹲，再给我用力！
 OELoc_SSA_Event_015_ChoiceATitle	加点杠铃片
 OELoc_SSA_Event_015_ChoiceADescription	[i][12FF15]力量就是一切，宝贝！[/i]
 
-   [0ECC11]   [+STRENGTH] 
+   [0ECC11]   [+力量] 
 OELoc_SSA_Event_015_ChoiceAReaction	哇哦，瞧瞧这肌肉！
 OELoc_SSA_Event_015_ChoiceBTitle	靠有氧找回节奏
 OELoc_SSA_Event_015_ChoiceBDescription	[i][12FF15]把耐力练起来！[/i]
 
-   [0ECC11]   [+ENDURANCE] 
+   [0ECC11]   [+耐力] 
 OELoc_SSA_Event_015_ChoiceBReaction	呼！我都不知道自己能出这么多汗！
 OELoc_SSA_Event_016_Title	打扫值日
 OELoc_SSA_Event_016_Description	参赛者今天该擦洗避难所，这是日常维护的一部分。我们要不要给他们通融一下？
 OELoc_SSA_Event_016_ChoiceATitle	这儿已经挺干净了
 OELoc_SSA_Event_016_ChoiceADescription	[i][12FF15]今天就让他们轻松一下吧。[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]
+   [0ECC11]   [+避难所幸福度]
 OELoc_SSA_Event_016_ChoiceAReaction	呼，我可完全不想去清点那边那些箱子。
 OELoc_SSA_Event_016_ChoiceBTitle	有空偷懒，就有空打扫
 OELoc_SSA_Event_016_ChoiceBDescription	[i][12FF15]动手吧，我们得让这里保持最佳状态。[/i]
 
-   [0ECC11]   [+CAPS]
-OELoc_SSA_Event_016_ChoiceBReaction	让我们歇会儿吧。哦等等，瞧，我找到 200 个瓶盖！
+   [0ECC11]   [+瓶盖]
+OELoc_SSA_Event_016_ChoiceBReaction	让我们歇会儿吧。哦等等，瞧，我找到200个瓶盖！
 OELoc_SSA_Event_019_Title	居家偏方
 OELoc_SSA_Event_019_Description	今天我们要学的是：只要几样家里就有的材料，再加避难所科技的实验设备，就能制出救命的良药！
 OELoc_SSA_Event_019_ChoiceATitle	让参赛者吃食材
 OELoc_SSA_Event_019_ChoiceADescription	[i][12FF15]饿肚子的居民大多只是拿这些食材当零嘴。让他们吃也行……不过下次演练中受伤时，他们可就不会这么高兴了。[/i]
 
-   [0ECC11]   [+FOOD]
+   [0ECC11]   [+食物]
 OELoc_SSA_Event_019_ChoiceAReaction	嗯，新鲜爽脆的蔬菜！
 OELoc_SSA_Event_019_ChoiceBTitle	让他们别跑偏
 OELoc_SSA_Event_019_ChoiceBDescription	[i][12FF15]这很重要。这可是救命的特效药，记得吗？[/i]
 
-   [0ECC11]   [+STIMPAKS]  [-FOOD]
+   [0ECC11]   [+治疗针]  [-食物]
 OELoc_SSA_Event_019_ChoiceBReaction	哦，哇，居然真管用！谢谢避难所科技！
 OELoc_SSA_Event_038_Title	袭击威胁
 OELoc_SSA_Event_038_Description	掠夺者（至少是愿意动真格的演员）正在避难所外面四处劫掠！我们该怎么办？
 OELoc_SSA_Event_038_ChoiceATitle	讨价还价
-OELoc_SSA_Event_038_ChoiceADescription	[i][12FF15]花个 500 瓶盖应该就能把他们打发走吧？[/i]
+OELoc_SSA_Event_038_ChoiceADescription	[i][12FF15]花个500瓶盖应该就能把他们打发走吧？[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [-CAPS]
+   [0ECC11]   [+避难所幸福度]  [-瓶盖]
 OELoc_SSA_Event_038_ChoiceAReaction	我们本来能收拾他们的！大概吧。有些场面真实得有点过头了。
 OELoc_SSA_Event_038_ChoiceBTitle	开打！
 OELoc_SSA_Event_038_ChoiceBDescription	[i][12FF15]参赛者会在混战里增进感情，多拍点暴力镜头，节目肯定更带劲。[/i]
 
-   [0ECC11]   [+CAPS]  [RAID]
+   [0ECC11]   [+瓶盖]  [突袭]
 OELoc_SSA_Event_038_ChoiceBReaction	来吧，尽量别受伤啊！
 OELoc_SSA_Event_039_Title	用冲突制造戏剧效果
 OELoc_SSA_Event_039_Description	避难所科技和节目组打算在避难所上演一场袭击。准备好了吗，监督者？拒绝将受到处罚。
 OELoc_SSA_Event_039_ChoiceATitle	现在先不要
 OELoc_SSA_Event_039_ChoiceADescription	[i][12FF15]那些穿着掠夺者戏服的演员看着是真敢下手。我宁可损失几个瓶盖。[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [-CAPS]
+   [0ECC11]   [+避难所幸福度]  [-瓶盖]
 OELoc_SSA_Event_039_ChoiceAReaction	为什么我觉得今天一下子变美好了，却永远不知道原因？
 OELoc_SSA_Event_039_ChoiceBTitle	那就干吧
 OELoc_SSA_Event_039_ChoiceBDescription	[i][12FF15]参赛者们得挨点揍才行。[/i]
 
-   [0ECC11]   [+CAPS]  [RAID]
+   [0ECC11]   [+瓶盖]  [突袭]
 OELoc_SSA_Event_039_ChoiceBReaction	什么？袭击！？你们不会真伤到我们吧？
 OELoc_SSA_Event_043_Title	躲避球！
 OELoc_SSA_Event_043_Description	大家最爱的经典体育课游戏。可玩着玩着，最后总会较起真来。我们该怎么分队？
 OELoc_SSA_Event_043_ChoiceATitle	来分几个更均衡的队伍
 OELoc_SSA_Event_043_ChoiceADescription	[i][12FF15]这样一来，大家都会玩得更开心。[/i]
 
-   [0ECC11]   [+AGILITY]  [+HAPPINESS]
+   [0ECC11]   [+敏捷]  [+幸福度]
 OELoc_SSA_Event_043_ChoiceAReaction	这比我印象中好玩多了！还挺锻炼身体！
 OELoc_SSA_Event_043_ChoiceBTitle	一边是恶霸，一边是软蛋
 OELoc_SSA_Event_043_ChoiceBDescription	[i][12FF15]来点压力和恶意，有助于每个人成长。[/i]
 
-   [0ECC11]   [+LVL]  [+CAPS]  [-HAPPINESS]
+   [0ECC11]   [+等级]  [+瓶盖]  [-幸福度]
 OELoc_SSA_Event_043_ChoiceBReaction	够了！我说够了！！！
 OELoc_SSA_Event_047_Title	派对策划
 OELoc_SSA_Event_047_Description	把参赛者聚起来开个小派对吧。吃的肯定管够，不过要不要来一场激光灯光秀？
 OELoc_SSA_Event_047_ChoiceATitle	专心办宴席
 OELoc_SSA_Event_047_ChoiceADescription	[i][12FF15]上档次的餐饮应该就够了。[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [-FOOD]
+   [0ECC11]   [+避难所幸福度]  [-食物]
 OELoc_SSA_Event_047_ChoiceAReaction	嘿，我刚才是不是看见你二次蘸酱了？
 OELoc_SSA_Event_047_ChoiceBTitle	打开炫酷灯光
 OELoc_SSA_Event_047_ChoiceBDescription	[i][12FF15]虽然效果肯定相当震撼，但这些可是重型工业激光。[/i]
 
-   [0ECC11]   [+CAPS]  [-POWER]  [-PERCEPTION]
+   [0ECC11]   [+瓶盖]  [-电力]  [-感知]
 OELoc_SSA_Event_047_ChoiceBReaction	哇哦！啊——！天哪，有一束射中我的眼睛了！
 OELoc_SSA_Event_048_Title	健身日常
 OELoc_SSA_Event_048_Description	该做有氧了！今天要不要顺便把障碍赛道也摆出来？
 OELoc_SSA_Event_048_ChoiceATitle	专心练耐力
 OELoc_SSA_Event_048_ChoiceADescription	[i][12FF15]我们需要能多跑一英里不喊累的参赛者。[/i]
 
-   [0ECC11]   [+ENDURANCE]  [+LVL]
+   [0ECC11]   [+耐力]  [+等级]
 OELoc_SSA_Event_048_ChoiceAReaction	我——呼哧、呼哧——我几乎都没怎么喘。
 OELoc_SSA_Event_048_ChoiceBTitle	掐表计时
 OELoc_SSA_Event_048_ChoiceBDescription	[i][12FF15]看看谁能最快钻过我们设的所有圈。[/i]
 
-   [0ECC11]   [+AGILITY]  [+ENDURANCE]
+   [0ECC11]   [+敏捷]  [+耐力]
 OELoc_SSA_Event_048_ChoiceBReaction	哈！我赢了！我有点晕。
 OELoc_SSA_Event_049_Title	打扫值日
 OELoc_SSA_Event_049_Description	一个全新的避难所，储藏区里居然堆了这么多乱七八糟的东西。参赛者分拣时该找些什么呢？
 OELoc_SSA_Event_049_ChoiceATitle	翻拣回收物
 OELoc_SSA_Event_049_ChoiceADescription	[i][12FF15]那堆破烂里多半有能用的东西。[/i]
 
-   [0ECC11]   [+JUNK]
+   [0ECC11]   [+杂物]
 OELoc_SSA_Event_049_ChoiceAReaction	真不敢相信有人会把这种玩意扔掉！
 OELoc_SSA_Event_049_ChoiceBTitle	晃晃盒子听瓶盖
 OELoc_SSA_Event_049_ChoiceBDescription	[i][12FF15]只要听那熟悉的叮当声，我们连开都不用开！[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Event_049_ChoiceBReaction	里面还真有不少瓶盖！
 OELoc_SSA_Event_051_Title	废品还是瓶盖？
 OELoc_SSA_Event_051_Description	我们有好几箱废品要分拣。或者干脆看都不看，直接全卖掉。该怎么办？
 OELoc_SSA_Event_051_ChoiceATitle	拆开废品箱
 OELoc_SSA_Event_051_ChoiceADescription	[i][12FF15]谁知道里面能翻出什么好东西。[/i]
 
-   [0ECC11]   [+JUNK]
+   [0ECC11]   [+杂物]
 OELoc_SSA_Event_051_ChoiceAReaction	哦，那种玩意我都好久没见了！
 OELoc_SSA_Event_051_ChoiceBTitle	整批卖掉
 OELoc_SSA_Event_051_ChoiceBDescription	[i][12FF15]废品就是废品，可瓶盖永远都管用！[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Event_051_ChoiceBReaction	叮叮当当，进账！
 OELoc_SSA_Event_052_Title	提升产量
 OELoc_SSA_Event_052_Description	按我们避难所手册里辅助资源改向面板那一节，我们可以调整参数来提高产量……
 OELoc_SSA_Event_052_ChoiceATitle	提高电力输出
 OELoc_SSA_Event_052_ChoiceADescription	[i][12FF15]手册上好像说要先给系统接地，可我们现在就要电！[/i]
 
-   [0ECC11]   [+POWER]
+   [0ECC11]   [+电力]
 OELoc_SSA_Event_052_ChoiceAReaction	哎哟！现在我一碰金属就被电一下。
 OELoc_SSA_Event_052_ChoiceBTitle	给总水路重新加压
 OELoc_SSA_Event_052_ChoiceBDescription	[i][12FF15]冷水可能会变热水，但水量会大得多。[/i]
 
-   [0ECC11]   [+WATER]
+   [0ECC11]   [+水]
 OELoc_SSA_Event_052_ChoiceBReaction	我听见管道在响。希望是好的那种响。
 OELoc_SSA_Event_053_Title	耐力训练
 OELoc_SSA_Event_053_Description	咱们要把一名居民练成打不垮的铁人。这抗揍训练该怎么练？
 OELoc_SSA_Event_053_ChoiceATitle	均衡训练
 OELoc_SSA_Event_053_ChoiceADescription	[i][12FF15]咱们来培养一个全面发展的超级居民。[/i]
 
-   [0ECC11]   [+ENDURANCE]  [+LVL]
+   [0ECC11]   [+耐力]  [+等级]
 OELoc_SSA_Event_053_ChoiceAReaction	呃啊，这锻炼真够呛！
 OELoc_SSA_Event_053_ChoiceBTitle	硬核耐力
 OELoc_SSA_Event_053_ChoiceBDescription	[i][12FF15]或者也可以把他们逼到极限，换取最大的耐力提升。[/i]
 
-   [0ECC11]   [+MORE ENDURANCE]
+   [0ECC11]   [+更多耐力]
 OELoc_SSA_Event_053_ChoiceBReaction	我感觉自己打不垮了！
 OELoc_SSA_Event_054_Title	枪械训练
 OELoc_SSA_Event_054_Description	谁不爱打几枪靶子呢？今天练哪种？
 OELoc_SSA_Event_054_ChoiceATitle	计时赛
 OELoc_SSA_Event_054_ChoiceADescription	[i][12FF15]计时开始，看看我们能多快打光所有靶子。快速装填！[/i]
 
-   [0ECC11]   [+PERCEPTION]  [+AGILITY]  [+LVL]
+   [0ECC11]   [+感知]  [+敏捷]  [+等级]
 OELoc_SSA_Event_054_ChoiceAReaction	呜——呼！砰砰砰，全都打倒了！
 OELoc_SSA_Event_054_ChoiceBTitle	只算命中率
 OELoc_SSA_Event_054_ChoiceBDescription	[i][12FF15]让居民慢慢来，瞄准了再打，每一枪都尽量打得完美。[/i]
 
-   [0ECC11]   [+MORE PERCEPTION]  [+LVL]
+   [0ECC11]   [+更多感知]  [+等级]
 OELoc_SSA_Event_054_ChoiceBReaction	找到弱点，击中弱点。不许脱靶。
 OELoc_SSA_Event_059_Title	力量还是敏捷？
 OELoc_SSA_Event_059_Description	咱们该训练居民硬闯过去，还是绕过去？
 OELoc_SSA_Event_059_ChoiceATitle	一往无前，撞穿所有障碍
 OELoc_SSA_Event_059_ChoiceADescription	[i][12FF15]冲啊！[/i]
 
-   [0ECC11]   [+STRENGTH]  [+ENDURANCE]
+   [0ECC11]   [+力量]  [+耐力]
 OELoc_SSA_Event_059_ChoiceAReaction	挡在我面前的东西，我全都给它撞飞！
 OELoc_SSA_Event_059_ChoiceBTitle	绕着危险跳舞
 OELoc_SSA_Event_059_ChoiceBDescription	[i][12FF15]闪开、绕开、逃开。[/i]
 
-   [0ECC11]   [+AGILITY]  [+ENDURANCE]
+   [0ECC11]   [+敏捷]  [+耐力]
 OELoc_SSA_Event_059_ChoiceBReaction	比起每次都硬碰硬，这更像能保命的本事。
 OELoc_SSA_Event_060_Title	魅力还是智力？
 OELoc_SSA_Event_060_Description	书本上的学问和跟人打交道的本事，哪个更重要？
 OELoc_SSA_Event_060_ChoiceATitle	社交智慧
-OELoc_SSA_Event_060_ChoiceADescription	[i][12FF15]有人说是人情，有人说是操控，但真正能把事办成的，是影响他人的本事。[/i]
+OELoc_SSA_Event_060_ChoiceADescription	[i][12FF15]有人说是人脉，有人说是操控，但真正能把事办成的，是影响他人的本事。[/i]
 
-   [0ECC11]   [+CHARISMA] 
+   [0ECC11]   [+魅力] 
 OELoc_SSA_Event_060_ChoiceAReaction	我觉得我能说服任何人去做任何事！
 OELoc_SSA_Event_060_ChoiceBTitle	知识就是力量
 OELoc_SSA_Event_060_ChoiceBDescription	[i][12FF15]要是自己一脑子浆糊，攒再多盟友也没多大用。[/i]
 
-   [0ECC11]   [+INTELLIGENCE]
+   [0ECC11]   [+智力]
 OELoc_SSA_Event_060_ChoiceBReaction	再说，在知识问答之夜赢一把也挺好玩的！
 OELoc_SSA_Event_061_Title	避难所系统革新
 OELoc_SSA_Event_061_Description	我们有些机灵的居民。该让他们研究新的发电技术，还是净水技术？
 OELoc_SSA_Event_061_ChoiceATitle	给电力开绿灯
 OELoc_SSA_Event_061_ChoiceADescription	[i][12FF15]避难所里到处是电线，接着各种机器。还有一堆仪表、显示器和闪个不停的灯。去弄明白几样吧！[/i]
 
-   [0ECC11]   [+LVL]  [+POWER]
+   [0ECC11]   [+等级]  [+电力]
 OELoc_SSA_Event_061_ChoiceAReaction	技术手册里信息是不少。不过说到底，多半就是关掉再打开。
 OELoc_SSA_Event_061_ChoiceBTitle	拧开净水知识的阀门
 OELoc_SSA_Event_061_ChoiceBDescription	[i][12FF15]避难所里的管道能绵延好几英里。咱们来练练管道活！[/i]
 
-   [0ECC11]   [+LVL]  [+WATER]
+   [0ECC11]   [+等级]  [+水]
 OELoc_SSA_Event_061_ChoiceBReaction	我学会了顺流而行。
 OELoc_SSA_Event_062_Title	该盯着哪儿
 OELoc_SSA_Event_062_Description	居民们一个个都在发呆，神游天外。该让他们盯着点什么好呢？
 OELoc_SSA_Event_062_ChoiceATitle	盯着水看
 OELoc_SSA_Event_062_ChoiceADescription	[i][12FF15]盯着翻腾的水池看得出神，总有种让人平静的魔力。静下心来，顺便捞捞那些乱七八糟的渣子。[/i]
 
-   [0ECC11]   [+LVL]  [+WATER]
+   [0ECC11]   [+等级]  [+水]
 OELoc_SSA_Event_062_ChoiceAReaction	真让人放松。呃……那坨是个什么东西？
 OELoc_SSA_Event_062_ChoiceBTitle	避难所里藏瓶盖的角落
 OELoc_SSA_Event_062_ChoiceBDescription	[i][12FF15]居民们，扫视一下四周。找出那些又小又亮的宝贝。[/i]
 
-   [0ECC11]   [+LVL]  [+CAPS]
+   [0ECC11]   [+等级]  [+瓶盖]
 OELoc_SSA_Event_062_ChoiceBReaction	监督者的瓶盖……我的瓶盖……你藏哪儿去了，我的宝贝……
 OELoc_SSA_Event_063_Title	发电流程改进
 OELoc_SSA_Event_063_Description	我们可以大幅提升电力，也可以花点时间弄懂这套流程、提升技能。
 OELoc_SSA_Event_063_ChoiceATitle	提高电压
-OELoc_SSA_Event_063_ChoiceADescription	[i][12FF15]把电力旋钮直接拧到 11。[/i]
+OELoc_SSA_Event_063_ChoiceADescription	[i][12FF15]把电力旋钮直接拧到11。[/i]
 
-   [0ECC11]   [+LOTS OF POWER]  [+CAPS]
+   [0ECC11]   [+大量电力]  [+瓶盖]
 OELoc_SSA_Event_063_ChoiceAReaction	“瓦”力全开！听出这个梗没？
 OELoc_SSA_Event_063_ChoiceBTitle	电气工程
 OELoc_SSA_Event_063_ChoiceBDescription	[i][12FF15]电力少涨一点，但能提升居民对这套系统的熟练度。[/i]
 
-   [0ECC11]   [+LVL]  [+POWER]  [+CAPS]
+   [0ECC11]   [+等级]  [+电力]  [+瓶盖]
 OELoc_SSA_Event_063_ChoiceBReaction	红线接红色端子，绿线接……黄色端子？嗯……
 OELoc_SSA_Event_064_Title	净水流程改进
 OELoc_SSA_Event_064_Description	我们可以大幅提升水产量，也可以花点时间弄懂这套流程、提升技能。
 OELoc_SSA_Event_064_ChoiceATitle	调大水流
 OELoc_SSA_Event_064_ChoiceADescription	[i][12FF15]水泵这边更划算！[/i]
 
-   [0ECC11]   [+LOTS OF WATER]  [+CAPS]
+   [0ECC11]   [+大量水]  [+瓶盖]
 OELoc_SSA_Event_064_ChoiceAReaction	哗啦哗啦，该洗澡喽。
 OELoc_SSA_Event_064_ChoiceBTitle	让水务工人进入状态
 OELoc_SSA_Event_064_ChoiceBDescription	[i][12FF15]把这当成一次培训机会：既能弄到水，又能提升一名居民。[/i]
 
-   [0ECC11]   [+LVL]  [+WATER]  [+CAPS]
+   [0ECC11]   [+等级]  [+水]  [+瓶盖]
 OELoc_SSA_Event_064_ChoiceBReaction	说到净水系统，我随时准备一头扎进去！
 OELoc_SSA_Event_065_Title	备餐流程改进
 OELoc_SSA_Event_065_Description	我们可以一口气做出大批食物，也可以花时间钻研流程、精进厨艺。
 OELoc_SSA_Event_065_ChoiceATitle	给居民一条鱼
 OELoc_SSA_Event_065_ChoiceADescription	[i][12FF15]我们猜这是鱼。表面还有点冷冻灼伤。看着能吃！[/i]
 
-   [0ECC11]   [+LOTS OF FOOD]  [+CAPS]
+   [0ECC11]   [+大量食物]  [+瓶盖]
 OELoc_SSA_Event_065_ChoiceAReaction	还行。谈不上好，但也不算差。
 OELoc_SSA_Event_065_ChoiceBTitle	教居民钓鱼
 OELoc_SSA_Event_065_ChoiceBDescription	[i][12FF15]当然，这只是比喻。要是说得不够明白——我们其实是要把他们培养成更厉害的厨子。[/i]
 
-   [0ECC11]   [+LVL]  [+FOOD]  [+CAPS]
+   [0ECC11]   [+等级]  [+食物]  [+瓶盖]
 OELoc_SSA_Event_065_ChoiceBReaction	现在我知道怎么把一坨坨不一样的糊糊做得能下咽了！
 OELoc_SSA_Event_066_Title	训练还是交易？
-OELoc_SSA_Event_066_Description	我们该把一名参赛者练得更能干？还是直接收下 1,000 瓶盖？
+OELoc_SSA_Event_066_Description	我们该把一名参赛者练得更能干？还是直接收下1,000瓶盖？
 OELoc_SSA_Event_066_ChoiceATitle	开始训练
 OELoc_SSA_Event_066_ChoiceADescription	[i][12FF15]开展一系列测试与训练，全面提升一名居民的综合能力。[/i]
 
-   [0ECC11]   [+LVL]
+   [0ECC11]   [+等级]
 OELoc_SSA_Event_066_ChoiceAReaction	这让我水平提升了不少！
 OELoc_SSA_Event_066_ChoiceBTitle	拿走瓶盖
-OELoc_SSA_Event_066_ChoiceBDescription	[i][12FF15]多 1,000 个瓶盖总没坏处。[/i]
+OELoc_SSA_Event_066_ChoiceBDescription	[i][12FF15]多1,000个瓶盖总没坏处。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Event_066_ChoiceBReaction	拿钱走人？不怪你。
 OELoc_SSA_Event_067_Title	购买力
 OELoc_SSA_Event_067_Description	机会来了：花点瓶盖，就能提升避难所的电力水平。
 OELoc_SSA_Event_067_ChoiceATitle	用瓶盖买电力
-OELoc_SSA_Event_067_ChoiceADescription	[i][12FF15]500 瓶盖换 250 电力。[/i]
+OELoc_SSA_Event_067_ChoiceADescription	[i][12FF15]500瓶盖换250电力。[/i]
 
-   [0ECC11]   [+LOTS OF POWER]  [-CAPS]
+   [0ECC11]   [+大量电力]  [-瓶盖]
 OELoc_SSA_Event_067_ChoiceAReaction	花这笔钱让灯一直亮着，值！
 OELoc_SSA_Event_067_ChoiceBTitle	号召增产电力
 OELoc_SSA_Event_067_ChoiceBDescription	[i][12FF15]让咱们全避难所一起使劲，好歹把发电量提上去一点。[/i]
 
-   [0ECC11]   [+POWER]
+   [0ECC11]   [+电力]
 OELoc_SSA_Event_067_ChoiceBReaction	来点干劲，伙计们！
 OELoc_SSA_Event_068_Title	电力配给
 OELoc_SSA_Event_068_Description	居民可不喜欢被要求少用电，但严格配给能帮我们省下能源。
 OELoc_SSA_Event_068_ChoiceATitle	限制避难所用电
 OELoc_SSA_Event_068_ChoiceADescription	[i][12FF15]以牺牲居民舒适度为代价换取电力。[/i]
 
-   [0ECC11]   [+LOTS OF POWER]  [-VAULT HAPPINESS]
+   [0ECC11]   [+大量电力]  [-避难所幸福度]
 OELoc_SSA_Event_068_ChoiceAReaction	晚上要熄灯？我怕黑啊！！！
 OELoc_SSA_Event_068_ChoiceBReaction	我去把那些旧电池一个个翻出来看看。
 OELoc_SSA_Event_069_Title	量子电力
 OELoc_SSA_Event_069_Description	要不要用一瓶珍贵的量子核子可乐，给我们的发电工提提神？
 OELoc_SSA_Event_069_ChoiceATitle	使用量子核子可乐
-OELoc_SSA_Event_069_ChoiceADescription	[i][12FF15]1 瓶量子核子可乐换 500 电力。[/i]
+OELoc_SSA_Event_069_ChoiceADescription	[i][12FF15]1瓶量子核子可乐换500电力。[/i]
 
-   [0ECC11]   [+LOTS OF POWER]  [-1 NUKA-COLA QUANTUM]
+   [0ECC11]   [+大量电力]  [-1 量子核子可乐]
 OELoc_SSA_Event_069_ChoiceAReaction	我有电啦啊啊啊啊！！！
 OELoc_SSA_Event_069_ChoiceBReaction	咱们那台跑步机还接在发电机上吗？大家轮着上，其实也没那么糟。
 OELoc_SSA_Event_070_Title	吃饱还是省钱？
 OELoc_SSA_Event_070_Description	我们可以用瓶盖买些口粮。
 OELoc_SSA_Event_070_ChoiceATitle	用瓶盖买食物
-OELoc_SSA_Event_070_ChoiceADescription	[i][12FF15]500 瓶盖换 250 食物。[/i]
+OELoc_SSA_Event_070_ChoiceADescription	[i][12FF15]500瓶盖换250食物。[/i]
 
-   [0ECC11]   [+LOTS OF FOOD]  [-CAPS]
+   [0ECC11]   [+大量食物]  [-瓶盖]
 OELoc_SSA_Event_070_ChoiceAReaction	谢谢您，监督者！我饿得差点昏过去！
 OELoc_SSA_Event_070_ChoiceBTitle	号召增产食物
 OELoc_SSA_Event_070_ChoiceBDescription	[i][12FF15]让咱们全避难所一起使劲，好歹把食物产量提上去一点。[/i]
 
-   [0ECC11]   [+FOOD] 
+   [0ECC11]   [+食物] 
 OELoc_SSA_Event_070_ChoiceBReaction	往燕麦粥里撒点锯末，就能多凑出好几份！
 OELoc_SSA_Event_071_Title	食物配给
 OELoc_SSA_Event_071_Description	没人愿意饿着肚子干重活，可要是收一收口粮配给，兴许能攒出更多存粮。
 OELoc_SSA_Event_071_ChoiceATitle	限制避难所食物消耗
 OELoc_SSA_Event_071_ChoiceADescription	[i][12FF15]以牺牲居民舒适度为代价换取食物。[/i]
 
-   [0ECC11]   [+LOTS OF FOOD]  [-VAULT HAPPINESS]
+   [0ECC11]   [+大量食物]  [-避难所幸福度]
 OELoc_SSA_Event_071_ChoiceAReaction	你觉得这点就够我吃？连甜点都没有？！
 OELoc_SSA_Event_071_ChoiceBReaction	我把几双旧鞋煮了。嚼着像皮革，但顶饱！
 OELoc_SSA_Event_072_Title	量子食物
 OELoc_SSA_Event_072_Description	要不要用一瓶珍贵的量子核子可乐，给我们的伙食工提提神？
 OELoc_SSA_Event_072_ChoiceATitle	使用量子核子可乐
-OELoc_SSA_Event_072_ChoiceADescription	[i][12FF15]1 瓶量子核子可乐换 500 食物。[/i]
+OELoc_SSA_Event_072_ChoiceADescription	[i][12FF15]1瓶量子核子可乐换500食物。[/i]
 
-   [0ECC11]   [+LOTS OF FOOD]  [-1 NUKA-COLA QUANTUM]
+   [0ECC11]   [+大量食物]  [-1 量子核子可乐]
 OELoc_SSA_Event_072_ChoiceAReaction	核子可乐配饱饱牌肉罐头，绝配！配快餐薯泥，也绝配！配嗡嗡脆，同样绝配！配……
 OELoc_SSA_Event_072_ChoiceBReaction	有了！咱们吃土！炸土饼……土玉米棒……只要不是有毒的土就行。
 OELoc_SSA_Event_073_Title	物资流通
 OELoc_SSA_Event_073_Description	我们要不要花瓶盖多买些淡水？
 OELoc_SSA_Event_073_ChoiceATitle	用瓶盖买水
-OELoc_SSA_Event_073_ChoiceADescription	[i][12FF15]500 瓶盖换 250 水。[/i]
+OELoc_SSA_Event_073_ChoiceADescription	[i][12FF15]500瓶盖换250水。[/i]
 
-   [0ECC11]   [+LOTS OF WATER]  [-CAPS]
+   [0ECC11]   [+大量水]  [-瓶盖]
 OELoc_SSA_Event_073_ChoiceAReaction	多亏咱们的流动资金够用，这买卖才做得成。
 OELoc_SSA_Event_073_ChoiceBTitle	号召提高产水量
 OELoc_SSA_Event_073_ChoiceBDescription	[i][12FF15]让咱们全避难所一起使劲，好歹把净水能力提上去一点。[/i]
 
-   [0ECC11]   [+WATER]
+   [0ECC11]   [+水]
 OELoc_SSA_Event_073_ChoiceBReaction	这水有一部分要送去外面的洒水系统？我们连草坪都没有！
 OELoc_SSA_Event_074_Title	用水配给
 OELoc_SSA_Event_074_Description	口渴的居民可高兴不起来，可要是限制用水，我们的资源储备就能多攒一些。
 OELoc_SSA_Event_074_ChoiceATitle	限制避难所用水
 OELoc_SSA_Event_074_ChoiceADescription	[i][12FF15]以牺牲居民舒适度为代价换取水。[/i]
 
-   [0ECC11]   [+LOTS OF WATER]  [-VAULT HAPPINESS]
+   [0ECC11]   [+大量水]  [-避难所幸福度]
 OELoc_SSA_Event_074_ChoiceAReaction	嘴……嘴唇……好干……干死了啊啊啊……
 OELoc_SSA_Event_074_ChoiceBReaction	我已经不冲厕所了，你们也可以！
 OELoc_SSA_Event_075_Title	量子水
 OELoc_SSA_Event_075_Description	要不要用一瓶珍贵的量子核子可乐，给水厂的工人解解渴？
 OELoc_SSA_Event_075_ChoiceATitle	使用量子核子可乐
-OELoc_SSA_Event_075_ChoiceADescription	[i][12FF15]1 瓶量子核子可乐换 500 水。[/i]
+OELoc_SSA_Event_075_ChoiceADescription	[i][12FF15]1瓶量子核子可乐换500水。[/i]
 
-   [0ECC11]   [+LOTS OF WATER]  [-1 NUKA-COLA QUANTUM]
+   [0ECC11]   [+大量水]  [-1 量子核子可乐]
 OELoc_SSA_Event_075_ChoiceAReaction	那瓶核子可乐……加上哗哗不停的水声……我得去趟厕所。
 OELoc_SSA_Event_075_ChoiceBReaction	我们可以提高废水回收率……应该没事。但愿吧。
 OELoc_SSA_Event_076_Title	新面孔
@@ -17314,60 +17314,60 @@ OELoc_SSA_Event_076_Description	外面来了一群人，对这套流程完全陌
 OELoc_SSA_Event_076_ChoiceATitle	收下这些新面孔
 OELoc_SSA_Event_076_ChoiceADescription	[i][12FF15]像你这样经验丰富的监督者，如今总该能把这几张新面孔带成能干的居民了吧。[/i]
 
-   [0ECC11]   [+5 DWELLERS]
+   [0ECC11]   [+5 居民]
 OELoc_SSA_Event_076_ChoiceAReaction	欢迎上船，菜鸟们！现在你们总算知道自己签的是什么了吧。
 OELoc_SSA_Event_076_ChoiceBTitle	还是拿走瓶盖
 OELoc_SSA_Event_076_ChoiceBDescription	[i][12FF15]你的避难所现有的人手已经够用。还是拿些瓶盖吧。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Event_076_ChoiceBReaction	就是，我们避难所才不要菜鸟。
 OELoc_SSA_Event_077_Title	要钱还是要帮手？
-OELoc_SSA_Event_077_Description	我们找到了 5 名避难所科技员工，让他们进避难所里历练一番，准有好处。
+OELoc_SSA_Event_077_Description	我们找到了5名避难所科技员工，让他们进避难所里历练一番，准有好处。
 OELoc_SSA_Event_077_ChoiceATitle	收下避难所科技员工
 OELoc_SSA_Event_077_ChoiceADescription	[i][12FF15]我们这儿有一个唱衰避难所的、两个分析师、一个不务正业的混子，还有一位正惦记着“你”那把椅子的经理。至于是谁，恕不奉告。[/i]
 
-   [0ECC11]   [+5 DWELLERS]
+   [0ECC11]   [+5 居民]
 OELoc_SSA_Event_077_ChoiceAReaction	我们知道你替避难所科技干活，可要说“经营”避难所，我们才是行家。
 OELoc_SSA_Event_077_ChoiceBTitle	还是拿走瓶盖
-OELoc_SSA_Event_077_ChoiceBDescription	[i][12FF15]你可以放弃扩充避难所人口，改拿 5,000 瓶盖。[/i]
+OELoc_SSA_Event_077_ChoiceBDescription	[i][12FF15]你可以放弃扩充避难所人口，改拿5,000瓶盖。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Event_077_ChoiceBReaction	我们要的是居民，不是坐办公室的。
 OELoc_SSA_Event_078_Title	要人还是要钱？
 OELoc_SSA_Event_078_Description	一批满怀希望的居民从“别的”避难所过来了。那座避难所的日子可不太好过。他们倒是很想搬来这里住。
 OELoc_SSA_Event_078_ChoiceATitle	收留这些难民
 OELoc_SSA_Event_078_ChoiceADescription	[i][12FF15]看这几位的脸色，之前的避难所经历显然把他们折腾得不轻。要不要收下他们，让他们见识见识避难所生活更好的那一面？[/i]
 
-   [0ECC11]   [+5 DWELLERS]
+   [0ECC11]   [+5 居民]
 OELoc_SSA_Event_078_ChoiceAReaction	你们好！哦……呃……你们几个没事吧？
 OELoc_SSA_Event_078_ChoiceBTitle	还是拿走瓶盖
 OELoc_SSA_Event_078_ChoiceBDescription	[i][12FF15]瓶盖可太香了。多拿点吧。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Event_078_ChoiceBReaction	瓶盖，美丽的瓶盖！
 OELoc_SSA_Event_079_Title	好戏难接
 OELoc_SSA_Event_079_Description	我们雇来演掠夺者的几位演员，想进避难所里参加节目，赚点小补贴。
 OELoc_SSA_Event_079_ChoiceATitle	收下这帮恶棍演员
 OELoc_SSA_Event_079_ChoiceADescription	[i][12FF15]这伙人看着挺糙的。作为演员，戏路似乎也窄。不过这并不妨碍他们当个好劳力。[/i]
 
-   [0ECC11]   [+5 DWELLERS]
+   [0ECC11]   [+5 居民]
 OELoc_SSA_Event_079_ChoiceAReaction	呃，嗨……希望你别为咱俩之前那几场“戏”生气……
 OELoc_SSA_Event_079_ChoiceBTitle	还是拿走瓶盖
 OELoc_SSA_Event_079_ChoiceBDescription	[i][12FF15]与其多点人手，不如拿些瓶盖。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Event_079_ChoiceBReaction	是啊，那伙人把我吓得不轻。
 OELoc_SSA_EventRare_001_Title	瓶盖电容器
 OELoc_SSA_EventRare_001_Description	哇！后面这些机器和线路之间卡着一袋瓶盖！难怪我们一直跟电压浪涌较劲。
 OELoc_SSA_EventRare_001_ChoiceATitle	快抢那些瓶盖！
 OELoc_SSA_EventRare_001_ChoiceADescription	[i][12FF15]把咱们的宝贝拖出来！[/i]
 
-   [0ECC11]   [+CAPS]  [-POWER]
+   [0ECC11]   [+瓶盖]  [-电力]
 OELoc_SSA_EventRare_001_ChoiceAReaction	哎哟！静电！不过嘛，这可是一大袋瓶盖。
 OELoc_SSA_EventRare_001_ChoiceBTitle	要不要试着固定住线路连接？
 OELoc_SSA_EventRare_001_ChoiceBDescription	[i][12FF15]要是把瓶盖就地熔接固定，再把那块麻布掏出来，发电机说不定就肯配合了？[/i]
 
-   [0ECC11]   [+POWER]  [+CAPS]
+   [0ECC11]   [+电力]  [+瓶盖]
 OELoc_SSA_EventRare_001_ChoiceBReaction	瞧，这主意果然够“亮”吧！嗯？哈哈哈
 OELoc_SSA_EventRare_002_Title	盒子里是什么？
 OELoc_SSA_EventRare_002_Description	这位参赛者刚赢下一包冷冻鱼。不过嘛，他可以用这整包鱼换神秘盒子里的东西。你答应吗？
@@ -17379,511 +17379,511 @@ OELoc_SSA_EventRare_002_ChoiceAReaction	什么都没有！真的什么都没有�
 OELoc_SSA_EventRare_002_ChoiceBTitle	收下红鲷鱼
 OELoc_SSA_EventRare_002_ChoiceBDescription	[i][12FF15]这玩意儿能做顿好饭。[/i]
 
-   [0ECC11]   [+FOOD]  [+VAULT HAPPINESS]
+   [0ECC11]   [+食物]  [+避难所幸福度]
 OELoc_SSA_EventRare_002_ChoiceBReaction	等等，你连盒子里装的是什么都不打算告诉我？
 OELoc_SSA_EventRare_003_Title	这是破烂吗？
 OELoc_SSA_EventRare_003_Description	两名居民为一堆杂七杂八的破烂吵了起来。
 OELoc_SSA_EventRare_003_ChoiceATitle	我觉得这些零件能拼上……
 OELoc_SSA_EventRare_003_ChoiceADescription	[i][12FF15]“你看，这两块肯定能拼在一起。这一块嘛……不太合适……可也说不定……”[/i]
 
-   [0ECC11]   [+HAPPINESS]  [???]
+   [0ECC11]   [+幸福度]  [???]
 OELoc_SSA_EventRare_003_ChoiceAReaction	啊哈！我就知道！快看这玩意儿！
 OELoc_SSA_EventRare_003_ChoiceBTitle	回收小组委员会可不能没有破烂！
 OELoc_SSA_EventRare_003_ChoiceBDescription	[i][12FF15]“我们需要更多东西，好分类装进那些新贴了标签的漂亮箱子里！把破烂都给我们！”[/i]
 
-   [0ECC11]   [+JUNK]  [+HAPPINESS]
+   [0ECC11]   [+杂物]  [+幸福度]
 OELoc_SSA_EventRare_003_ChoiceBReaction	这个放这儿。那个放那儿。还有，呃，那个我就不确定是什么了。
 OELoc_SSA_EventRare_004_Title	脑子进水
 OELoc_SSA_EventRare_004_Description	有个净水箱的阀门卡在里面了，水放不出来。不过我们有两名志愿者愿意进去修。
 OELoc_SSA_EventRare_004_ChoiceATitle	在下面可别淹死了……
-OELoc_SSA_EventRare_004_ChoiceADescription	[i][12FF15]“我大概能憋住气 5 分钟！”[/i]
+OELoc_SSA_EventRare_004_ChoiceADescription	[i][12FF15]“我大概能憋住气5分钟！”[/i]
 
-   [0ECC11]   [+ENDURANCE]  [+WATER]  [-INTELLIGENCE]
+   [0ECC11]   [+耐力]  [+水]  [-智力]
 OELoc_SSA_EventRare_004_ChoiceAReaction	总算……爬……回……来了……脑子……糊成一片……
 OELoc_SSA_EventRare_004_ChoiceBTitle	低流量方案
 OELoc_SSA_EventRare_004_ChoiceBDescription	[i][12FF15]“我用备用零件做了根呼吸管。”[/i]
 
-   [0ECC11]   [+JUNK]  [+WATER]  [-INTELLIGENCE]
+   [0ECC11]   [+杂物]  [+水]  [-智力]
 OELoc_SSA_EventRare_004_ChoiceBReaction	管子给你。别用这个。氧气根本不够。
 OELoc_SSA_EventRare_005_Title	美味陷阱
 OELoc_SSA_EventRare_005_Description	我们在外面发现一只看着挺友善的小动物，可就是靠近不了。也许能用食物把它引过来？
 OELoc_SSA_EventRare_005_ChoiceATitle	备好零食
 OELoc_SSA_EventRare_005_ChoiceADescription	[i][12FF15]咱们有些剩饭可以当诱饵。要摆出去吗？[/i]
 
-   [0ECC11]   [+PET]  [-FOOD]
+   [0ECC11]   [+宠物]  [-食物]
 OELoc_SSA_EventRare_005_ChoiceAReaction	谁是可爱的小家伙呀？对，就是你！我们抓到最最可爱的小家伙啦。
 OELoc_SSA_EventRare_005_ChoiceBTitle	哇，闻着真香
 OELoc_SSA_EventRare_005_ChoiceBDescription	[i][12FF15]这玩意儿里放了什么？居民们都眼巴巴看着呢……要不干脆分给他们？[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [+FOOD]
+   [0ECC11]   [+避难所幸福度]  [+食物]
 OELoc_SSA_EventRare_005_ChoiceBReaction	唔，唔，真好吃！话说我们原本做它是为了啥来着？
 OELoc_SSA_EventRare_006_Title	长效辐射
 OELoc_SSA_EventRare_006_Description	校准脉冲……重设调制器……要不要试试实验性辐射疗法，增强一下体质？
 OELoc_SSA_EventRare_006_ChoiceATitle	给他们来一轮猛辐射！
 OELoc_SSA_EventRare_006_ChoiceADescription	[i][12FF15]为了科学，也为了耐力！[/i]
 
-   [0ECC11]   [+ENDURANCE]  [VAULT IRRADIATED]  [RADAWAY]
+   [0ECC11]   [+耐力]  [避难所受辐射]  [消辐宁]
 OELoc_SSA_EventRare_006_ChoiceAReaction	我觉得恶心……但好像变结实了点？
 OELoc_SSA_EventRare_006_ChoiceBTitle	能不能只来半剂量？
 OELoc_SSA_EventRare_006_ChoiceBDescription	[i][12FF15]说不定还能有点提升？[/i]
 
-   [0ECC11]   [RADAWAY]  [DWELLER IRRADIATED]  [-HAPPINESS]
+   [0ECC11]   [消辐宁]  [居民受辐射]  [-幸福度]
 OELoc_SSA_EventRare_006_ChoiceBReaction	我不舒服。就是不舒服。
 OELoc_SSA_EventRare_007_Title	献血活动
 OELoc_SSA_EventRare_007_Description	我们真该备点血，随时应付输血。其实也就疼一下，人人都来献血，急救准备就能上一个台阶！
 OELoc_SSA_EventRare_007_ChoiceATitle	给居民放血！
 OELoc_SSA_EventRare_007_ChoiceADescription	[i][12FF15]每个人都该尽一份力，去献点血。[/i]
 
-   [0ECC11]   [+STIMPAKS]  [-VAULT HEALTH]
+   [0ECC11]   [+治疗针]  [-避难所生命值]
 OELoc_SSA_EventRare_007_ChoiceAReaction	哎呀，那针头也太大了！不过现在已经完事了。
 OELoc_SSA_EventRare_007_ChoiceBTitle	可是……呃，针……
 OELoc_SSA_EventRare_007_ChoiceBDescription	[i][12FF15]我可不喜欢被扎，献血活动免谈！[/i]
 
-   [0ECC11]   [+HAPPINESS]  [-INTELLIGENCE]
+   [0ECC11]   [+幸福度]  [-智力]
 OELoc_SSA_EventRare_007_ChoiceBReaction	我也讨厌针头！反正以后大概也用不上治疗针，对吧？
 OELoc_SSA_EventRare_008_Title	放射性超级燃料
 OELoc_SSA_EventRare_008_Description	避难所科技的科学家们一直在精益求精，用科学与工程改善我们的世界。想看点真正厉害的东西吗？
 OELoc_SSA_EventRare_008_ChoiceATitle	照着发光包装上的说明操作
-OELoc_SSA_EventRare_008_ChoiceADescription	[i][12FF15]“将同位素-239 点火剂注入发电机的燃油喷射管路，可大幅提升输出功率。”[/i]
+OELoc_SSA_EventRare_008_ChoiceADescription	[i][12FF15]“将同位素-239点火剂注入发电机的燃油喷射管路，可大幅提升输出功率。”[/i]
 
-   [0ECC11]   [+POWER]  [VAULT IRRADIATED]
+   [0ECC11]   [+电力]  [避难所受辐射]
 OELoc_SSA_EventRare_008_ChoiceAReaction	嘿，灯变亮了。然后突然觉得特别热。特别特别热！
 OELoc_SSA_EventRare_008_ChoiceBTitle	把看着不安全的罐子收起来备用
 OELoc_SSA_EventRare_008_ChoiceBDescription	[i][12FF15]这东西要是拿走，避难所里其他人八成会更开心。可你要把它存哪儿？[/i]
 
-   [0ECC11]   [+CAPS]  [VAULT IRRADIATED LESS]
+   [0ECC11]   [+瓶盖]  [避难所辐射减少]
 OELoc_SSA_EventRare_008_ChoiceBReaction	还有谁觉得有点发热、头晕吗？
 OELoc_SSA_EventRare_009_Title	健脑汁
 OELoc_SSA_EventRare_009_Description	实验室那帮家伙最近都在喝一种新配方，据说那玩意儿特别能彰显避难所科技的科研实力。谁想变聪明点？
 OELoc_SSA_EventRare_009_ChoiceATitle	咱们也做点！
 OELoc_SSA_EventRare_009_ChoiceADescription	[i][12FF15]蒸馏需要大量水，还得用掉一些医疗物资。[/i]
 
-   [0ECC11]   [+INTELLIGENCE]  [-STIMPAKS]  [-WATER]
+   [0ECC11]   [+智力]  [-治疗针]  [-水]
 OELoc_SSA_EventRare_009_ChoiceAReaction	这味道……像知识！
 OELoc_SSA_EventRare_009_ChoiceBTitle	水还是留着喝吧
 OELoc_SSA_EventRare_009_ChoiceBDescription	[i][12FF15]物资实在腾不出来。[/i]
 
-   [0ECC11]   [+STIMPAKS]  [-VAULT HAPPINESS]
+   [0ECC11]   [+治疗针]  [-避难所幸福度]
 OELoc_SSA_EventRare_009_ChoiceBReaction	真扫兴！我们想喝聪明药水啊！
 OELoc_SSA_EventRare_011_Title	瓶盖能让鬼推磨
 OELoc_SSA_EventRare_011_Description	这两名参赛者听说可能有秘密训练。现在他们带着贿赂找上门来，想博取你的好感。
 OELoc_SSA_EventRare_011_ChoiceATitle	花钱买训练
-OELoc_SSA_EventRare_011_ChoiceADescription	[i][12FF15]“我给你 3,000 瓶盖，你把训练机会给我！”[/i]
+OELoc_SSA_EventRare_011_ChoiceADescription	[i][12FF15]“我给你3,000瓶盖，你把训练机会给我！”[/i]
 
-   [0ECC11]   [+CAPS]  [+LVL]
+   [0ECC11]   [+瓶盖]  [+等级]
 OELoc_SSA_EventRare_011_ChoiceAReaction	这选择明摆着嘛。
 OELoc_SSA_EventRare_011_ChoiceBTitle	清爽的反转
-OELoc_SSA_EventRare_011_ChoiceBDescription	[i][12FF15]“我只有 1,500 瓶盖，不过我好像搞懂辅助净水系统了！”[/i]
+OELoc_SSA_EventRare_011_ChoiceBDescription	[i][12FF15]“我只有1,500瓶盖，不过我好像搞懂辅助净水系统了！”[/i]
 
-   [0ECC11]   [+WATER]  [+FEWER CAPS]  [+LVL]
+   [0ECC11]   [+水]  [+更少瓶盖]  [+等级]
 OELoc_SSA_EventRare_011_ChoiceBReaction	训练我，保你以后不缺水！
 OELoc_SSA_Event_001_Title	求求您了，先生……
 OELoc_SSA_Event_001_Description	“能再给我一点吗？我是说，食物。”
 OELoc_SSA_Event_001_ChoiceATitle	给饿肚子的参赛者加餐
 OELoc_SSA_Event_001_ChoiceADescription	[i][12FF15]咱们的食物大概够多分一份。[/i]
 
-   [0ECC11]   [+HAPPINESS]  [-LESS FOOD]
+   [0ECC11]   [+幸福度]  [-更少食物]
 OELoc_SSA_Event_001_ChoiceAReaction	啊，谢谢你，正好填饱肚子！
 OELoc_SSA_Event_001_ChoiceBTitle	让大家一起吃
 OELoc_SSA_Event_001_ChoiceBDescription	[i][12FF15]好监督者应当公平公正。[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [-LOTS OF FOOD]
+   [0ECC11]   [+避难所幸福度]  [-大量食物]
 OELoc_SSA_Event_001_ChoiceBReaction	抢——食——大——战——！
 OELoc_SSA_Event_003_Title	洗劫储藏室被抓包
 OELoc_SSA_Event_003_Description	一名参赛者看见另一名在偷食物。咱们就这么放过他？
 OELoc_SSA_Event_003_ChoiceATitle	贿赂目击者，把事压下去
 OELoc_SSA_Event_003_ChoiceADescription	[i][12FF15]花几个瓶盖，就能让那名参赛者忘掉看到的事。[/i]
 
-   [0ECC11]   [+LVL]  [-CAPS]
+   [0ECC11]   [+等级]  [-瓶盖]
 OELoc_SSA_Event_003_ChoiceAReaction	偷食物？偷食物这种事我可什么都不知道。
 OELoc_SSA_Event_003_ChoiceBTitle	没收偷来的食物
 OELoc_SSA_Event_003_ChoiceBDescription	[i][12FF15]这名参赛者会不高兴，不过我们会把储藏室补满。[/i]
 
-   [0ECC11]   [+FOOD]  [-HAPPINESS]
+   [0ECC11]   [+食物]  [-幸福度]
 OELoc_SSA_Event_003_ChoiceBReaction	喂，我还没吃完呢！
 OELoc_SSA_Event_007_Title	满厨房的疯狂科学
 OELoc_SSA_Event_007_Description	这些实验性口粮的原型有着许多神奇的化学特性。要不要吃？也许可以。要不要干脆把它们熬成胶？也可以试试！
 OELoc_SSA_Event_007_ChoiceATitle	试吃时间
 OELoc_SSA_Event_007_ChoiceADescription	[i][12FF15]把这批口粮收进食品柜。[/i]
 
-   [0ECC11]   [+FOOD]
+   [0ECC11]   [+食物]
 OELoc_SSA_Event_007_ChoiceAReaction	这、这东西黏糊糊的，我满嘴都粘住了
 OELoc_SSA_Event_007_ChoiceBTitle	动手熬胶
 OELoc_SSA_Event_007_ChoiceBDescription	[i][12FF15]快手快脚，熬出一锅黏胶。[/i]
 
-   [0ECC11]   [+GLUE]
+   [0ECC11]   [+胶水]
 OELoc_SSA_Event_007_ChoiceBReaction	我又把手粘在避难所连身衣上了。
 OELoc_SSA_Event_009_Title	瓶盖藏好，别声张
 OELoc_SSA_Event_009_Description	参赛者之间好像因为有人囤瓶盖闹出了矛盾。
 OELoc_SSA_Event_009_ChoiceATitle	为了团队收走瓶盖
 OELoc_SSA_Event_009_ChoiceADescription	[i][12FF15]想让团队兴旺，就得让大家把瓶盖交出来共享。[/i]
 
-   [0ECC11]   [+CAPS]  [-HAPPINESS]
+   [0ECC11]   [+瓶盖]  [-幸福度]
 OELoc_SSA_Event_009_ChoiceAReaction	我漂亮的瓶盖啊！
 OELoc_SSA_Event_009_ChoiceBTitle	鼓励个人自留瓶盖
 OELoc_SSA_Event_009_ChoiceBDescription	[i][12FF15]这会让那些一直把瓶盖拿出来分享的参赛者不爽，还会让你倒贴瓶盖。[/i]
 
-   [0ECC11]   [+PERCEPTION]  [-HAPPINESS]  [-CAPS]
+   [0ECC11]   [+感知]  [-幸福度]  [-瓶盖]
 OELoc_SSA_Event_009_ChoiceBReaction	行吧。看来大家只能各顾各了。
 OELoc_SSA_Event_008_Title	辐射还有啥做不到？
 OELoc_SSA_Event_008_Description	辐射能促使细菌培养物发生变异，也能帮忙生成清除辐射的化学物质。实验室里的花样可真多！
 OELoc_SSA_Event_008_ChoiceATitle	来做超级酸奶！
 OELoc_SSA_Event_008_ChoiceADescription	[i][12FF15]别管那颜色，营养得很。[/i]
 
-   [0ECC11]   [+FOOD]  [VAULT IRRADIATED]
+   [0ECC11]   [+食物]  [避难所受辐射]
 OELoc_SSA_Event_008_ChoiceAReaction	能不能往里加点水果什么的？这后味儿真够怪的。
 OELoc_SSA_Event_008_ChoiceBTitle	熬制辐射治疗剂
 OELoc_SSA_Event_008_ChoiceBDescription	[i][12FF15]有意思，伤人的玩意儿居然能做成治人的药！[/i]
 
-   [0ECC11]   [+RADAWAY]  [VAULT IRRADIATED]
+   [0ECC11]   [+消辐宁]  [避难所受辐射]
 OELoc_SSA_Event_008_ChoiceBReaction	我有点儿难受……能递我一包消辐宁吗？
 OELoc_SSA_Event_010_Title	别碰那个旋钮
 OELoc_SSA_Event_010_Description	参赛者想关掉那些循环播放的宣传视频。
 OELoc_SSA_Event_010_ChoiceATitle	让视频继续播
 OELoc_SSA_Event_010_ChoiceADescription	[i][12FF15]这套避难所科技精选内容，就是为了安抚人心、增长见识。[/i]
 
-   [0ECC11]   [+LOTS OF CAPS]  [-HAPPINESS]  [-INTELLIGENCE]
+   [0ECC11]   [+大量瓶盖]  [-幸福度]  [-智力]
 OELoc_SSA_Event_010_ChoiceAReaction	我要继续沐浴在屏幕那抚慰人心的光芒里。
 OELoc_SSA_Event_010_ChoiceBTitle	关掉循环视频
 OELoc_SSA_Event_010_ChoiceBDescription	[i][12FF15]“音乐刺耳，旁白居高临下，还有那个避难所小子，我实在受不了。”[/i]
 
-   [0ECC11]   [+HAPPINESS]  [+PERCEPTION]  [+LESS CAPS]
+   [0ECC11]   [+幸福度]  [+感知]  [+更少瓶盖]
 OELoc_SSA_Event_010_ChoiceBReaction	谢谢你！天哪，那些角色也太不真实了。
 OELoc_SSA_Event_013_Title	才艺秀
 OELoc_SSA_Event_013_Description	参赛者们办了一场精彩才艺秀。现在你得选出赢家！
 OELoc_SSA_Event_013_ChoiceATitle	了不起的吉他手
 OELoc_SSA_Event_013_ChoiceADescription	[i][12FF15]这位参赛者真让那把吉他轻轻哭泣了。[/i]
 
-   [0ECC11]   [+AGILITY]  [+HAPPINESS]  [+LVL]
+   [0ECC11]   [+敏捷]  [+幸福度]  [+等级]
 OELoc_SSA_Event_013_ChoiceAReaction	音乐是我最真的热爱，也就比拿节目冠军差一点。
 OELoc_SSA_Event_013_ChoiceBTitle	激情四射的表演者
 OELoc_SSA_Event_013_ChoiceBDescription	[i][12FF15]这位演员说他要念一段独白，结果他把我们全带上了通往灵魂深处的旅途。[/i]
 
-   [0ECC11]   [+CHARISMA]  [+HAPPINESS]  [+LVL]
+   [0ECC11]   [+魅力]  [+幸福度]  [+等级]
 OELoc_SSA_Event_013_ChoiceBReaction	好……收工。
 OELoc_SSA_Event_017_Title	为喜剧站台
 OELoc_SSA_Event_017_Description	参赛者想办一场单口喜剧之夜来提振士气。压轴人选由监督者钦定。
 OELoc_SSA_Event_017_ChoiceATitle	观察式幽默
 OELoc_SSA_Event_017_ChoiceADescription	[i][12FF15]选那位用天真又逗趣的方式重新解读日常的参赛者。[/i]
 
-   [0ECC11]   [+HAPPINESS]  [+CAPS]
+   [0ECC11]   [+幸福度]  [+瓶盖]
 OELoc_SSA_Event_017_ChoiceAReaction	我那些把日常反着讲的段子特别接地气，大家都笑开了。
 OELoc_SSA_Event_017_ChoiceBTitle	高深的文化批判
 OELoc_SSA_Event_017_ChoiceBDescription	[i][12FF15]选那段尖酸火辣、真心敢挑战现状的犀利吐槽。[/i]
 
-   [0ECC11]   [+INTELLIGENCE]  [+LVL]  [-HAPPINESS]
+   [0ECC11]   [+智力]  [+等级]  [-幸福度]
 OELoc_SSA_Event_017_ChoiceBReaction	真让人深思，对吧？还让人有点来气。
 OELoc_SSA_Event_018_Title	辐射水
-OELoc_SSA_Event_018_Description	我们发生了辐射泄漏！这是坏消息。好消息是，我们能用一部分水来清理，还能顺便生产辐射治疗包。
+OELoc_SSA_Event_018_Description	我们发生了辐射泄漏！这是坏消息。好消息是，我们能用一部分水来清理，还能顺便生产消辐宁。
 OELoc_SSA_Event_018_ChoiceATitle	用水生产消辐宁
 OELoc_SSA_Event_018_ChoiceADescription	[i][12FF15]最好现在就清理干净，免得日后遭殃。[/i]
 
-   [0ECC11]   [+RADAWAY]  [-WATER]
+   [0ECC11]   [+消辐宁]  [-水]
 OELoc_SSA_Event_018_ChoiceAReaction	我太爱用高压水枪了！不过冲下来的水咱们会留着吧？
 OELoc_SSA_Event_018_ChoiceBTitle	先保住水
 OELoc_SSA_Event_018_ChoiceBDescription	[i][12FF15]先不管这问题，把可饮用水储备保住。[/i]
 
-   [0ECC11]   [+WATER]  [+LESS RADAWAY]  [VAULT IRRADIATED]
+   [0ECC11]   [+水]  [+更少消辐宁]  [避难所受辐射]
 OELoc_SSA_Event_018_ChoiceBReaction	我感觉有点儿怪怪的……
 OELoc_SSA_Event_020_Title	冒险维修
 OELoc_SSA_Event_020_Description	我们的一台发电机又出毛病了，拆开几块面板后，能看到裸露、破损还带电的线路。这可真够危险的……
 OELoc_SSA_Event_020_ChoiceATitle	还是派人去修吧
 OELoc_SSA_Event_020_ChoiceADescription	[i][12FF15]“那玩意儿能把我伤成什么样？派我进去！我去给咱们多弄点电。”[/i]
 
-   [0ECC11]   [+POWER]  [-ENDURANCE]
+   [0ECC11]   [+电力]  [-耐力]
 OELoc_SSA_Event_020_ChoiceAReaction	哎哟哎哟哎哟哎哟！刚才那下真够呛！
 OELoc_SSA_Event_020_ChoiceBTitle	让更谨慎的参赛者去查看
 OELoc_SSA_Event_020_ChoiceBDescription	[i][12FF15]“我们可以先把它关掉，好好修一修，但这会让电网停摆一阵子。”[/i]
 
-   [0ECC11]   [+PERCEPTION]  [-POWER]
+   [0ECC11]   [+感知]  [-电力]
 OELoc_SSA_Event_020_ChoiceBReaction	哦，抱歉，这里头比我想的还要糟……呃……糟了。
 OELoc_SSA_Event_021_Title	疏通管道
-OELoc_SSA_Event_021_Description	“我们发现了几根堵得死死的管道！”看来我们可以关掉 11C 号水泵，或者让大家享受超棒的淋浴水压。
+OELoc_SSA_Event_021_Description	“我们发现了几根堵得死死的管道！”看来我们可以关掉11C 号水泵，或者让大家享受超棒的淋浴水压。
 OELoc_SSA_Event_021_ChoiceATitle	当然要节省电力
 OELoc_SSA_Event_021_ChoiceADescription	[i][12FF15]修好之后，把没必要的抽水关掉吧。[/i]
 
-   [0ECC11]   [+POWER]  [+WATER]
+   [0ECC11]   [+电力]  [+水]
 OELoc_SSA_Event_021_ChoiceAReaction	灯刚才是不是闪了一下？
 OELoc_SSA_Event_021_ChoiceBTitle	提高淋浴水压
 OELoc_SSA_Event_021_ChoiceBDescription	[i][12FF15]偶尔享受一下小小的奢侈也无妨。[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [+WATER]
+   [0ECC11]   [+避难所幸福度]  [+水]
 OELoc_SSA_Event_021_ChoiceBReaction	哦哦，对，这感觉太爽啦！
 OELoc_SSA_Event_022_Title	拖干净这摊烂泥
 OELoc_SSA_Event_022_Description	嘿！有人把泥巴踩得满地都是！为了让这儿真正闪闪发亮，参赛者们想拖地时多用点水。
 OELoc_SSA_Event_022_ChoiceATitle	喷就完事了！
 OELoc_SSA_Event_022_ChoiceADescription	[i][12FF15]我们的水够用，没必要累死累活。[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [-WATER]
+   [0ECC11]   [+避难所幸福度]  [-水]
 OELoc_SSA_Event_022_ChoiceAReaction	好嘞，又快又省事！
 OELoc_SSA_Event_022_ChoiceBTitle	吃苦才能磨炼品格
 OELoc_SSA_Event_022_ChoiceBDescription	[i][12FF15]想地板发亮就多擦几下，别多用水！[/i]
 
-   [0ECC11]   [+VAULT LVL]  [-VAULT HAPPINESS]
+   [0ECC11]   [+避难所等级]  [-避难所幸福度]
 OELoc_SSA_Event_022_ChoiceBReaction	呼！这锻炼可真够劲！
 OELoc_SSA_Event_023_Title	参赛者精疲力竭
 OELoc_SSA_Event_023_Description	演练一场接一场，避难所的活又累人，参赛者们快被折腾垮了。
 OELoc_SSA_Event_023_ChoiceATitle	大家都休息一下！
 OELoc_SSA_Event_023_ChoiceADescription	[i][12FF15]避难所培训说要保持警惕，可到底能出什么事呢？[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [-POWER]  [-WATER]
+   [0ECC11]   [+避难所幸福度]  [-电力]  [-水]
 OELoc_SSA_Event_023_ChoiceAReaction	警示灯在闪，可我正在休息！
 OELoc_SSA_Event_023_ChoiceBTitle	用激昂演讲鼓舞大家
 OELoc_SSA_Event_023_ChoiceBDescription	[i][12FF15]你很有魅力，对吧？你既聪明又招人喜欢？[/i]
 
-   [0ECC11]   [+CAPS]  [-VAULT HAPPINESS]
+   [0ECC11]   [+瓶盖]  [-避难所幸福度]
 OELoc_SSA_Event_023_ChoiceBReaction	我真的愿意花钱让你闭嘴。
 OELoc_SSA_Event_024_Title	下次演练什么时候？
 OELoc_SSA_Event_024_Description	参赛者们干等着演练，越等越坐不住。我们该怎么给他们找点乐子？
 OELoc_SSA_Event_024_ChoiceATitle	来玩点游戏吧
 OELoc_SSA_Event_024_ChoiceADescription	[i][12FF15]把桌游翻出来，掷掷骰子、抽抽卡牌。嘿，我们还有《爆炸半径》呢！[/i]
 
-   [0ECC11]   [+LUCK]  [+HAPPINESS]  [+CAPS]
+   [0ECC11]   [+运气]  [+幸福度]  [+瓶盖]
 OELoc_SSA_Event_024_ChoiceAReaction	我又赢了！手气正旺！
 OELoc_SSA_Event_024_ChoiceBTitle	来训练一下吧
 OELoc_SSA_Event_024_ChoiceBDescription	[i][12FF15]练练那些铁疙瘩。[/i]
 
-   [0ECC11]   [+STRENGTH]  [+HAPPINESS]
+   [0ECC11]   [+力量]  [+幸福度]
 OELoc_SSA_Event_024_ChoiceBReaction	我变强了！
 OELoc_SSA_Event_025_Title	宿怨闹大了
 OELoc_SSA_Event_025_Description	这两名参赛者越来越失控，两人打了一架都受了伤！选一个来问话，另一个先去做治疗。
 OELoc_SSA_Event_025_ChoiceATitle	明摆着的挑事者
 OELoc_SSA_Event_025_ChoiceADescription	[i][12FF15]这是该做的事。可这名参赛者好像是卡里眼下最中意的人。你想跟主持人对着干？[/i]
 
-   [0ECC11]   [+LESS CAPS]  [-HEALTH]  [-LESS HAPPINESS]
+   [0ECC11]   [+更少瓶盖]  [-生命值]  [-更少幸福度]
 OELoc_SSA_Event_025_ChoiceAReaction	我在这儿可是交了些朋友的，你懂的。你会后悔的。
 OELoc_SSA_Event_025_ChoiceBTitle	讨人喜欢的暴脾气
 OELoc_SSA_Event_025_ChoiceBDescription	[i][12FF15]这名参赛者其实不是问题所在。不过，冤枉好人也许能换来好处。[/i]
 
-   [0ECC11]   [+LOTS OF CAPS]  [-HEALTH]  [-LOTS OF HAPPINESS]
+   [0ECC11]   [+大量瓶盖]  [-生命值]  [-大量幸福度]
 OELoc_SSA_Event_025_ChoiceBReaction	认真的？你怪我？
 OELoc_SSA_Event_026_Title	早就不是秘密的联盟
 OELoc_SSA_Event_026_Description	这两名参赛者都背叛了自己的盟友。选一个放到镜头前接受拷问。要让谁最难堪？
 OELoc_SSA_Event_026_ChoiceATitle	跟对面勾搭
 OELoc_SSA_Event_026_ChoiceADescription	[i][12FF15]这个叛徒两面讨好，还盘算着加入另一个大联盟。[/i]
 
-   [0ECC11]   [+LESS CAPS]  [-HAPPINESS]
+   [0ECC11]   [+更少瓶盖]  [-幸福度]
 OELoc_SSA_Event_026_ChoiceAReaction	我、呃、那个，我只是想跟所有人都做朋友！
 OELoc_SSA_Event_026_ChoiceBTitle	把好朋友踢出局
 OELoc_SSA_Event_026_ChoiceBDescription	[i][12FF15]这名参赛者正想办法把自己最亲密的盟友踢出小圈子。[/i]
 
-   [0ECC11]   [+LOTS OF CAPS]  [-LOTS OF HAPPINESS]
+   [0ECC11]   [+大量瓶盖]  [-大量幸福度]
 OELoc_SSA_Event_026_ChoiceBReaction	不，我绝不会！我是说，我确实干了，但……我后悔自己做的决定了！！！
 OELoc_SSA_Event_027_Title	摄像机真的一直开着？
 OELoc_SSA_Event_027_Description	参赛者突然开始在意自己一直被拍这件事。我们该怎么回应？
 OELoc_SSA_Event_027_ChoiceATitle	那当然是在拍啦！
 OELoc_SSA_Event_027_ChoiceADescription	[i][12FF15]我们得尽可能多拍点素材，把所有戏码都拍下来！露出你最灿烂的笑容！[/i]
 
-   [0ECC11]   [+PERCEPTION]  [+CHARISMA]  [-HAPPINESS]
+   [0ECC11]   [+感知]  [+魅力]  [-幸福度]
 OELoc_SSA_Event_027_ChoiceAReaction	好像也有道理。（最好确保我上镜好看……）
 OELoc_SSA_Event_027_ChoiceBTitle	我敢说他们不会一直拍
 OELoc_SSA_Event_027_ChoiceBDescription	[i][12FF15]（当然一直在拍，但这个谎也许能让参赛者安心。）[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]
+   [0ECC11]   [+避难所幸福度]
 OELoc_SSA_Event_027_ChoiceBReaction	啊，那我就放心了。我有时候在这儿真挺丢人的。
 OELoc_SSA_Event_028_Title	卡里·S·马蒂克，好主持人？还是史上最棒的主持人？
 OELoc_SSA_Event_028_Description	一些参赛者正在组建“卡里·S·马蒂克避难所粉丝俱乐部”！监督者要支持吗？
 OELoc_SSA_Event_028_ChoiceATitle	万岁！为卡里欢呼三声！
 OELoc_SSA_Event_028_ChoiceADescription	[i][12FF15]这确实有点过，可我们这位了不起的主持人也一样啊。[/i]
 
-   [0ECC11]   [+CAPS]  [+HAPPINESS]
-OELoc_SSA_Event_028_ChoiceAReaction	1000 瓶盖！瞧见没？跟着卡里准没错！
+   [0ECC11]   [+瓶盖]  [+幸福度]
+OELoc_SSA_Event_028_ChoiceAReaction	1000瓶盖！瞧见没？跟着卡里准没错！
 OELoc_SSA_Event_028_ChoiceBTitle	这马屁拍得也太离谱了
 OELoc_SSA_Event_028_ChoiceBDescription	[i][12FF15]得了吧，避难所的各位，咱们学点含蓄吧。[/i]
 
-   [0ECC11]   [+CHARISMA]  [+LVL]  [-CAPS]
+   [0ECC11]   [+魅力]  [+等级]  [-瓶盖]
 OELoc_SSA_Event_028_ChoiceBReaction	我不觉得卡里在乎什么含蓄。不过我们可以练练沟通。
 OELoc_SSA_Event_029_Title	避难所科技罩着你
 OELoc_SSA_Event_029_Description	等放射性尘埃开始飘落，你就会想躲进避难所。我们来模拟地表辐射，再关上防护层做示范。
 OELoc_SSA_Event_029_ChoiceATitle	短暂打开防护层
 OELoc_SSA_Event_029_ChoiceADescription	[i][12FF15]最好别让参赛者承受过高的辐射剂量。[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [IRRADIATE VAULT LESS]
+   [0ECC11]   [+避难所幸福度]  [避难所辐射减少]
 OELoc_SSA_Event_029_ChoiceAReaction	哇，还真管用！我感觉自己都快被烤熟了……然后……又没事了！
 OELoc_SSA_Event_029_ChoiceBTitle	把防护层多开一会儿
 OELoc_SSA_Event_029_ChoiceBDescription	[i][12FF15]真正把避难所科技关于辐射危害的观点讲透。演示越有效，避难所科技给监督者的奖励越多。[/i]
 
-   [0ECC11]   [+CAPS]  [IRRADIATE VAULT MORE]
+   [0ECC11]   [+瓶盖]  [避难所辐射增加]
 OELoc_SSA_Event_029_ChoiceBReaction	快停下！快停——哦。谢谢你把它关上。
 OELoc_SSA_Event_030_Title	住在避难所科技避难所，生活更美好
 OELoc_SSA_Event_030_Description	避难所科技出品的避难所，每处设计都是为舒适与奢华而生。住在里面，每天都充满欢乐。我们来问问参赛者的感受。
 OELoc_SSA_Event_030_ChoiceATitle	引导对方说宣传话术
 OELoc_SSA_Event_030_ChoiceADescription	[i][12FF15]问些诱导性极强的问题，套出避难所科技想要的答案。[/i]
 
-   [0ECC11]   [+CAPS]  [-INTELLIGENCE]
+   [0ECC11]   [+瓶盖]  [-智力]
 OELoc_SSA_Event_030_ChoiceAReaction	呃，对，我想这里……还挺……舒服的。
 OELoc_SSA_Event_030_ChoiceBTitle	试着问出真心话
 OELoc_SSA_Event_030_ChoiceBDescription	[i][12FF15]感觉避难所科技只想听人确认“住得很舒服”，别的一概不想听。[/i]
 
-   [0ECC11]   [+PERCEPTION]  [+LVL]  [-CAPS]
+   [0ECC11]   [+感知]  [+等级]  [-瓶盖]
 OELoc_SSA_Event_030_ChoiceBReaction	有点挤。还空荡荡的。空气里有股怪味。还有……
 OELoc_SSA_Event_031_Title	要选就选更结实的
 OELoc_SSA_Event_031_Description	我们把一些管道换成了廉价品牌的管件。没有避难所科技的卓越工艺，水压正一路飙升！
 OELoc_SSA_Event_031_ChoiceATitle	阻止灾难
 OELoc_SSA_Event_031_ChoiceADescription	[i][12FF15]帮参赛者把它修好。你本来就是来让这里顺利运转的，对吧？不过话说回来……[/i]
 
-   [0ECC11]   [+WATER]  [+VAULT HAPPINESS]  [-CAPS]
+   [0ECC11]   [+水]  [+避难所幸福度]  [-瓶盖]
 OELoc_SSA_Event_031_ChoiceAReaction	好险哪！
 OELoc_SSA_Event_031_ChoiceBTitle	展示别家产品有多差
 OELoc_SSA_Event_031_ChoiceBDescription	[i][12FF15]要是你任由事态失控，说不定反倒更能衬托避难所科技。[/i]
 
-   [0ECC11]   [+CAPS]  [-WATER]  [-VAULT HAPPINESS]
+   [0ECC11]   [+瓶盖]  [-水]  [-避难所幸福度]
 OELoc_SSA_Event_031_ChoiceBReaction	等等，这完全乱套了！第三个阀门要怎么绕过去？！
 OELoc_SSA_Event_032_Title	敲敲看，瞧瞧这扇门！
 OELoc_SSA_Event_032_Description	避难所大门是避难所最具标志性、最坚不可摧的构造之一。让参赛者们来试试能不能砸出个坑！选一名参赛者。
 OELoc_SSA_Event_032_ChoiceATitle	找个真会往死里砸门的参赛者
 OELoc_SSA_Event_032_ChoiceADescription	[i][12FF15]避难所科技大概不想看到门真的被弄坏。[/i]
 
-   [0ECC11]   [+STRENGTH]  [-POWER]
+   [0ECC11]   [+力量]  [-电力]
 OELoc_SSA_Event_032_ChoiceAReaction	哈！我在门上划了道挺深的——灯怎么灭了？
 OELoc_SSA_Event_032_ChoiceBTitle	找个有分寸、不会弄坏门的人
 OELoc_SSA_Event_032_ChoiceBDescription	[i][12FF15]我们得让这玩意儿看起来坚不可摧。[/i]
 
-   [0ECC11]   [+CAPS]  [+VAULT HAPPINESS]
+   [0ECC11]   [+瓶盖]  [+避难所幸福度]
 OELoc_SSA_Event_032_ChoiceBReaction	就算拿这些电动工具，我也划不伤它的漆面！
 OELoc_SSA_Event_033_Title	干净、纯净、清亮的水
 OELoc_SSA_Event_033_Description	避难所科技打造了终极净水系统。保证清爽、晶莹剔透的 H2O。我们来找个人说说使用感受！
 OELoc_SSA_Event_033_ChoiceATitle	找个托儿
 OELoc_SSA_Event_033_ChoiceADescription	[i][12FF15]这位居民很清楚这种代言戏码是怎么回事。[/i]
 
-   [0ECC11]   [+WATER]  [+CAPS]  [+CHARISMA]
+   [0ECC11]   [+水]  [+瓶盖]  [+魅力]
 OELoc_SSA_Event_033_ChoiceAReaction	这水太好喝了，好到让我重新思考自己跟喝水这件事的全部关系！
 OELoc_SSA_Event_033_ChoiceBTitle	找个老实人
 OELoc_SSA_Event_033_ChoiceBDescription	[i][12FF15]这由你来判断，监督者。[/i]
 
-   [0ECC11]   [+PERCEPTION]  [+LVL]  [FIRE]
+   [0ECC11]   [+感知]  [+等级]  [火灾]
 OELoc_SSA_Event_033_ChoiceBReaction	嗯，我是说，就是水呗。有点金属味。我是不是闻到烧焦味了？
 OELoc_SSA_Event_034_Title	经典蓝黄配色
 OELoc_SSA_Event_034_Description	外形与功能兼备，这就是避难所科技的帅气制服！百搭、舒适，而且经久耐穿。快看参赛者们怎么想方设法弄坏它们！
 OELoc_SSA_Event_034_ChoiceATitle	让参赛者真刀真枪地毁掉制服
 OELoc_SSA_Event_034_ChoiceADescription	[i][12FF15]接受挑战，去毁掉避难所连身衣。[/i]
 
-   [0ECC11]   [+STRENGTH]  [+ITEM]  [-FOOD]
+   [0ECC11]   [+力量]  [+物品]  [-食物]
 OELoc_SSA_Event_034_ChoiceAReaction	撕成碎片了！嘿，冰箱刚断电了。
 OELoc_SSA_Event_034_ChoiceBTitle	示意参赛者手下留情
 OELoc_SSA_Event_034_ChoiceBDescription	[i][12FF15]明确表态：我们可不想让这身橡胶制服受到半点损伤。[/i]
 
-   [0ECC11]   [+CAPS]  [+OUTFIT]
+   [0ECC11]   [+瓶盖]  [+服装]
 OELoc_SSA_Event_034_ChoiceBReaction	哦。哇。不管我怎么折腾，这身避难所连身衣愣是一点事没有。
 OELoc_SSA_Event_035_Title	穿戴式干活神器
 OELoc_SSA_Event_035_Description	观众们也许好奇参赛者身上戴的罗伯科制造的“个人信息处理器”。你们喜欢自己的哔哔小子吗？
 OELoc_SSA_Event_035_ChoiceATitle	让迷上它的参赛者夸两句
 OELoc_SSA_Event_035_ChoiceADescription	[i][12FF15]就像这位参赛者，笑得合不拢嘴，还一个劲儿地摆弄它。[/i]
 
-   [0ECC11]   [+CAPS]  [+VAULT HAPPINESS]
+   [0ECC11]   [+瓶盖]  [+避难所幸福度]
 OELoc_SSA_Event_035_ChoiceAReaction	这玩意儿太酷了！上面全是小旋钮，还有按钮……
 OELoc_SSA_Event_035_ChoiceBTitle	让唱反调的人说说顾虑
 OELoc_SSA_Event_035_ChoiceBDescription	[i][12FF15]你听到过一些抱怨，说整天戴着哔哔小子实在受不了。[/i]
 
-   [0ECC11]   [+PERCEPTION]  [+INTELLIGENCE]  [FIRE]
+   [0ECC11]   [+感知]  [+智力]  [火灾]
 OELoc_SSA_Event_035_ChoiceBReaction	我一点儿也不喜欢手腕上这玩意儿。他们是不是在跟踪我？还有，我怎么闻到一股烟味？
 OELoc_SSA_Event_036_Title	什么毛病都有药可治
 OELoc_SSA_Event_036_Description	避难所科技在我们的每一座避难所里都备齐了连傻子都会用的万灵药！为了做演示，我们给参赛者下了毒。
 OELoc_SSA_Event_036_ChoiceATitle	赶紧分发药物
 OELoc_SSA_Event_036_ChoiceADescription	[i][12FF15]我们当然不希望任何人白白受苦……[/i]
 
-   [0ECC11]   [+LESS STIMPAKS]  [-CAPS]
+   [0ECC11]   [+更少治疗针]  [-瓶盖]
 OELoc_SSA_Event_036_ChoiceAReaction	呃啊！刚才可真够呛。不过还是谢谢你，监督者！
 OELoc_SSA_Event_036_ChoiceBTitle	先让事态发展一会儿
 OELoc_SSA_Event_036_ChoiceBDescription	[i][12FF15]监督者，我们强烈建议您再等上几分钟。[/i]
 
-   [0ECC11]   [+LOTS OF STIMPAKS]  [+CAPS]  [-VAULT HEALTH]
+   [0ECC11]   [+大量治疗针]  [+瓶盖]  [-避难所生命值]
 OELoc_SSA_Event_036_ChoiceBReaction	求求你，帮帮我们！我怕我们撑不过去了！
 OELoc_SSA_Event_037_Title	别缠着摄制组
 OELoc_SSA_Event_037_Description	有位参赛者一直缠着摄制组聊个没完。帮他把心思收回到比赛上！
 OELoc_SSA_Event_037_ChoiceATitle	用美食贿赂
 OELoc_SSA_Event_037_ChoiceADescription	[i][12FF15]只有卖力干活的参赛者才能去自助餐区！[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [-FOOD]
+   [0ECC11]   [+避难所幸福度]  [-食物]
 OELoc_SSA_Event_037_ChoiceAReaction	自助餐？等等，我得在晚饭前把活儿干完！
 OELoc_SSA_Event_037_ChoiceBTitle	要是出点什么事故，那可就太可惜了……
 OELoc_SSA_Event_037_ChoiceBDescription	[i][12FF15]这位参赛者本该照看的岗位，好像突然就状况百出了……[/i]
 
-   [0ECC11]   [+CAPS]  [FIRE]
+   [0ECC11]   [+瓶盖]  [火灾]
 OELoc_SSA_Event_037_ChoiceBReaction	我检查过的，我发誓！之前一点异常迹象都没有！
 OELoc_SSA_Event_040_Title	鼓励搞破坏
 OELoc_SSA_Event_040_Description	节目组需要一些冲突，但具体怎么安排，就交给你了。
 OELoc_SSA_Event_040_ChoiceATitle	把停电的锅甩给人气参赛者
 OELoc_SSA_Event_040_ChoiceADescription	[i][12FF15]稍微拉平一下差距。当然，你得应付一场停电。[/i]
 
-   [0ECC11]   [+CAPS]  [-POWER]  [-HAPPINESS]
+   [0ECC11]   [+瓶盖]  [-电力]  [-幸福度]
 OELoc_SSA_Event_040_ChoiceAReaction	我连碰都没碰！你们干嘛这么看着我？
 OELoc_SSA_Event_040_ChoiceBTitle	放火，再嫁祸给那个公认的懒鬼
 OELoc_SSA_Event_040_ChoiceBDescription	[i][12FF15]这会狠狠搅乱他们的比赛。不过也许他们当初就该更努力一点。[/i]
 
-   [0ECC11]   [+CAPS]  [FIRE]  [-HAPPINESS]
+   [0ECC11]   [+瓶盖]  [火灾]  [-幸福度]
 OELoc_SSA_Event_040_ChoiceBReaction	怎么会这样？不！听着，这事可不是我干的！
 OELoc_SSA_Event_041_Title	让对立升温
 OELoc_SSA_Event_041_Description	水处理室那帮人和发电机室那帮人之间，猜忌和敌意一天比一天深。那我们就往这堆火上浇点汽油吧。
 OELoc_SSA_Event_041_ChoiceATitle	货真价实的汽油，火花由发电机室提供
 OELoc_SSA_Event_041_ChoiceADescription	[i][12FF15]希望他们能在所有线路烧成灰之前把火控制住。[/i]
 
-   [0ECC11]   [+CAPS]  [-POWER]  [FIRE]
+   [0ECC11]   [+瓶盖]  [-电力]  [火灾]
 OELoc_SSA_Event_041_ChoiceAReaction	着火啦！！！是水处理室那帮人干的吗？？？
 OELoc_SSA_Event_041_ChoiceBTitle	把水处理室点着
 OELoc_SSA_Event_041_ChoiceBDescription	[i][12FF15]他们扑灭这点火应该不难吧？[/i]
 
-   [0ECC11]   [+CAPS]  [-WATER]  [FIRE]
+   [0ECC11]   [+瓶盖]  [-水]  [火灾]
 OELoc_SSA_Event_041_ChoiceBReaction	这火到底是怎么烧起来的！？反正肯定不是意外！
 OELoc_SSA_Event_042_Title	栽赃陷害
 OELoc_SSA_Event_042_Description	参赛者们一整天都在紧张兮兮地打量我们那些“废土掠夺者”演员。正是搞小动作的绝佳时机。
 OELoc_SSA_Event_042_ChoiceATitle	偷塞一张栽赃纸条
 OELoc_SSA_Event_042_ChoiceADescription	[i][12FF15]大家都怀疑这位参赛者爱耍心机，那我们就干脆制造出他跟掠夺者勾结的假象。[/i]
 
-   [0ECC11]   [+CAPS]  [-HAPPINESS]  [RAID]
+   [0ECC11]   [+瓶盖]  [-幸福度]  [突袭]
 OELoc_SSA_Event_042_ChoiceAReaction	等等，不是的！我发誓那张纸条不是我写的！
 OELoc_SSA_Event_042_ChoiceBTitle	让掠夺者专挑这位参赛者下手
 OELoc_SSA_Event_042_ChoiceBDescription	[i][12FF15]这赛季剩下的日子里，他们都会琢磨这到底是为啥。[/i]
 
-   [0ECC11]   [+CAPS]  [-HEALTH]  [RAID]
+   [0ECC11]   [+瓶盖]  [-生命值]  [突袭]
 OELoc_SSA_Event_042_ChoiceBReaction	呃啊！为什么！？！别来烦我！！！
 OELoc_SSA_Event_044_Title	隐藏技能
 OELoc_SSA_Event_044_Description	没想到我们的参赛者里还真藏着能人。有两位愿意分享他们那手绝活的门道。
 OELoc_SSA_Event_044_ChoiceATitle	杂耍课
 OELoc_SSA_Event_044_ChoiceADescription	[i][12FF15]说不定能练练手眼协调。[/i]
 
-   [0ECC11]   [+AGILITY]  [+LVL]
+   [0ECC11]   [+敏捷]  [+等级]
 OELoc_SSA_Event_044_ChoiceAReaction	就该这么来！就像……哦……哎哟，你的头……你流血了。
 OELoc_SSA_Event_044_ChoiceBTitle	冷读术课堂
 OELoc_SSA_Event_044_ChoiceBDescription	[i][12FF15]学几手预测和操控人心的小把戏，总是很有趣。[/i]
 
-   [0ECC11]   [+PERCEPTION]  [+LVL]  [-CHARISMA]
+   [0ECC11]   [+感知]  [+等级]  [-魅力]
 OELoc_SSA_Event_044_ChoiceBReaction	然后……我刚意识到这样显得我又假又可疑。
 OELoc_SSA_Event_045_Title	数学真有趣！
 OELoc_SSA_Event_045_Description	我们许多才华横溢的避难所科技科学家都认为，数学既好玩又人人能玩。对参赛者来说好玩吗？大概不好玩。但有用吗？那当然！
 OELoc_SSA_Event_045_ChoiceATitle	逼他们做几道代数题
 OELoc_SSA_Event_045_ChoiceADescription	[i][12FF15]偶尔让脑子活动活动也很重要。[/i]
 
-   [0ECC11]   [+INTELLIGENCE]
+   [0ECC11]   [+智力]
 OELoc_SSA_Event_045_ChoiceAReaction	可你说的“X”和“Y”到底是什么意思？那明明是字母啊！
 OELoc_SSA_Event_045_ChoiceBTitle	教点基础统计学
 OELoc_SSA_Event_045_ChoiceBDescription	[i][12FF15]这确实不符合直觉，但宇宙就是这么运转的。[/i]
 
-   [0ECC11]   [+LUCK]
+   [0ECC11]   [+运气]
 OELoc_SSA_Event_045_ChoiceBReaction	你是想告诉我，手气正旺也只是碰巧？
 OELoc_SSA_Event_046_Title	才艺秀
 OELoc_SSA_Event_046_Description	参赛者们办了一场才艺秀，好好秀了一把才艺。现在轮到你选出赢家了！
 OELoc_SSA_Event_046_ChoiceATitle	潇洒舞者
 OELoc_SSA_Event_046_ChoiceADescription	[i][12FF15]动作惊艳，编舞也确实把故事讲出来了。[/i]
 
-   [0ECC11]   [+AGILITY]  [+LVL]  [+HAPPINESS]
+   [0ECC11]   [+敏捷]  [+等级]  [+幸福度]
 OELoc_SSA_Event_046_ChoiceAReaction	我跳舞是为了表达最真实的自我。当然，也为了好看。
 OELoc_SSA_Event_046_ChoiceBTitle	哑剧时间
 OELoc_SSA_Event_046_ChoiceBDescription	[i][12FF15]我们一开始都不信，可后来我们笑了、哭了，还真担心那个看不见的箱子是真的！[/i]
 
-   [0ECC11]   [+ENDURANCE]  [+AGILITY]  [+HAPPINESS]
+   [0ECC11]   [+耐力]  [+敏捷]  [+幸福度]
 OELoc_SSA_Event_046_ChoiceBReaction	……
 OELoc_SSA_Event_050_Title	笑出声来
 OELoc_SSA_Event_050_Description	参赛者想办一场单口喜剧之夜来提振士气。压轴人选由监督者钦定。
 OELoc_SSA_Event_050_ChoiceATitle	道具喜剧演员
 OELoc_SSA_Event_050_ChoiceADescription	[i][12FF15]这招蠢得要命，可观众偏偏就吃这一套。[/i]
 
-   [0ECC11]   [+HAPPINESS]  [+OUTFIT]  [-INTELLIGENCE]
+   [0ECC11]   [+幸福度]  [+服装]  [-智力]
 OELoc_SSA_Event_050_ChoiceAReaction	我箱子里还有啥？你猜怎么着……又是一个小丑红鼻子！
 OELoc_SSA_Event_050_ChoiceBTitle	擅长现场互动
 OELoc_SSA_Event_050_ChoiceBDescription	[i][12FF15]不是谁都机灵到能玩得转这一套，可这位参赛者跟谁都能聊得开。[/i]
 
-   [0ECC11]   [+CHARISMA]  [+HAPPINESS]  [+LVL]
+   [0ECC11]   [+魅力]  [+幸福度]  [+等级]
 OELoc_SSA_Event_050_ChoiceBReaction	行，说说你是干什么的。游戏节目参赛者？各位，这儿有个活宝。
 OELoc_SSA_Event_055_Title	碰运气游戏
 OELoc_SSA_Event_055_Description	咱们来玩个纯靠运气的游戏！规则我们都懒得讲。抽张牌，或者掷骰子！
@@ -17901,43 +17901,43 @@ OELoc_SSA_Event_056_ChoiceAReaction	嘿，运气不错，进账了！
 OELoc_SSA_Event_056_ChoiceBReaction	你觉得自己运气好吗？我可太觉得自己幸运了！
 OELoc_SSA_Event_057_ChoiceAReaction	我要数数我的幸运瓶盖。
 OELoc_SSA_Event_057_ChoiceBReaction	不知道我能不能搞明白这游戏怎么玩的。
-OELoc_SSA_Event_058_ChoiceAReaction	我们抽了张黑桃 3……然后就拿到了 1000 瓶盖？
-OELoc_SSA_Event_058_ChoiceBReaction	所以掷出个 4 就是……运气特别好？
+OELoc_SSA_Event_058_ChoiceAReaction	我们抽了张黑桃3……然后就拿到了1000瓶盖？
+OELoc_SSA_Event_058_ChoiceBReaction	所以掷出个4就是……运气特别好？
 OELoc_SSA_Contest_Tutorial_Title	美味点心
 OELoc_SSA_Contest_Tutorial_Description	避难所科技备好了美味蛋糕供你分配！监督者，你打算怎么做？请注意，你只能看到部分结果信息。
 OELoc_SSA_Contest_Tutorial_ChoiceATitle	让他们吃蛋糕
 OELoc_SSA_Contest_Tutorial_ChoiceADescription	[i][12FF15]大家现在就有蛋糕吃！不过有得有失——参赛者开心了，往后就少点吃的。[/i]
 
-   [0ECC11]   [+VAULT HAPPINESS]  [-FOOD]
+   [0ECC11]   [+避难所幸福度]  [-食物]
 OELoc_SSA_Contest_Tutorial_ChoiceAReaction	糖霜抹太多了，不过蛋糕很湿润。
 OELoc_SSA_Contest_Tutorial_ChoiceBTitle	把蛋糕留着
 OELoc_SSA_Contest_Tutorial_ChoiceBDescription	[i][12FF15]把蛋糕放进冰箱，留着需要的时候再吃吧。不过一块蛋糕算多少食物？参赛者又会有多不高兴？[/i]
 
-   [0ECC11]   [+FOOD]  [-VAULT HAPPINESS]
+   [0ECC11]   [+食物]  [-避难所幸福度]
 OELoc_SSA_Contest_Tutorial_ChoiceBReaction	唉……我还想现在就吃蛋糕呢……
 OELoc_SSA_Contest_001_Title	瓶盖市值
 OELoc_SSA_Contest_001_Description	在这场游戏里，我们会把瓶盖当作预言中末日之后世界的货币。你想要瓶盖，还是来点可乐？
 OELoc_SSA_Contest_001_ChoiceATitle	囤积瓶盖
 OELoc_SSA_Contest_001_ChoiceADescription	[i][12FF15]这预测可真够疯的，不过就这场比赛而言，也许我们正需要这一箱瓶盖。它说不定还会影响某位居民，但会影响谁、又会怎么影响呢？[/i]
 
-   [0ECC11]   [+CAPS]  [+PERCEPTION]
+   [0ECC11]   [+瓶盖]  [+感知]
 OELoc_SSA_Contest_001_ChoiceAReaction	看来我们得睁大眼睛留意瓶盖了。
 OELoc_SSA_Contest_001_ChoiceBTitle	清爽饮品
 OELoc_SSA_Contest_001_ChoiceBDescription	[i][12FF15]核子可乐能成为全世界最受欢迎、最清爽的饮料，自然有它的道理。选这个选项，看看我们能拿到多少。[/i]
 
-   [0ECC11]   [+NUKA COLA]  [+VAULT HAPPINESS]
+   [0ECC11]   [+量子核子可乐]  [+避难所幸福度]
 OELoc_SSA_Contest_001_ChoiceBReaction	我爱死核子可乐了！真好奇这玩意儿里到底放了什么？
 OELoc_SSA_Contest_002_Title	天生领袖
 OELoc_SSA_Contest_002_Description	我们的避难所越来越挤，而大家显然都指望这两位参赛者来领导。你会跟谁走？
 OELoc_SSA_Contest_002_ChoiceATitle	热爱生活的领袖
 OELoc_SSA_Contest_002_ChoiceADescription	[i][12FF15]“我喜欢这里。我是真的想住进避难所。认识你们才这么短时间，我们就像一家人了。”[/i]
 
-   [0ECC11]   [+CHARISMA]  [+HAPPINESS]
+   [0ECC11]   [+魅力]  [+幸福度]
 OELoc_SSA_Contest_002_ChoiceAReaction	我真是太荣幸了！真的很感动！
 OELoc_SSA_Contest_002_ChoiceBTitle	好胜的指挥官
 OELoc_SSA_Contest_002_ChoiceBDescription	[i][12FF15]“这是一场比赛，而我一定会赢！我们在收集什么？瓶盖？我保证我们能挣到一大堆瓶盖。”[/i]
 
-   [0ECC11]   [+STRENGTH]  [+CAPS]
+   [0ECC11]   [+力量]  [+瓶盖]
 OELoc_SSA_Contest_002_ChoiceBReaction	开干吧，团队！说到团队，我主要指我自己！
 OELoc_SSA_Contest_003_Title	淘汰时间到！
 OELoc_SSA_Contest_003_Description	避难所游戏赐你一切，也能夺走一切！在淘汰环节里挑出谁被赶出我们的避难所，正是这场比赛的一部分。
@@ -17983,7 +17983,7 @@ OELoc_SSA_Contest_008_Title	数字游戏
 OELoc_SSA_Contest_008_Description	脑子里塞满了数字叮当乱响，也许我们该减去一名参赛者，好让局面公平些。
 OELoc_SSA_Contest_008_ChoiceATitle	淘汰自鸣得意的解题者
 OELoc_SSA_Contest_008_ChoiceADescription	[i][12FF15]这位参赛者心算出奇地好，可我不喜欢他算的时候那副得意样儿。[/i]
-OELoc_SSA_Contest_008_ChoiceAReaction	看来避难所人数要 -1 了。
+OELoc_SSA_Contest_008_ChoiceAReaction	看来避难所人数要 -1了。
 OELoc_SSA_Contest_008_ChoiceBTitle	淘汰一有压力就掉链子的人
 OELoc_SSA_Contest_008_ChoiceBDescription	[i][12FF15]就算他最后算对了，一碰上数学题还是两眼一瞪、慌得不行。避难所需要的是压力之下依然冷静的人。[/i]
 OELoc_SSA_Contest_008_ChoiceBReaction	数学让我紧张。
@@ -18084,13 +18084,13 @@ OELoc_SSA_Contest_020_ChoiceBTitle	淘汰受害者
 OELoc_SSA_Contest_020_ChoiceBDescription	[i][12FF15]别看这位参赛者不像那种人，他在学校、职场和情场上都曾是霸凌的受害者。这回他会不会又成为淘汰的受害者呢？[/i]
 OELoc_SSA_Contest_020_ChoiceBReaction	把“在游戏节目里被霸凌”也写进我的简历吧。
 OELoc_SSA_Contest_021_Title	数到十就出局
-OELoc_SSA_Contest_021_Description	摧毁了 11 台机器人，可那不过是障眼法，真正的任务是数清它们的数量。又是一场阴险的演练！现在，数数这两个淘汰选项吧。
+OELoc_SSA_Contest_021_Description	摧毁了11台机器人，可那不过是障眼法，真正的任务是数清它们的数量。又是一场阴险的演练！现在，数数这两个淘汰选项吧。
 OELoc_SSA_Contest_021_ChoiceATitle	淘汰被监视过度的选手
-OELoc_SSA_Contest_021_ChoiceADescription	[i][12FF15]这位选手在演练中至今正好走了 4,875 步。没错，分毫不差。这就是避难所科技对细节的执着！[/i]
+OELoc_SSA_Contest_021_ChoiceADescription	[i][12FF15]这位选手在演练中至今正好走了4,875步。没错，分毫不差。这就是避难所科技对细节的执着！[/i]
 OELoc_SSA_Contest_021_ChoiceAReaction	你们干嘛盯我盯得这么紧？怪瘆人的！
 OELoc_SSA_Contest_021_ChoiceBTitle	淘汰数人头的参赛者
 OELoc_SSA_Contest_021_ChoiceBDescription	[i][12FF15]不管我们什么时候问，这位参赛者总能准确说出避难所里还剩多少名竞争对手。[/i]
-OELoc_SSA_Contest_021_ChoiceBReaction	是啊，现在还剩 19 个——把我划掉吧。
+OELoc_SSA_Contest_021_ChoiceBReaction	是啊，现在还剩19个——把我划掉吧。
 OELoc_SSA_Contest_022_Title	小心毒刺
 OELoc_SSA_Contest_022_Description	巨型放射性蝎子！这段回忆值得珍藏。但现在，总得有人尝尝淘汰的毒刺。
 OELoc_SSA_Contest_022_ChoiceATitle	淘汰疑神疑鬼的选手
@@ -18123,12 +18123,12 @@ OELoc_SSA_Contest_025_ChoiceAReaction	希望我的镜头够多，能让人记住
 OELoc_SSA_Contest_025_ChoiceBTitle	淘汰动作片迷
 OELoc_SSA_Contest_025_ChoiceBDescription	[i][12FF15]这位动作片迷对“硬杀”的冒险经历格外兴奋。不过看再多电影，在避难所里也派不上什么用场。[/i]
 OELoc_SSA_Contest_025_ChoiceBReaction	我从动作片里学了不少！我的弹匣深得能装下所有敌人。要利用反派的长篇独白。从爆炸现场走开时一定要淡定。
-OELoc_SSA_Contest_026_Title	0 和 1，必须走一个
+OELoc_SSA_Contest_026_Title	0和1，必须走一个
 OELoc_SSA_Contest_026_Description	会赌博的机器人！他们下一步还能想出什么花样？猜猜我现在想的是哪个数字？是二……两名参赛者，要进行二选一淘汰。
-OELoc_SSA_Contest_026_ChoiceATitle	淘汰选项 0
+OELoc_SSA_Contest_026_ChoiceATitle	淘汰选项0
 OELoc_SSA_Contest_026_ChoiceADescription	[i][12FF15]英雄还是零蛋，留下还是滚蛋？[/i]
 OELoc_SSA_Contest_026_ChoiceAReaction	“零蛋”是不是太狠了。
-OELoc_SSA_Contest_026_ChoiceBTitle	淘汰选项 1
+OELoc_SSA_Contest_026_ChoiceBTitle	淘汰选项1
 OELoc_SSA_Contest_026_ChoiceBDescription	[i][12FF15]他会继续留在场上争夺第一名吗？还是成为又一个被淘汰的倒霉蛋？[/i]
 OELoc_SSA_Contest_026_ChoiceBReaction	一号……到此为止。
 OELoc_SSA_Contest_027_Title	避难所科技想知道
@@ -18212,190 +18212,190 @@ OELoc_SSA_Contest_036_ChoiceBTitle	淘汰绵羊
 OELoc_SSA_Contest_036_ChoiceBDescription	[i][12FF15]这名居民一向温顺听话。可一旦没了规矩、需要有人出头，他就没了主意。[/i]
 OELoc_SSA_Contest_036_ChoiceBReaction	让我做的事我全做了。我不明白为什么要把我赶走，可规矩就是规矩……
 OELoc_SSA_Contest_037_Title	最终淘汰
-OELoc_SSA_Contest_037_Description	所有演练你都挺过来了。只剩最后 1 项挑战。但在允许你上场之前，请先完成最终淘汰。
+OELoc_SSA_Contest_037_Description	所有演练你都挺过来了。只剩最后1项挑战。但在允许你上场之前，请先完成最终淘汰。
 OELoc_SSA_Contest_037_ChoiceATitle	淘汰不被看好的幸存者
 OELoc_SSA_Contest_037_ChoiceADescription	[i][12FF15]没人觉得这位选手能走到最后。现在，是时候证明大家说得对了？[/i]
 OELoc_SSA_Contest_037_ChoiceAReaction	就因为你们一直觉得我会输，现在就把我踢出去？这也太荒唐了！
 OELoc_SSA_Contest_037_ChoiceBTitle	淘汰夺冠热门
 OELoc_SSA_Contest_037_ChoiceBDescription	[i][12FF15]避难所科技最爱戏剧性。淘汰一位他们明显偏爱的参赛者，那戏肯定足。[/i]
-OELoc_SSA_Contest_037_ChoiceBReaction	可我是这座避难所的金童！我本来就要赢了！！！
+OELoc_SSA_Contest_037_ChoiceBReaction	可我是这座避难所的宠儿！我本来就要赢了！！！
 OELoc_SSA_Contest_038_Title	演出还得继续
 OELoc_SSA_Contest_038_Description	杀青啦！差不多吧。按照各位签下的合同，在拍到所有想要的素材之前，你们必须继续住在我们的避难所里。
 OELoc_SSA_Contest_038_ChoiceATitle	我们需要帮手！
 OELoc_SSA_Contest_038_ChoiceADescription	[i][12FF15]避难所科技可以抽调一批摄制组成员来协助管理避难所。需要增派人员的话，可在监督者办公室办理。[/i]
 
-   [0ECC11]   [+14 DWELLERS]
+   [0ECC11]   [+14 居民]
 OELoc_SSA_Contest_038_ChoiceAReaction	记住，我们可是最后四强，懂吗？你们得听我们的！
 OELoc_SSA_Contest_038_ChoiceBTitle	能来点核子可乐吗？
 OELoc_SSA_Contest_038_ChoiceBDescription	[i][12FF15]你挺过了演练和淘汰。你清楚，就靠这么几个人也能把避难所管起来。暂时谢绝额外支援。[/i]
 
-   [0ECC11]   [+6 NUKA-COLA QUANTUM]
+   [0ECC11]   [+6 量子核子可乐]
 OELoc_SSA_Contest_038_ChoiceBReaction	想象一下，几百年后这些还没被喝掉，最后落到了别的避难所手里。
 OELoc_SSA_Meet_001_Title	认识参赛者：马洛里·格兰特
 OELoc_SSA_Meet_001_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_001_ChoiceATitle	录制他们的心声
 OELoc_SSA_Meet_001_ChoiceADescription	[i][12FF15]“缺点什么？我能给你找着。在避难所里，我敢打赌一大堆人都缺一大堆东西。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_001_ChoiceAReaction	来嘛，跟我说实话。你想要什么？
 OELoc_SSA_Meet_001_ChoiceBTitle	抖出他们的秘密
 OELoc_SSA_Meet_001_ChoiceBDescription	[i][12FF15]马洛里有长长一串贩药前科。别担心，我们把他从头到脚搜了个遍。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_001_ChoiceBReaction	那种东西我可从来不碰。
 OELoc_SSA_Meet_002_Title	认识参赛者：红釜
 OELoc_SSA_Meet_002_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_002_ChoiceATitle	公开他们的试镜录像
 OELoc_SSA_Meet_002_ChoiceADescription	[i][12FF15]“我老家的人说得一点没错：我就是货真价实的格拉夫顿怪兽。他们最好照我说的办，不然我就开砸了。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_002_ChoiceAReaction	安保就该归我管。乖乖排队站好，你就不会有事。
 OELoc_SSA_Meet_002_ChoiceBTitle	公开他们的私人档案
 OELoc_SSA_Meet_002_ChoiceBDescription	[i][12FF15]避难所科技心理医生备注：“该个体极易动怒。最终很可能被关进他当狱警的那座监狱。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_002_ChoiceBReaction	最好离那个疯子远点儿。
 OELoc_SSA_Meet_003_Title	认识参赛者：凯伦·恩德沃
 OELoc_SSA_Meet_003_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_003_ChoiceATitle	拍摄他们的自述镜头
 OELoc_SSA_Meet_003_ChoiceADescription	[i][12FF15]“我是四个孩子的妈，不讲虚的，最擅长的就是让一切顺顺当当地运转。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_003_ChoiceAReaction	我要跟监督者的经理谈谈。
 OELoc_SSA_Meet_003_ChoiceBTitle	揭穿这名参赛者
 OELoc_SSA_Meet_003_ChoiceBDescription	[i][12FF15]她的四个孩子全都跟她断了联系。她是个彻头彻尾的控制狂，危险得很。这样的人会是个好监督者，还是混乱的传播源？[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_003_ChoiceBReaction	光看那发型就知道了。
 OELoc_SSA_Meet_004_Title	认识参赛者：肖·“禅”·万
 OELoc_SSA_Meet_004_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_004_ChoiceATitle	公开他们的私人档案
 OELoc_SSA_Meet_004_ChoiceADescription	[i][12FF15]肖是某项秘密天才培养计划的产物。尽管她的旅程才刚刚开始，却已经展现出巨大的潜力。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_004_ChoiceAReaction	我是同伴们选中来赢下这场比赛的人。
 OELoc_SSA_Meet_004_ChoiceBTitle	问问他们的对手
 OELoc_SSA_Meet_004_ChoiceBDescription	[i][12FF15]“她太完美了。有她在，我赢的机会就小多了。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_004_ChoiceBReaction	还有那个一听就是假名儿的名字：肖·“禅”·万。尬死了！
 OELoc_SSA_Meet_005_Title	认识参赛者：埃米琳·安东尼
 OELoc_SSA_Meet_005_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_005_ChoiceATitle	翻开他们的日记
 OELoc_SSA_Meet_005_ChoiceADescription	[i][12FF15]“我们必须记住过去，这样等重返世界的那天，我们才能把未来变得更好。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_005_ChoiceAReaction	我本来还指望在那本日记里挖到点更劲爆的东西。真无聊。
 OELoc_SSA_Meet_005_ChoiceBTitle	公开他们被选中的原因
 OELoc_SSA_Meet_005_ChoiceBDescription	[i][12FF15]历史是避难所科技写的。这一点她会用惨痛的方式学到。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_005_ChoiceBReaction	怎么突然一股凉气顺着脊背往上窜？
 OELoc_SSA_Meet_006_Title	认识参赛者：小丑盖西
 OELoc_SSA_Meet_006_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_006_ChoiceATitle	听听他们的内心想法
 OELoc_SSA_Meet_006_ChoiceADescription	[i][12FF15]“人人都爱小丑。不管是成年男人还是小孩，我谁都爱。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_006_ChoiceAReaction	我想把每个人都抱一抱、捏一捏。用爱。
 OELoc_SSA_Meet_006_ChoiceBTitle	问问他们的同伴
 OELoc_SSA_Meet_006_ChoiceBDescription	[i][12FF15]盖西的参赛伙伴很爱看那些杂耍把戏，可在他身边总忍不住心里发毛。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_006_ChoiceBReaction	小丑都挺吓人的。可这哥们儿是最吓人的那个。
 OELoc_SSA_Meet_007_Title	认识参赛者：特伦特·西洛
 OELoc_SSA_Meet_007_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_007_ChoiceATitle	听听他们的自信发言
 OELoc_SSA_Meet_007_ChoiceADescription	[i][12FF15]“我老婆——好吧，前妻——是避难所科技的高管。而我就在这儿。我递申请的时候就知道，她会动用关系把我弄进来。我知道她心里还相信我。相信我们。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_007_ChoiceAReaction	没人比我更忠于避难所科技。我保证。
 OELoc_SSA_Meet_007_ChoiceBTitle	公开他们被选中的原因
 OELoc_SSA_Meet_007_ChoiceBDescription	[i][12FF15]这位候选人是他前妻挑进来的，为的是给他上一课，教他什么叫艰难和失去。他被淘汰几乎板上钉钉。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_007_ChoiceBReaction	他被淘汰那天，我也不会掉一滴眼泪。
 OELoc_SSA_Meet_008_Title	认识参赛者：海伦娜·梅德韦杰娃
 OELoc_SSA_Meet_008_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_008_ChoiceATitle	听听他们为什么参赛
 OELoc_SSA_Meet_008_ChoiceADescription	[i][12FF15]“在避难所这么逼仄的地方，男人会跟野兽一样行事。总得有人管着他们，让他们守规矩。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_008_ChoiceAReaction	我的活儿就是让每个人都守规矩。
 OELoc_SSA_Meet_008_ChoiceBTitle	问问他们的对手
 OELoc_SSA_Meet_008_ChoiceBDescription	[i][12FF15]“海伦娜太爱发号施令了。她以前是驯熊师。所以她才把我们当畜生一样使唤。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_008_ChoiceBReaction	她就是个一心想当独裁者的货色。我不会让她插手我的计划。
 OELoc_SSA_Meet_009_Title	认识参赛者：珍妮·托雷斯
 OELoc_SSA_Meet_009_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_009_ChoiceATitle	听听他们的内心想法
 OELoc_SSA_Meet_009_ChoiceADescription	[i][12FF15]“要是我的水平够格把避难所科技大学打扫干净，那我也够格进他们那所避难所。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_009_ChoiceAReaction	这屋子真脏。给我把拖把，我来收拾干净。
 OELoc_SSA_Meet_009_ChoiceBTitle	抖出他们的秘密
 OELoc_SSA_Meet_009_ChoiceBDescription	[i][12FF15]避难所科技暗中让珍妮接受了特制的增强力量酶制剂。看看这些实验能不能在这座避难所里结出果子。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_009_ChoiceBReaction	我就知道她那副平平无奇的样子底下藏着古怪。
 OELoc_SSA_Meet_010_Title	认识参赛者：艾弗里·乔
 OELoc_SSA_Meet_010_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_010_ChoiceATitle	公开他们的试镜录像
 OELoc_SSA_Meet_010_ChoiceADescription	[i][12FF15]“我真不是什么了不起的人。不过管道和电路我都会弄。难缠的人我也应付得来。压力嘛，我也算扛得住。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_010_ChoiceAReaction	嘿，谁说我无聊来着？
 OELoc_SSA_Meet_010_ChoiceBTitle	公开他们被选中的原因
 OELoc_SSA_Meet_010_ChoiceBDescription	[i][12FF15]这位参赛者是某位高管亲手挑的，他想看看最普通的那种蓝领工人在这儿能有什么表现。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_010_ChoiceBReaction	一个普普通通的乔，是吧？我看根本没人记得住他。
 OELoc_SSA_Meet_011_Title	认识参赛者：肖·“正午”·莫尼
 OELoc_SSA_Meet_011_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_011_ChoiceATitle	录制他们的心声
 OELoc_SSA_Meet_011_ChoiceADescription	[i][12FF15]“我是艺人的经纪人，一向擅长应付那些自我膨胀的大人物。我会让其他参赛者都跟着我的调子跳舞。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_011_ChoiceAReaction	什么叫“我才是这里最自大的那个”？
 OELoc_SSA_Meet_011_ChoiceBTitle	公开他们的过往经历
 OELoc_SSA_Meet_011_ChoiceBDescription	[i][12FF15]肖曾拒绝签下避难所科技某位副总裁的女儿。不过我们避难所科技可不记仇。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_011_ChoiceBReaction	可我怎么觉得，避难所科技嘴上这么说，心里还是记着仇的。
 OELoc_SSA_Meet_012_Title	认识参赛者：祖尔菲娅·阿巴西
 OELoc_SSA_Meet_012_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_012_ChoiceATitle	拍摄他们的自述镜头
 OELoc_SSA_Meet_012_ChoiceADescription	[i][12FF15]“作为组织心理学家，我的专业简直是为这件事量身定做的。我会让这伙杂牌军像上足了油的机器一样转起来。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_012_ChoiceAReaction	说真的，监督者该由我来当。
 OELoc_SSA_Meet_012_ChoiceBTitle	揭晓他们入选的原因
 OELoc_SSA_Meet_012_ChoiceBDescription	[i][12FF15]祖尔菲娅在避难所科技的一家分部证明过自己。她很有希望赢下这场比赛。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_012_ChoiceBReaction	切……照我看，心理学家全是忽悠。
 OELoc_SSA_Meet_013_Title	认识参赛者：乔治娅·米妮
 OELoc_SSA_Meet_013_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_013_ChoiceATitle	听听他们为什么参赛
 OELoc_SSA_Meet_013_ChoiceADescription	[i][12FF15]“住不住避难所，我倒不太在乎。我来这儿，是因为听上去又危险又好玩。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_013_ChoiceAReaction	我就是点燃引线的那颗火星！
 OELoc_SSA_Meet_013_ChoiceBTitle	揭晓他们入选的原因
 OELoc_SSA_Meet_013_ChoiceBDescription	[i][12FF15]避难所科技认定乔治娅是颗定时炸弹，她那点混乱足够让所有人看得开心。[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_013_ChoiceBReaction	这话听着，感觉咱们全是动物园里的动物……或者实验室里的。
 OELoc_SSA_Meet_014_Title	认识参赛者：妮达·萨耶德
 OELoc_SSA_Meet_014_Description	是时候认识一下我们的一位居民了。
 OELoc_SSA_Meet_014_ChoiceATitle	听一段自白
 OELoc_SSA_Meet_014_ChoiceADescription	[i][12FF15]“我在战火纷飞的国家长大。为了找一个安身的地方，我失去了一切。为了来到这里，我不得不牺牲了亲人。”[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_014_ChoiceAReaction	还有什么地方比避难所更安全？
 OELoc_SSA_Meet_014_ChoiceBTitle	问问他们的同伴
 OELoc_SSA_Meet_014_ChoiceBDescription	[i][12FF15]这位满怀希望的难民赌上一切，只为到避难所和你同住。你怎么看她的这段旅程？[/i]
 
-   [0ECC11]   [+CAPS]
+   [0ECC11]   [+瓶盖]
 OELoc_SSA_Meet_014_ChoiceBReaction	别卖惨了。我们来这儿谁不是冒着风险？

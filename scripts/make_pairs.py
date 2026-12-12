@@ -49,7 +49,8 @@ def main():
     rows = sorted(cn.items())
     out = os.path.join(ROOT, "data", "en_zh_pairs.tsv")
     with open(out, "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, dialect="excel-tab", quoting=csv.QUOTE_MINIMAL)
+        w = csv.writer(f, dialect="excel-tab", quoting=csv.QUOTE_MINIMAL,
+                       lineterminator="\n")
         w.writerow(["key", "EN", "中文"])
         for k, z in rows:
             w.writerow([k, en1[k], z])
